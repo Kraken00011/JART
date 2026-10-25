@@ -1,6 +1,6 @@
 displayName = Just Another RU Translator (JART)
 author = Kraken_ и компания
-version = 1.6.1.1
+version = 1.6.1.2
 translationMod = true
 hideCode = true
 side = Both
