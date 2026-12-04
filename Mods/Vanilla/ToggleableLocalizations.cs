@@ -266,9 +266,9 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath == @"JAtRT\Localization\Gauntlets\ru-RU_Mods.Gauntlets.hjson")
 					continue;
 
-				if ((!JARTLocalizationConf.Instance.MasomodeEXLocalization || !ModLoader.HasMod("MasomodeEX"))
+				/*if ((!JARTLocalizationConf.Instance.MasomodeEXLocalization || !ModLoader.HasMod("MasomodeEX"))
 				&& modpath.Contains(@"JAtRT\Localization\MasomodeEX\"))
-					continue;
+					continue;*/
 
 				if (!JARTLocalizationConf.Instance.ModlistIncompatibilitySolverLocalization
 				&& modpath == @"JAtRT\Localization\ModlistIncompatibilitySolver\ru-RU_Mods.ModlistIncompatibilitySolver.hjson")
