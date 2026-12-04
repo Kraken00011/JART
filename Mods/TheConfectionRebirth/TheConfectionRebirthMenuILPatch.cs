@@ -1,4 +1,4 @@
-using System.Reflection;
+/*using System.Reflection;
 using MonoMod.Cil;
 using JAtRT.Core.MonoMod;
 using JAtRT.Common.Utilities;
@@ -28,4 +28,4 @@ public class TheConfectionRebirthProgrammerArtMenuILPatch : ILPatcher
     {
         TranslationHelper.ModifyIL(il, "Confection 1.3.5.3", "Меню Confection версии 1.3.5.3");
     };
-}
+}*/
