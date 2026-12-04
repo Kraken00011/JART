@@ -307,9 +307,9 @@ public class JARTLocalizationConf : ModConfig
     public bool MLManaFruitLocalization;
 
     // Masochist Mode EX
-    [ReloadRequired]
+    /*[ReloadRequired]
     [DefaultValue(true)]
-    public bool MasomodeEXLocalization;
+    public bool MasomodeEXLocalization;*/
 
     // Miscellanaria
     [ReloadRequired]
