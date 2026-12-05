@@ -720,8 +720,8 @@ Items: {
 	}
 
 	NewLichRequirement: {
-		DisplayName: New Lich Requirement
-		Tooltip: you're uhhhh... not supposed to see this
+		DisplayName: Новые условия для боя с Личом New Lich Requirement
+		Tooltip: ты... эээ... не должен был увидеть этого you're uhhhh... not supposed to see this
 	}
 
 	EldritchShellFragment: {
@@ -802,11 +802,11 @@ Items: {
 		DisplayName: Призрачная грань
 		Tooltip:
 			'''
-			Spinning this scythe creates many miniature fireballs that follow as you continue to spin the scythe
-			Once you stop spinning the scythe, the fireballs immediately seek out the nearest target and explode
+			Раскручивание этой косы создаёт множество маленьких огненных шаров, которые следуют за вашим курсором Spinning this scythe creates many miniature fireballs that follow as you continue to spin the scythe
+			Когда вы перестанете раскручивать косу, огненные шары начнут искать врагов и при попадании взорвуться Once you stop spinning the scythe, the fireballs immediately seek out the nearest target and explode
 
-			Press <right> to launch the scythe like a hook, pulling enemies towards you
-			However, the strongest of enemies will pull you instead!
+			Нажмите <right> чтобы выпустить косу как крюк, который притягивает врагов к вам Press <right> to launch the scythe like a hook, pulling enemies towards you
+			Также, сильнейшие враги притянут вас к себе However, the strongest of enemies will pull you instead!
 			'''
 	}
 
@@ -814,7 +814,7 @@ Items: {
 		DisplayName: Жнец богоубийцы
 		Tooltip:
 			'''
-			Creates a small hologram resembling the Devourer of Gods at the very edge of your scythe spin
+			Создаёт маленькую голограмму Пожирателя Богов Creates a small hologram resembling the Devourer of Gods at the very edge of your scythe spin
 			This hologram will grow in damage over time to a cap and inflict [cbuff:CalamityMod/GodSlayerInferno] on hit
 			Stopping use of the scythe while a hologram is active will release it to attack the nearest enemy
 			The released hologram will deal increased damage and inflict [cbuff:CalamityMod/WhisperingDeath]
