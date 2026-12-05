@@ -580,10 +580,10 @@ Items: {
 	}
 
 	ScoriaDualscythe: {
-		DisplayName: Пламенная двойная коса
+		DisplayName: Вулканическая двойная коса
 		Tooltip:
 			'''
-			The scoria allows you to spin the scythe much faster by constantly expelling steam
+			Шлак внутри косы позволяет вам вращать её значительно быстрее за счёт постоянно выпускаемого пара
 			Нажмите ПКМ, чтобы бросить косу, которая затем вернётся обратно бумерангом
 			В броске коса наносит на 20% больше урона
 			'''
@@ -802,11 +802,10 @@ Items: {
 		DisplayName: Призрачная грань
 		Tooltip:
 			'''
-			Раскручивание этой косы создаёт множество маленьких огненных шаров, которые следуют за вашим курсором Spinning this scythe creates many miniature fireballs that follow as you continue to spin the scythe
-			Когда вы перестанете раскручивать косу, огненные шары начнут искать врагов и при попадании взорвуться Once you stop spinning the scythe, the fireballs immediately seek out the nearest target and explode
-
-			Нажмите <right> чтобы выпустить косу как крюк, который притягивает врагов к вам Press <right> to launch the scythe like a hook, pulling enemies towards you
-			Также, сильнейшие враги притянут вас к себе However, the strongest of enemies will pull you instead!
+			Во время вращения призывает множество небольших взрывных огоньков, которые будут следовать за вами, пока вы продолжаете вращать её
+			Прекратите вращать косу, чтобы выпустить взрывные огоньки искать ближайших врагов
+			Нажмите ПКМ, чтобы бросить косу в направлении курсора, тем самым притягивая врага к себе
+			Но если враг окажется сильнее вас, то уже он притянет вас к себе!
 			'''
 	}
 
@@ -814,22 +813,23 @@ Items: {
 		DisplayName: Жнец богоубийцы
 		Tooltip:
 			'''
-			Создаёт маленькую голограмму Пожирателя Богов Creates a small hologram resembling the Devourer of Gods at the very edge of your scythe spin
-			This hologram will grow in damage over time to a cap and inflict [cbuff:CalamityMod/GodSlayerInferno] on hit
-			Stopping use of the scythe while a hologram is active will release it to attack the nearest enemy
-			The released hologram will deal increased damage and inflict [cbuff:CalamityMod/WhisperingDeath]
+			Во время вращения создаёт небольшую проекцию Пожирателя богов у самого лезвия косы
+			С течением времени урон проекции будет увеличиваться, пока не достигнет максимума
+			При достижении максимального урона проекция начнёт накладывать дебафф [cbuff:CalamityMod/GodSlayerInferno]
+			Прекратите вращать косу, пока проекция активна, чтобы выпустить её в направлении ближайшего врага
+			Выпущенная проекция будет наносить дополнительный урон и накладывать дебафф [cbuff:CalamityMod/WhisperingDeath]
 			'''
 	}
 
 	LucentGemini: {
-		DisplayName: Сверкающие близнецы
+		DisplayName: Сверкающие Близнецы
 		Tooltip:
 			'''
-			Spinning this scythe surrounds you with an ethereal moonlight pulse
-			Hits generate [c/78C8FF:Soul Essence] and have a chance to generate [c/78C8FF:Stratus Starburst]
-			Press <right> with 5 or more Starburst to summon the [c/A0DCFF:Gemini] constellation
-			Each star fires piercing rays of moonlight that inflict [cbuff:CalamityMod/Voidfrost]
-			Press <right> again to dismiss the constellation
+			Во время вращения периодически высвобождает импульсы лунного света
+			При прямом попадании даёт [c/78C8FF:эссенции души] и с определённым шансом [c/78C8FF:звёздные вспышки]
+			Нажмите ПКМ, пока у вас есть более 5 звёздных вспышек, чтобы призвать созвездие [c/A0DCFF:Близнецов]
+			Каждая из звёзд выпускает пронзающие лучи лунного света, накладывающие дебафф [cbuff:CalamityMod/Voidfrost]
+			Повторно нажмите ПКМ, чтобы отозвать созвездие
 			'''
 	}
 
@@ -854,12 +854,12 @@ Items: {
 	}
 
 	BrimScythe: {
-		DisplayName: Серокоса
+		DisplayName: Серакоса
 		Tooltip:
 			'''
-			While spinning, you are surrounded in a circle of Brimstone Flames that deals constant damage
-			Enemies hit by the circle are also afflicted by [cbuff:CalamityMod/BrimstoneFlames] for 5 seconds
-			While below 25% hp, killing an enemy with the fire circle will heal you for 3 + 5% of the enemy maximum health
+			Во время вращения создаёт кольцо серного пламени, наносящее постоянный урон
+			Враги, атакованные кольцом, также получают дебафф [cbuff:CalamityMod/BrimstoneFlames] на 5 секунд
+			Если здоровье ниже 25%, убийство врагов будет исцелять вас на величину, равную 3 ед. + 5% от максимального здоровья врага
 			'''
 	}
 
@@ -872,9 +872,9 @@ Items: {
 		DisplayName: Несокрушимое боевое укулеле
 		Tooltip:
 			'''
-			Press <left> to play the ukulele
-			Press <right> to throw the ukulele
-			«Does not make for a good apology»
+			Нажмите ЛКМ, чтобы сыграть на укулеле
+			Нажмите ПКМ, чтобы бросить укулеле
+			«Не тянет на хорошее извинение»
 			'''
 	}
 
@@ -882,8 +882,8 @@ Items: {
 		DisplayName: Кошмарный обморозитель
 		Tooltip:
 			'''
-			Во время вращения периодически высвобождает Spinning the scythe periodically releases a barrage of chilling darts
-			«Найден где-то между Хэллоуином и Рождеством... Возможно из такого получится отличный фильм! you could make a movie about that!»
+			Во время вращения периодически выпускает веер из замораживающих дротиков
+			«Найден где-то между Хэллоуином и Рождеством... Звучит как сюжет для целого фильма!»
 			'''
 	}
 
@@ -974,7 +974,7 @@ Items: {
 		Tooltip:
 			'''
 			Чем дольше вы вращаете эту косу, тем быстрее она становится, в конце-концов доходя до немыслимых скоростей
-			Нажмите ПКМ, чтобы швырнуть заряд молнии Press <right> to hurl a bolt of lightning
+			Нажмите ПКМ, чтобы швырнуть заряд молнии в направлении курсора
 			'''
 	}
 
@@ -982,10 +982,10 @@ Items: {
 		DisplayName: Озаряющая бесконечность
 		Tooltip:
 			'''
-			Press <left> to fire an [c/FF5555:Irradiant Red] orb with massive knockback
-			Press <right> to summon an [c/55AAFF:Irradiant Blue] orb that follows your cursor
-			[c/55AAFF:Irradiant Blue] pulls in nearby enemies and grows larger with each hit
-			Once it reaches critical mass, strike it with [c/FF5555:Irradiant Red] to unleash [c/CC44FF:Irradiant Purple]
+			Нажмите ЛКМ, чтобы выпустить [c/FF5555:Озаряющую красную] сферу с мощным отбрасыванием
+			Нажмите ПКМ, чтобы выпустить [c/55AAFF:Озаряющую синюю] сферу, следующую за вашим курсором
+			[c/55AAFF:Озаряющая синяя] сфера втягивает всех ближайших врагов и увеличивается в размерах с каждым атакованным врагов
+			Когда масса сферы достигнет критической отметки, поразите её [c/FF5555:Озаряющей красной], чтобы создать [c/CC44FF:Озаряющую фиолетовую] сферу
 			'''
 	}
 
@@ -1015,14 +1015,14 @@ Items: {
 	}
 
 	InfectedOcarina: {
-		DisplayName: Infected Ocarina
+		DisplayName: Заражённая окарина
 		Tooltip:
 			'''
-			Whistles out a cursed burst of noise
-			Has a chance to shoot vile spit
+			Насвистывает проклятые скопления шума в направлении курсора
+			Периодически может выпустить мерзкие плевки
 			Нажмите ПКМ, чтобы сыграть рифф [c/50477e:«Filthy Mind»]!
-			While the riff is active, infected pustules spawn around you
-			Infected pustules will spew cursed fire at the nearest enemy
+			Пока рифф активен, вокруг вас будут появляться заражённые нарывы
+			Заражённые нарывы будут извергать проклятое пламя в направлении ближайшего врага
 			'''
 	}
 
@@ -1056,12 +1056,11 @@ Items: {
 		DisplayName: Звёздный рифф
 		Tooltip:
 			'''
-			Sends out homing stars, that split into homing shards
-			Playing success will increase the number of shards
+			Выпускает самонаводящиеся звёзды, разлетающиеся на несколько самонаводящихся осколков при попадании по врагу
+			Удары в такт будут постепенно увеличивать количество осколков, разлетающихся из звёзд
 			Нажмите ПКМ, чтобы сыграть рифф [c/00FFC8:«Interstellar Stomper»]!
-			While the riff is active, stars rain down from above
-			Homings shard count is doubled while the riff is active
-			Time your attacks during the riff to reduce the cooldown
+			Пока рифф активен, с неба будут падать самонаводящиеся звёзды, а количество осколков из выпускаемых вами звёзд увеличивается в 2 раза
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
@@ -1069,11 +1068,11 @@ Items: {
 		DisplayName: Едкие волны
 		Tooltip:
 			'''
-			Launches floating toxic clouds that inflict [cbuff:CalamityMod/SulphuricPoisoning] and [cbuff:CalamityMod/Irradiated] on hit
-			The clouds will pierce through enemies based on your additional string weapon bounces
+			Выпускает парящие ядовитые облака, накладывающие дебаффы [cbuff:CalamityMod/SulphuricPoisoning] и [cbuff:CalamityMod/Irradiated]
+			Облака будут пронзать врагов на величину, равную вашему количеству дополнительных отскоков струнных инструментов
 			Нажмите ПКМ, чтобы сыграть рифф [c/37C300:«Toxic Wisdom»]!
-			While the riff is active, a sulphurous vortex summons acid sharkrons from above
-			Time your attacks during the riff to reduce the cooldown
+			Пока рифф активен, рядом с вами будет парить сернистый вихрь, а с неба на ближайших врагов будут падать ядовитые акулоны
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
@@ -1095,12 +1094,12 @@ Items: {
 		DisplayName: Фильтр скверны
 		Tooltip:
 			'''
-			Electronic weapons have 10% reduced damage, but 50% increased playing speed
-			15% increased symphonic damage for weapons that are not Electronic
-			10% increased symphonic critical chance
-			Increases maximum inspiration by 4
-			Symphonic damage has a 10% chance to increase the level of one of your active empowerments
-			This effect can only trigger once every 2.5 seconds
+			Снижает урон электрических инструментов на 10%, но увеличивает скорость их игры на 50%
+			Увеличивает урон всех симфонических инструментов, кроме электрических, на 15%
+			Увеличивает шанс симфонического критического удара на 10%
+			Увеличивает максимальный запас вдохновения на 4 очка
+			Нанесение симфонического урона с 10% шансом сможет увеличить уровень одного из наложенных на вас усилений на 1
+			Этот эффект можно активировать каждые 2,5 секунды
 			'''
 	}
 
@@ -1177,11 +1176,11 @@ Items: {
 		DisplayName: Астерион
 		Tooltip:
 			'''
-			Creates a branching fractal of starlight around you
-			This starlight occasionally grants you Starbursts on successful enemy hits
-			Press <right> with enough Starbursts to create Asterion
-			Asterion consumes Starburts quickly, but releases constant stellar pulses
-			These pulses heal you and allies in range, and inflict [cbuff:CalamityMod/Voidfrost] on enemies
+			Создаёт ветвистый фрактал звёздного света вокруг вас
+			Этот свет будет периодически давать вам звёздные вспышки при попадании по врагу
+			Нажмите ПКМ с достаточным количеством звёздных вспышек, чтобы вызвать Астериона
+			Астерион стремительно расходует звёздные вспышки, но взамен постоянно выпускает звёздные импульсы
+			Эти импульсы исцеляют вас и ближайших союзников, а также накладывают дебафф [cbuff:CalamityMod/Voidfrost] на врагов
 			«Верный, словно пёс»
 			'''
 	}
@@ -1206,12 +1205,13 @@ Items: {
 		DisplayName: Ледниковый косец
 		Tooltip:
 			'''
-			Hold <left> to spin the scythe
-			Press <right> to slam the scythe, sending out a massive wave of ice
+			Удерживайте ЛКМ, чтобы вращать косой
+			Нажмите ПКМ, чтобы с размаха ударить косой, высвобождая массивную волну льда
 			При попадании накладывает дебафф [cbuff:Frostburn]
 			'''
-		Cooldown: Ледниковый удар перезаряжается
 	}
+
+	HealerItems.Scythes.GlacialHarvester.Cooldown: Перезарядка ледникового удара
 
 	Aphelion: {
 		DisplayName: Афелий
@@ -1229,6 +1229,7 @@ Items: {
 		DisplayName: Таумономикон
 		Tooltip: ""
 	}
+
 }
 
 Projectiles: {
