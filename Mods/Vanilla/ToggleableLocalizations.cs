@@ -160,8 +160,14 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath == @"JAtRT\Localization\HypnosMod\ru-RU_Mods.HypnosMod.hjson")
 					continue;
 
-				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.HasMod("InfernalEclipseAPI"))
-				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\"))
+				// IEoR
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.TryGetMod("InfernalEclipseAPI", out Mod iEoR) || iEoR.Version != new Version(0, 10, 8))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\ru-RU\"))
+					continue;
+
+				// IEoR Test
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.TryGetMod("InfernalEclipseAPI", out Mod iEoRTest) || iEoRTest.Version < new Version(0, 10, 8, 1))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\Beta\ru-RU\"))
 					continue;
 
 				if (!JARTLocalizationConf.Instance.ToolsPrefixesFix
@@ -446,8 +452,14 @@ public class ToggleableLocalizations : OnPatcher
 
 				// 1.6
 
-				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.HasMod("InfernalEclipseWeaponsDLC"))
-				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\"))
+				// Infernal Arsenal; IA
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.TryGetMod("InfernalEclipseWeaponsDLC", out Mod iA) || iA.Version != new Version(0, 6, 0, 4))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\ru-RU_InfernalEclipseWeaponsDLC\"))
+					continue;
+
+				// IA Test
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.TryGetMod("InfernalEclipseWeaponsDLC", out Mod iATest) || iATest.Version < new Version(0, 7))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\Beta\"))
 					continue;
 
 				if ((!JARTLocalizationConf.Instance.AdditionalRelicsLocalization || !ModLoader.HasMod("AdditionalRelics"))

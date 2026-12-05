@@ -18,7 +18,7 @@ Buffs: {
 
 	GuardianHealerBeamBuff: {
 		DisplayName: Благословение стража-целительницы
-		Description: На вас действует осквернённое благословение
+		Description: Вы находитесь под воздействием осквернённого благословения
 		ItemTooltip: Увеличивает сопротивление урону на 10% и скорость регенерации здоровья на 5 ед./сек
 	}
 
@@ -623,7 +623,7 @@ Items: {
 
 	WindReaver: {
 		DisplayName: Ветробой
-		Tooltip: Во время вращения периодически высвобождает воздушную волну в направлении курсора
+		Tooltip: Во время вращения периодически высвобождает волну воздуха в направлении курсора
 	}
 
 	TrueSquirrelScarf: {
@@ -656,7 +656,7 @@ Items: {
 			Восстанавливает 100 ед. здоровья
 			{$CommonItemTooltip.MediumStats}
 			«Великолепное медузное желе
-			Кто-то наверно даже скажет, что из него модно приготовить самый вкусный бургер на всём морском дне»
+			Кто-то наверное даже скажет, что из него можно приготовить самый вкусный бургер на всём морском дне»
 			'''
 	}
 
@@ -676,7 +676,7 @@ Items: {
 			'''
 			Нажмите ЛКМ, чтобы раскручивать косу, постепенно увеличивая её скорость
 			При достижении максимальной скорости вращения коса вырывается из ваших рук и бросается в направлении ближайшего к курсору врага
-			При попадании по врагу коса вызывает массивный взрыв Once at maximum speed, it will launch itself into the nearest enemy and explode for a massive area of effect
+			При попадании по врагу коса вызывает массивный взрыв
 			«Ядро Танатоса, пересобранное в качестве косы»
 			'''
 	}
@@ -757,7 +757,7 @@ Items: {
 	}
 
 	GoldenBatDroppings: {
-		DisplayName: Droppings золотой летучей мыши
+		DisplayName: Помёт золотистой летучей мыши
 		Tooltip:
 			'''
 			Увеличивает количество выпадающих с врагов монет на 25%
@@ -765,22 +765,22 @@ Items: {
 			Увеличивает урон в зависимости от количества и качества монет, находящихся в инвентаре (только в слотах для монет)
 			Этот бонус увеличивается до 50% в режиме адреналина
 			При смерти навсегда отнимает 25% от вашего запаса монет (50% на сложности Мастер или в режиме Смерть)
-			«У этой мыши должно быть отлично развиты её летучие мышцы, раз у неё получилось оставить такое»
+			«У той мыши должно быть отлично развиты её летучие мышцы, раз она смогла оставить такое»
 			'''
 	}
 
 	VerdurantBloom: {
-		DisplayName: Зеленеющий росток Verdurant Bloom
-		Tooltip: Fire a spread of various flower petals
+		DisplayName: Зазеленевший цветок
+		Tooltip: Выпускает веерообразный шквал различных цветочных лепестков
 	}
 
 	CosmicInjector: {
 		DisplayName: Космическая инъекция
 		Tooltip:
 			'''
-			Rapid fires both healing and damaging needles
+			Стремительно стреляет одновременно исцеляющими и наносящими урон шприцевыми иглами
 			При попадании накладывает дебафф [cbuff:CalamityMod/GodSlayerInferno]
-			Uses Syringes as ammo
+			Расходует шприцы в качестве боеприпасов
 			'''
 	}
 
@@ -795,7 +795,7 @@ Items: {
 
 	GraspofVoid: {
 		DisplayName: Ветвь пустоты
-		Tooltip: Fires a shard of void essence, inflicting [cbuff:ShadowFlame] on hit
+		Tooltip: Выпускает пустотную эссенцию, накладывающую дебафф [cbuff:ShadowFlame]
 	}
 
 	PhantasmalEdge: {
@@ -891,15 +891,15 @@ Items: {
 		DisplayName: Драконья сила
 		Tooltip:
 			'''
-			Consumes inspiration rapidly as you channel an inferno to your cursor
-			Нажмите ПКМ, чтобы проиграть рифф [c/FF4500:«Roar of the Jungle Dragon»]!
-			While the riff is active, the inferno this weapon unleases is amplified
+			Стремительно расходует вдохновение, чтобы направлять его в виде инфернальной энергии в точку курсора
+			Нажмите ПКМ, чтобы сыграть рифф [c/FF4500:«Roar of the Jungle Dragon»]!
+			Пока рифф активен, инферно, выпускаемое этим оружием, усиливается
 			'''
 	}
 
 	Lamentation: {
 		DisplayName: Горе
-		Tooltip: Выпускает гигашар серного пламени, накладывающий дебафф [cbuff:CalamityMod/BrimstoneFlames]
+		Tooltip: Выпускает самонаводящийся гигашар серного пламени, накладывающий дебафф [cbuff:CalamityMod/BrimstoneFlames]
 	}
 
 	Virusprayer: {
@@ -959,13 +959,13 @@ Items: {
 	}
 
 	ScourgesFrets: {
-		DisplayName: Scourge's Frets
+		DisplayName: Лад бича
 		Tooltip:
 			'''
-			Sends out bouncing sound waves that appear to be made out of sand
-			Нажмите ПКМ, чтобы проиграть рифф [c/34C9EB:«Guardian of the Former Seas»]!
-			While the riff is active, attacks from this guitar are twice as large and deal 25% more damage
-			Time your attacks during the riff to reduce the cooldown
+			Выпускает отскакивающие звуковые волны, которые выглядят так, будто сделаны из песка
+			Нажмите ПКМ, чтобы сыграть рифф [c/34C9EB:«Guardian of the Former Seas»]!
+			Пока рифф активен, размер и урон атак увеличивается на 25%
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
@@ -1000,8 +1000,8 @@ Items: {
 		Tooltip:
 			'''
 			Удерживайте ЛКМ, чтобы вызвать массивную кривую волную
-			Нажмите ПКМ, чтобы проиграть рифф [c/501eb4:«Universal Collapse»]!
-			Пока рифф активен все игроки в радиусе его действия получают бесконечный полёт
+			Нажмите ПКМ, чтобы сыграть рифф [c/501eb4:«Universal Collapse»]!
+			Пока рифф активен, все игроки в радиусе его действия получают бесконечный полёт
 			'''
 	}
 
@@ -1020,21 +1020,21 @@ Items: {
 			'''
 			Whistles out a cursed burst of noise
 			Has a chance to shoot vile spit
-			Нажмите ПКМ, чтобы проиграть рифф [c/50477e:«Filthy Mind»]!
+			Нажмите ПКМ, чтобы сыграть рифф [c/50477e:«Filthy Mind»]!
 			While the riff is active, infected pustules spawn around you
 			Infected pustules will spew cursed fire at the nearest enemy
 			'''
 	}
 
 	Shredder: {
-		DisplayName: Shredder
+		DisplayName: Шредер
 		Tooltip:
 			'''
-			Sends out bloody shockwaves
-			Нажмите ПКМ, чтобы проиграть рифф [c/AA1111:«Blood Coagulant»]!
-			While the riff is active, all players in range have life steal
-			Time your attacks during the riff to reduce the cooldown
-			Missed timings during the riff do not reduce the cooldown, but also do not reduce your damage
+			Выпускает кровавые щупальца в направлении курсора
+			Нажмите ПКМ, чтобы сыграть рифф [c/AA1111:«Blood Coagulant»]!
+			Пока рифф активен, все в радиусе его действия получают временную возможность похищать здоровье
+			Удары в такт во время действия риффа снижают время его перезарядки
+			Удары не в такт во время действия риффа не снижают время перезарядки, но одновременно с этим и не снижают урон
 			'''
 	}
 
@@ -1053,12 +1053,12 @@ Items: {
 	}
 
 	StellarRiff: {
-		DisplayName: Stellar Riff
+		DisplayName: Звёздный рифф
 		Tooltip:
 			'''
 			Sends out homing stars, that split into homing shards
 			Playing success will increase the number of shards
-			Нажмите ПКМ, чтобы проиграть рифф [c/00FFC8:«Interstellar Stomper»]!
+			Нажмите ПКМ, чтобы сыграть рифф [c/00FFC8:«Interstellar Stomper»]!
 			While the riff is active, stars rain down from above
 			Homings shard count is doubled while the riff is active
 			Time your attacks during the riff to reduce the cooldown
@@ -1071,7 +1071,7 @@ Items: {
 			'''
 			Launches floating toxic clouds that inflict [cbuff:CalamityMod/SulphuricPoisoning] and [cbuff:CalamityMod/Irradiated] on hit
 			The clouds will pierce through enemies based on your additional string weapon bounces
-			Нажмите ПКМ, чтобы проиграть рифф [c/37C300:«Toxic Wisdom»]!
+			Нажмите ПКМ, чтобы сыграть рифф [c/37C300:«Toxic Wisdom»]!
 			While the riff is active, a sulphurous vortex summons acid sharkrons from above
 			Time your attacks during the riff to reduce the cooldown
 			'''
@@ -1081,9 +1081,9 @@ Items: {
 		DisplayName: Участь божья
 		Tooltip:
 			'''
-			Thanks to the entire team, everyone who supported, and those who all play the mod and keep it alive!
-			The confines of this painting is not enough to fit the entire team
-			[c/999999:Удерживайте Shift для просмотра списка бывших и текущих разработчиков]
+			Спасибо всей нашей команде, всем, кто поддерживал, а также всем, кто играет в наш мод и не позволяет ему остаться забытым!
+			Эта картина слишком мала, чтобы вместить всю команду
+			[c/999999:Удерживайте Shift, чтобы увидеть список бывших и текущих разработчиков]
 			'''
 		Donors: Покровители
 		Artists: Художники
@@ -1092,7 +1092,7 @@ Items: {
 	}
 
 	ProfanityFilter: {
-		DisplayName: Profanity Filter
+		DisplayName: Фильтр скверны
 		Tooltip:
 			'''
 			Electronic weapons have 10% reduced damage, but 50% increased playing speed
@@ -1125,9 +1125,9 @@ Items: {
 			Все игроки в области действия восстанавливают здоровье на величину, равную {0} ед. + количество вашего бонусного исцеления, умноженное на 4
 			Все члены команды получают на 50% больше лечения
 			Когда вы держите кристалл в руках, снижается урон всех миньонов и стражей, ваша защита, а также увеличивается получаемый вами урон
-			[c/FF8C00:Я никогда прежде не знала доброты. Ни сверстники, ни семья не проявляли ко мне сострадания]
+			[c/FF8C00:«Я никогда прежде не знала доброты. Ни сверстники, ни семья не проявляли ко мне сострадания]
 			[c/FF8C00:Я мечтала о ком-то, кому могла бы довериться. О ком-то, чьё присутствие развеяло бы мои тревоги]
-			[c/FF8C00:И когда при нашей встрече я увидела Её лучезарную улыбку, я поняла — я наконец нашла то, что искала]
+			[c/FF8C00:И когда при нашей встрече я увидела Её лучезарную улыбку, я поняла — я наконец нашла то, что искала»]
 			'''
 		DisplayName: Реликвия сближения
 	}
@@ -1135,9 +1135,9 @@ Items: {
 	CorroslimeBass: {
 		Tooltip:
 			'''
-			Sends out bouncing corroslime balls
-			Press <right> to split balls into {0} smaller balls
-			This process can be done {1} times
+			Выпускает прыгучие искослизневые шары в направлении курсора
+			Нажмите ПКМ, чтобы разделить выпущенные шары на {0} более мелких шара
+			В общей сумме выпущенные шары можно разделить до {1} раз
 			'''
 		DisplayName: Бас-гитара искослизня
 	}
@@ -1146,22 +1146,22 @@ Items: {
 		DisplayName: Гобой багрослизня
 		Tooltip:
 			'''
-			Shoots sticky crimslime darts
-			After {0} seconds the darts will explode
+			Выпускает липкие багрослизневые дротики, вонзающиеся во врагов при попадании
+			Дротики взрываются после {0} секунд нахождения во враге
 			'''
 	}
 
 	StringsofOblivion: {
-		DisplayName: Strings of Oblivion
+		DisplayName: Струны забвения
 		Tooltip: ""
 	}
 
 	WulfrumGuitar: {
 		Tooltip:
 			'''
-			Shoots bouncing sound waves
-			Press <right> to return the waves
-			Returning waves will ignore tiles
+			Выпускает отскакивающие от поверхностей звуковые волны
+			Нажмите ПКМ, чтобы притянуть волны к себе
+			Притягивающиеся волны могут пролетать сквозь блоки
 			'''
 		DisplayName: Вульфрумовая гитара
 	}
@@ -1174,7 +1174,7 @@ Items: {
 	InspirationSingularity.DisplayName: Сингулярность вдохновения
 
 	Asterion: {
-		DisplayName: Asterion
+		DisplayName: Астерион
 		Tooltip:
 			'''
 			Creates a branching fractal of starlight around you
@@ -1182,7 +1182,7 @@ Items: {
 			Press <right> with enough Starbursts to create Asterion
 			Asterion consumes Starburts quickly, but releases constant stellar pulses
 			These pulses heal you and allies in range, and inflict [cbuff:CalamityMod/Voidfrost] on enemies
-			«As loyal as a hound»
+			«Верный, словно пёс»
 			'''
 	}
 
@@ -1190,16 +1190,16 @@ Items: {
 		DisplayName: Грибные кастаньеты
 		Tooltip:
 			'''
-			Alternating castanet clicks spray lingering fungal spores
-			Нажмите ПКМ, чтобы проиграть рифф [c/00FFFF:«1NF3S+@+!0N»!]
-			During the riff, your castanets become Crabulon's claws while spores rain from above
-			«Sounds like crab claws!»
+			Атакует 2 сменяющимися кастаньетами, которые выпускают грибные споры в направлении щелчков
+			Нажмите ПКМ, чтобы сыграть рифф [c/00FFFF:«1NF3S+@+!0N»!]
+			Пока рифф активен, ваши кастаньеты превращаются в клешни Крабулона, а с неба начинают сыпаться грибные споры
+			«Звучат в точности как клешни краба!»
 			'''
 	}
 
 	CantStopWontStop: {
 		DisplayName: «Cant Stop Wont Stop»
-		Tooltip: И песня больше не утихнет...!
+		Tooltip: И песня больше не утихнет..!
 	}
 
 	GlacialHarvester: {
@@ -1913,7 +1913,7 @@ DisableMe: "[i:Wrench][c/FFFF0A:If you would like to stop getting these messages
 
 Riffs: {
 	Cooldown: Перезарядка риффа
-	EmpowermentsHeader: Игра риффа даёт вам следующие усиления:
+	EmpowermentsHeader: Игра риффа усиливает игроков следующими бонусами:
 }
 
 DamageClasses: {
