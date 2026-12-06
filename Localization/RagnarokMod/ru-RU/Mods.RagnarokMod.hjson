@@ -720,8 +720,8 @@ Items: {
 	}
 
 	NewLichRequirement: {
-		DisplayName: Новые условия для боя с Личом New Lich Requirement
-		Tooltip: ты... эээ... не должен был увидеть этого you're uhhhh... not supposed to see this
+		DisplayName: Новое условие для призыва Лича
+		Tooltip: ...Ты не должен был это увидеть
 	}
 
 	EldritchShellFragment: {
@@ -1372,91 +1372,95 @@ Projectiles: {
 
 Configs: {
 	BossProgressionConfig: {
-		DisplayName: Boss Progression Config
-		Headers.BossProgressionChanges: Boss Progression Changes
+		DisplayName: Конфигурация боссовой прогрессии
+		Headers.BossProgressionChanges: Изменения боссовой прогрессии
 
 		GrandFlareGun: {
-			Label: Grand Thunder Bird Recipe Change
-			Tooltip: Changes Grand Flare Gun and Storm Flare to require Stormlion Mandibles rather than Vulture Feathers. Defaults to True
+			Label: "[i:ThoriumMod/GrandFlareGun][i:ThoriumMod/StormFlare] Изменение призывалки громовой птицы"
+			Tooltip: Меняет рецепты создания Великой сигнальной ракетницы и штормовой сигнальной ракеты, чтобы те требовали жвала штормового льва вместо когтей.
 		}
 
 		DesertMedallion: {
-			Label: Desert Scourge Recipe Change
-			Tooltip: Changes Desert Medallion to use Sandstone Ingots from the Grand Thunder Bird. Defaults to True
+			Label: "[i:CalamityMod/DesertMedallion] Изменение призывалки Пустынного бича"
+			Tooltip: Меняет рецепт создания пустынного медальона, чтобы тот требовал песчаниковые слитки с Великой громовой птицы.
 		}
 
 		DecapoditaSprout: {
-			Label: Crabulon Recipe Change
-			Tooltip: Changes Decapodita Sprout to use Pearl Shards, Storm Feathers, and Queen Jelly. Defaults to True
+			Label: "[i:CalamityMod/DecapoditaSprout] Изменение призывалки Крабулона"
+			Tooltip: Меняет рецепт создания ракообразного ростка, чтобы тот требовал осколки жемчуга, штормовые перья и королевское желе.
 		}
 
 		MarbleGranite: {
-			Label: Granite Energy Storms and Buried Champion Recipe Changes
-			Tooltip: Changes Ancient Blade and Unstable Core to require Aerialite Bars. Defaults to True
+			Label: "[i:ThoriumMod/AncientBlade][i:ThoriumMod/UnstableCore] Изменение призывалок воителя и шторма"
+			Tooltip: Меняет рецепты создания древнего клинка и нестабильного ядра, чтобы те требовали аэриалитовые слитки.
 		}
 
 		OverloadedSludge: {
-			Label: Slime God Recipe Change
-			Tooltip: Changes Overloaded Sludge to use Enchanted Marble and Empowered Granite. Defaults to True
+			Label: "[i:CalamityMod/OverloadedSludge] Изменение призывалки Бога слизней"
+			Tooltip: Меняет рецепт создания перегруженной слякоти, чтобы та требовала зачарованный мрамор и усиленный гранит.
 		}
 
 		StarCaller: {
-			Label: Star Scouter Recipe Change
-			Tooltip: Changes Star Caller to use Aerialite Bars and the evil boss material. Defaults to True
+			Label: "[i:ThoriumMod/StarCaller] Изменение призывалки Звёздного разведчика"
+			Tooltip: Меняет рецепт создания звёздного передатчика, чтобы тот требовал аэриалитовые слитки и материал с босса мирового зла.
 		}
 
 		CryoKey: {
-			Label: Cryogen Recipe Change
-			Tooltip: Changes Cryo Key to use Strider Fangs. Defaults to True
+			Label: "[i:CalamityMod/CryoKey] Изменение призывалки Криогена"
+			Tooltip: Меняет рецепт создания Криоключа, чтобы тот требовал клыки шагателя.
 		}
 
 		MechBosses: {
-			Label: Mech Bosses Recipe Change
-			Tooltip: Changes Mechanical Eye, Worm, and Skull to each require a Strange Alien Motherboard. Defaults to True
+			Label: "[i:MechanicalEye][i:MechanicalWorm][i:MechanicalSkull] Изменение призывалок механических боссов"
+			Tooltip: Меняет рецепты создания механического глаза, червя и черепа, чтобы те требовали подозрительную матплату.
 		}
 
 		Lich: {
-			Label: Lich Summon Change
-			Tooltip: Changes the Ancient Phylactory to require Essence of Havoc to summon the Lich rather than pumpkins. Defaults to True
+			Label: "[i:ThoriumMod/AncientPhylactery] Изменение способа призыва Лича"
+			Tooltip: Меняет требование для активации древней филактерии, призывающей Лича, чтобы та требовала эссенции хаоса вместо тыкв.
 		}
 
 		CharredIdol: {
-			Label: Brimstone Elemental Recipe Change
-			Tooltip: Changes Charred Idol to require a Void Heart. Defaults to True
+			Label: "[i:CalamityMod/CharredIdol] Изменение призывалки Серного элементаля"
+			Tooltip: Меняет рецепт создания обугленного идола, чтобы тот требовал пустотное сердце.
 		}
 
 		Seafood: {
-			Label: Aquatic Scourge Recipe Change
-			Tooltip: Changes Seafood to require Queen Jelly. Defaults to True
+			Label: "[i:CalamityMod/Seafood] Изменение призывалки Акватического бича"
+			Tooltip: Меняет рецепт создания морепродукта, чтобы тот требовал королевское желе.
 		}
 
 		EyeOfDesolation: {
-			Label: Calamitas Clone Recipe Change
-			Tooltip: Changes Eye of Desolation to require Voidseer's Pearl. Defaults to True
+			Label: "[i:CalamityMod/EyeOfDesolation] Изменение призывалки Клона Каламитас"
+			Tooltip: Меняет рецепт создания глаза опустошения, чтобы тот требовал жемчужину пустотного провидца.
 		}
 
 		DeathWhistle: {
-			Label: Ravager Recipe Change
-			Tooltip: Changes Death Whistle to require Cursed Cloth. Defaults to True
+			Label: "[i:CalamityMod/DeathWhistle] Изменение призывалки Разрушителя"
+			Tooltip: Меняет рецепт создания свистка смерти, чтобы тот требовал проклятую ткань.
 		}
 
 		DoomSayerCoin: {
-			Label: Primordials Recipe Change
-			Tooltip: Changes Doom Sayer's Coin to require Ashes of Calamity. Defaults to True
+			Label: "[i:ThoriumMod/DoomSayersCoin] Изменение призывалки Первородных"
+			Tooltip: Меняет рецепт создания монеты вестника рока, чтобы та требовала пепел бедствия.
 		}
 
 		RuneOfKos: {
-			Label: Providence Spawning Changes
-			Tooltip: Changes Mark of Providence recipe to require Divine Geodes and Primordials Essences, and makes it no longer drop from Providence. Defaults to True
+			Label: "[i:CalamityMod/MarkofProvidence] Изменение призывалки Провиденс"
+			Tooltip:
+				'''
+				Меняет рецепт создания знака Провиденс, чтобы тот требовал божественные жеоды и эссенции Первородных.
+				В дополнение не позволяет выпадать этому знаку с самой Провиденс.
+				'''
 		}
 	}
 
 	ClassBalancerConfig: {
-		DisplayName: Class Balancer Config
+		DisplayName: Конфигурация балансировки классов
 
 		Headers: {
-			ClassBalanceChanges: Class Balance Changes
-			ClassMechanicChanges: Class Mechanic Changes
+			ClassBalanceChanges: Изменения балансировки классов
+			ClassMechanicChanges: Изменения механик классов
 		}
 
 		HealerDamageModifier: {
@@ -1517,20 +1521,21 @@ Configs: {
 	}
 
 	ItemBalancerConfig: {
-		DisplayName: Item Balancer Config
-		Headers.ItemBalanceChanges: Item Balance Changes Header
+		DisplayName: Конфигурация балансировки предметов
+		Headers.ItemBalanceChanges: Изменения баланса предметов
 
 		OmegaCore: {
-			Label: Omega Core
-			Tooltip: Nerfs the movement speed bonus of Omega Core to keep it more balanced for the further progression in the game.
+			Label: Омега-ядро
+			Tooltip: Ослабляет бонус к скорости передвижения от Омега-ядра, чтобы то не было слишком сильным и не слишком сильно облегчало последующее прохождение.
 		}
 
 		genericweaponchanges: {
-			Label: Generic Weapon Tweaks
-			Tooltip: Applies general weapon rebalances.
+			Label: Базовые изменения оружия
+			Tooltip: Включает общие изменения баланса для оружия из Calamity и Thorium.
 		}
 	}
 
+	# не переводить, т.к. не отображается
 	UIConfig: {
 		DisplayName: Конфигурация интерфейса
 
@@ -1556,7 +1561,11 @@ Configs: {
 
 		item_deduplication_mode: {
 			Label: Дублирование предметов из Calamity Bard & Healer
-			Tooltip: Select which item recipes of duplicate items are loaded. Off enables both mod versions.
+			Tooltip:
+				'''
+				Позволяет выбрать, из каких модов «дублирующиеся» предметы будут загружаться.
+				При отключении загружает дубликаты из обоих модов.
+				'''
 		}
 	}
 
@@ -1600,7 +1609,7 @@ Configs: {
 
 		bossstatstweak: {
 			Label: Изменение характеристик боссов
-			Tooltip: Select if Thorium bosses receive stat tweaks (attack damage, health, defense, damage reduction) for Calamity scaling.
+			Tooltip: Включите, если боссы Thorium получают усиления характеристик (урон, здоровье, защита, сопротивление урону) от сложностей Calamity.
 		}
 
 		bossrush: {
@@ -1764,6 +1773,7 @@ Configs: {
 		}
 	}
 
+	# не переводить, т.к. не отображается
 	DebugConfig: {
 		DisplayName: Конфигурация отладки
 		Headers.Debugging: Отладка
@@ -1799,6 +1809,7 @@ Configs: {
 		}
 	}
 
+	# не переводить, т.к. похуй и не отображается
 	AprilChaos: {
 		DisplayName: Апрельский хаос
 
@@ -1906,11 +1917,11 @@ Configs: {
 	}
 }
 
-WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:Help us complete the official ][c/B428FF:Ragnarok Mod][c/FF2929: wiki at ][c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
-FandomWarning: "[i:GolfCupFlagRed][c/B428FF:Ragnarok Mod ][c/FF2929:has never had a Fandom wiki. Any information from Fandom may be inaccurate!][i:GolfCupFlagRed]"
-DiscordInvite: "[i:WireKite][c/9696FF:Join the official ][c/B428FF:Ragnarok Mod][c/9696FF: Discord! ][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
-PatreonAd: "[i:LuckyCoin][c/96FF96:If you enjoy the mod, consider supporting us on Patreon: ][c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
-DisableMe: "[i:Wrench][c/FFFF0A:If you would like to stop getting these messages, you can disable them in the config in your pause menu!][i:Wrench]"
+WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:Вы можете помочь нам заполнить официальную вики мода] [c/B428FF:Ragnarok] [c/FF2929:по ссылке:] [c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
+FandomWarning: "[i:GolfCupFlagRed][c/FF2929:У] [c/B428FF:Ragnarok] [c/FF2929:никогда не было вики на Fandom. Любая информация с ранее упомянутого сайта может содержать неточности!][i:GolfCupFlagRed]"
+DiscordInvite: "[i:WireKite][c/9696FF:Советует посетить официальный Discord-сервер][c/B428FF:Ragnarok Mod][c/9696FF:! ][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
+PatreonAd: "[i:LuckyCoin][c/96FF96:Если вам действительно понравился мод, вы можете поддержать нашу команду на Patreon:] [c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
+DisableMe: "[i:Wrench][c/FFFF0A:Если вы не хотите больше видеть эти сообщения, вы можете отключить их в конфигурации Ragnarok!][i:Wrench]"
 
 Riffs: {
 	Cooldown: Перезарядка риффа
