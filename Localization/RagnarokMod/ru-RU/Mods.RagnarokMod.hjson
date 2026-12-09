@@ -842,7 +842,7 @@ Items: {
 		DisplayName: Элементальный жнец
 		Tooltip:
 			'''
-			Во время вращения выпускает самонаводящиеся снаряды, накладывающие дебафф [rbuff:CalamityMod/ElementalMix]
+			Во время вращения выпускает самонаводящиеся снаряды, накладывающие дебафф [cbuff:CalamityMod/ElementalMix]
 			Нажмите ПКМ, чтобы дать себе и своим союзникам 1 названных ниже элеменатльных усилений на 10 секунд:
 			[rbuff:RagnarokMod/ScytheAirBuff]
 			[rbuff:RagnarokMod/ScytheBrimstoneBuff]

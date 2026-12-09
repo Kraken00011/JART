@@ -14,17 +14,41 @@ internal class RagnarokModPrefixes : ModSystem
         {
             tru.Call("AddFeminineItems", ragMod, new string[]
             {
-                ""
+                "SigilOfACruelWorld",
+                "SirenScale",
+                "ElysianSong",
+                "Korobeiniki",
+                "BlazingDrumBeat",
+                "DrumStick",
+                "CorroslimeBass",
+                "DragonForce",
+                "WulfrumGuitar",
+                "InfectedOcarina",
+                "CosmicInjector",
+                "GraspofVoid",
+                "IrradiantInfinity",
+                "Prisma",
+                "AuricGreatscythe",
+                "BrimScythe",
+                "MarbleScythe",
+                "PhantasmalEdge",
+                "ProfanedScythe"
             });
             
             tru.Call("AddNeuterItems", ragMod, new string[]
             {
-                ""
+                "AnahitasArpeggioOverride",
+                "Lamentation",
+                "UnbreakableCombatUkulele",
+                "LeviathanHeart"
             });
 
             tru.Call("AddPluralItems", ragMod, new string[]
             {
-                ""
+                "UniversalHeadset",
+                "ToxicWaves",
+                "LucentGemini",
+                "FungalCastanets"
             });
         }
     }

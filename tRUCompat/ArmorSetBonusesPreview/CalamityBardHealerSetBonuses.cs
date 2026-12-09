@@ -54,7 +54,7 @@ internal class CalamityBardHealerSetBonuses : ModSystem
 
                 tru.Call("AddArmorSetBonusPreview", calBardHealer.Find<ModItem>("IntergelacticCloche").Type, (Func<string>)(() =>
                 {
-                    string intergelacticAll = Language.GetTextValue("Mods.CatalystMod.ArmorSetBonus.IntergelacticAll", "[Межгелектический бонус комплекта]");
+                    string intergelacticAll = Language.GetTextValue("Mods.CatalystMod.ArmorSetBonus.IntergelacticAll", "клавишу [Межгелектический бонус комплекта]");
                     string intergelacticRadiant = Language.GetTextValue("Mods.CalamityBardHealer.Items.IntergelacticCloche.SetBonus");
 
                     return $"{intergelacticAll}\n{intergelacticRadiant}";
@@ -62,7 +62,7 @@ internal class CalamityBardHealerSetBonuses : ModSystem
 
                 tru.Call("AddArmorSetBonusPreview", calBardHealer.Find<ModItem>("IntergelacticProtectorHelm").Type, (Func<string>)(() =>
                 {
-                    string intergelacticAll = Language.GetTextValue("Mods.CatalystMod.ArmorSetBonus.IntergelacticAll", "[Межгелектический бонус комплекта]");
+                    string intergelacticAll = Language.GetTextValue("Mods.CatalystMod.ArmorSetBonus.IntergelacticAll", "клавишу [Межгелектический бонус комплекта]");
                     string intergelacticSymphonic = Language.GetTextValue("Mods.CalamityBardHealer.Items.IntergelacticProtectorHelm.SetBonus");
 
                     return $"{intergelacticAll}\n{intergelacticSymphonic}";
@@ -190,7 +190,7 @@ internal class CalamityBardHealerSetBonuses : ModSystem
 
             tru.Call("AddArmorSetBonusPreview", calBardHealer.Find<ModItem>("GodSlayerDeathsingerCowl").Type, (Func<string>)(() =>
             {
-                object[] args = ["[Простанственный скачок]", 45];
+                object[] args = ["клавишу [Простанственный скачок]", 45];
                 string godSlayerCommon = Language.GetTextValue("Mods.CalamityMod.Items.Armor.PostMoonLord.GodSlayerChestplate.CommonSetBonus", args);
 
                 return Language.GetTextValue("Mods.CalamityBardHealer.Items.GodSlayerDeathsingerCowl.SetBonus") + "\n" + godSlayerCommon;
