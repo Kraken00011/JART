@@ -486,6 +486,10 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath.Contains(@"JAtRT\Localization\RagnarokMod\"))
 					continue;
 
+				if ((!JARTLocalizationConf.Instance.ThoriumGemTreesFix || !ModLoader.HasMod("ThoriumGemTrees"))
+				&& modpath.Contains(@"JAtRT\Localization\ThoriumGemTrees\"))
+					continue;
+
 				using Stream stream = tModFile.GetStream(translationFile);
 				using StreamReader streamReader = new StreamReader(stream, Encoding.UTF8, true);
 

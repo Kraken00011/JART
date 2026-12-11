@@ -573,6 +573,11 @@ Configs: {
 			Label: "The Depths"
 			Tooltip: Включает фикс перевода мода The Depths.
 		}
+
+		ThoriumGemTreesFix: {
+			Label: "Thorium Gem Trees"
+			Tooltip: Включает фикс перевода мода Thorium Gem Trees.
+		}
 	}
 
 	JARTClientCfg: {

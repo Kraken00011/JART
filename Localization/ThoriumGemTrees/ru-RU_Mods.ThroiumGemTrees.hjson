@@ -1,0 +1,16 @@
+Tiles: {
+	AquamarineTree.MapEntry: "{$MapObject.Tree}"
+	OpalTree.MapEntry: "{$MapObject.Tree}"
+}
+
+Items: {
+	AquamarineGemcorn: {
+		DisplayName: Аквамариновый жёлудь
+		Tooltip: ""
+	}
+
+	OpalGemcorn: {
+		DisplayName: Опаловый жёлудь
+		Tooltip: ""
+	}
+}

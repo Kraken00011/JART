@@ -558,6 +558,11 @@ public class JARTLocalizationConf : ModConfig
     [DefaultValue(true)]
     public bool TheDepthsFix;
 
+    // Thorium Gem Trees
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool ThoriumGemTreesFix;
+
     // Tools Prefixes
     [ReloadRequired]
     [DefaultValue(true)]
