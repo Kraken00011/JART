@@ -34,10 +34,9 @@ public partial class RagnarokGlobalItem : GlobalItem
 
             bool bard = tooltip.Text.Contains(bardBonus);
             bool healer = tooltip.Text.Contains(healerBonus);
-            bool intergelAll = tooltip.Text.Contains(Language.GetTextValue("Mods.CatalystMod.ArmorSetBonus.IntergelacticMelee"));
 
-            if (intergelAll)
-                tooltip.Text = tooltip.Text.Replace("четырьмя", "двумя");
+            if (bard || healer)
+                tooltip.Text = tooltip.Text.Replace(" четырьмя ", " двумя ");
 
             if (bard)
                 tooltip.Text = tooltip.Text.Replace(bardBonus, Language.GetTextValue("Mods.JAtRT.ModCompat.Ragnarok.ArmorSetBonuses.IntergelacticRobohelm"));

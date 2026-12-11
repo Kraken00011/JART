@@ -1464,58 +1464,90 @@ Configs: {
 		}
 
 		HealerDamageModifier: {
-			Label: Healer Damage Modifier
-			Tooltip: Multiplier for Healer damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель лучезарного урона
+			Tooltip:
+				'''
+				Умножает урон лучезарного оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		BardDamageModifier: {
-			Label: Bard Damage Modifier
-			Tooltip: Multiplier for Bard damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель симфонического урона
+			Tooltip:
+				'''
+				Умножает урон симфонического оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		RogueDamageModifier: {
-			Label: Rogue Damage Modifier
-			Tooltip: Multiplier for Rogue/Throwing damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель разбойного урона
+			Tooltip:
+				'''
+				Умножает урон разбойного оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		RangedDamageModifier: {
-			Label: Ranged Damage Modifier
-			Tooltip: Multiplier for Ranged damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель стрелкового урона
+			Tooltip:
+				'''
+				Умножает урон стрелкового оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		MagicDamageModifier: {
-			Label: Magic Damage Modifier
-			Tooltip: Multiplier for Magic damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель магического урона
+			Tooltip:
+				'''
+				Умножает урон магического оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		SummonDamageModifier: {
-			Label: Summon Damage Modifier
-			Tooltip: Multiplier for Summon damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель урона призывателя
+			Tooltip:
+				'''
+				Умножает урон оружия призывателя на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		MeleeDamageModifier: {
-			Label: Melee Damage Modifier
-			Tooltip: Multiplier for Melee damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель урона ближнего боя
+			Tooltip:
+				'''
+				Умножает урон оружия ближнего боя на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		HealingBonusModifier: {
-			Label: Healing Bonus Modifier
-			Tooltip: Multiplier for healing bonuses. Multiplier applies after all other changes have been applied.
+			Label: Множитель бонусного исцеления
+			Tooltip:
+				'''
+				Умножает бонусное исцеление предметов целителя на указанное значение.
+				Множитель накладывается после всех остальных изменений.
+				'''
 		}
 
 		RiffsRequireRiffInstrumentToBeHeld: {
-			Label: Riffs Require Riff Instrument To Be Held
-			Tooltip: Riffs end automatically when the weapon is no longer held.
+			Label: Требование держать рифф-инструмент для действия риффа
+			Tooltip: Автоматически прекращает рифф, если инструмент, активировавший его, был убран из рук.
 		}
 
 		MistimedDamagePen: {
-			Label: Mistimed Damage Penanlty
+			Label: Штраф на урон за удары не в такт
 			Tooltip:
 				'''
-				Thorium's damage penalty for mistimed big instrument attacks.
-				Thorium's default is 0.75, meaning mistimed attacks deal 75% less damage.
-				Ragnarok's default is 0.6, meaning mistimed attacks deal 60% less damage.
-				[c/7C0A02:Some mods may force this value to another value for their own balance, however.]
+				Изменяет значение штрафа на урон за удары не в такт больших инструментов.
+				Значение по умолчанию в Thorium - 0,75x; это значит, что в Thorium удары не в такт будут снижать урон инструментов на 75%.
+				Значение по умолчанию в Ragnarok - 0,6x; это значит, что с Ragnarok удары не в такт будут снижать урон инструментов на 60%.
+				[c/7C0A02:Некоторые моды также могут менять это значение на своё, чтобы не нарушать баланс конкретно своего мода.]
 				'''
 		}
 	}
@@ -1683,93 +1715,101 @@ Configs: {
 			Audio: Звук
 			UITweaks: Изменения интерфейса
 			WelcomeText: Текст при заходе в мир
-			Visual: Visuals
+			Visual: Визуальные эффекты
+			# не переводить
 			VisFluxMeter: Vis Flux Meter Header
 		}
 
 		BardEmpowermentBarOffsetX: {
-			Label: Bard Empowerment Bar Offset X
+			Label: Отступ индикатора усилений барда по X
 			Tooltip: ""
 		}
 
 		BardEmpowermentBarOffsetY: {
-			Label: Bard Empowerment Bar Offset Y
+			Label: Отступ индикатора усилений барда по Y
 			Tooltip: ""
 		}
 
 		RiffMusicVolume: {
-			Label: Riff Music Volume
+			Label: Громкость музыки риффов
 			Tooltip:
 				'''
-				Set the volume for the Riff music.
-				Setting to 0 will disable Riff music, and won't fade out playing music when a riff starts.
+				Позволяет изменить громкость музыки, проигрывающейся во время действия риффов.
+				Выставьте значение на 0, чтобы полностью отключить музыку от риффов, а также предотвратить затихание обычной музыки во время риффа.
 				'''
 		}
 
 		StartText: {
-			Label: Start Text
-			Tooltip: Enable or Disable welcome text on world entry.
+			Label: Сообщение при заходе в мир
+			Tooltip: Включает вывод приветственного сообщения при заходе в мир.
 		}
 
 		RiffScreenEffectIntensity: {
-			Label: Riff Screen Effect Intensity
-			Tooltip: Controls the intensity of Riff Screen Effects. Set to 0 to disable.
+			Label: Интенсивность экранных эффектов риффа
+			Tooltip:
+				'''
+				Определяет интенсивность экранных эффектов, которые вызывают риффы.
+				Выставьте значение на 0, чтобы полностью отключить экранные эффекты риффов.
+				'''
 		}
 
 		MissSoundPreset: {
-			Label: Miss Sound Preset
-			Tooltip: Choose a preset sound style for your missed timing sounds.
+			Label: Пресет звука пропуска
+			Tooltip: Позволяет выбрать пресет, который определяет стиль звука, проигрывающегося во время ударов не в такт.
 		}
 
 		CustomMissSoundPath: {
-			Label: Custom Miss Sound Path
+			Label: Путь до собственного звука пропуска
 			Tooltip:
 				'''
-				Type in a mod sound path for the custom missed timing sound you would like to use.
-				For example, «RagnarokMod/Sounds/bonk».
-				Must have a corresponding .ogg file in the mod's Sounds folder, otherwise it might cause crashes or just not work.
-				Does not do anything unless the Miss Sound Preset is set to Custom.
+				Впишите сюда путь от мода до звука, который будет проигрываться при ударах не в такт.
+				Например: «RagnarokMod/Sounds/bonk».
+				По этому пути обязательно должен находиться соответствующий .ogg-файл, иначе эта настройка будет вызывать краши или просто не работать.
+				Ничего не делает, если в настройке выше не выбран собственный (Custom) пресет.
 				'''
 		}
 
 		MissSoundVolume: {
-			Label: Miss Sound Volume
-			Tooltip: Set the volume for the missed timing sound.
+			Label: Громкость звука пропуска
+			Tooltip: Определяет громкость звука, проигрывающего при ударах не в такт.
 		}
 
 		MissSoundDuringRiff: {
-			Label: Miss Sound During Riff
-			Tooltip: Determines whether the missed timing sound will play during an active riff.
+			Label: Проигрывание звука пропуска во время риффа
+			Tooltip: Включает проигрывание звука при ударах не в такт во время действия риффа.
 		}
 
 		PlaySoundDuringRiff: {
-			Label: Play Sound During Riff
+			Label: Звуки инструментов во время риффа
 			Tooltip:
 				'''
-				Determines whether the instrument sound plays during riffs.
-				Set to 1 to always play the sound during riffs, -1 to never play the sound during riffs.
-				0 will only play the sound during riffs for intended specific items, such as the Fungal Castanets.
+				Определяет, будут ли слышны инструменты при игре на них во время действия риффа.
+				Значение 1 означает, что вы будете слышать звуки игры всех инструментов.
+				Значение 0 означает, что вы будете слышать звуки игры только некоторых инструментов, например грибных кастаньет ([i:RagnarokMod/FungalCastanets]).
+				Значение -1 означает, что вы НЕ будете слышать звуки инструментов.
 				'''
 		}
 
+		# не переводить
 		MeterOffsetX: {
 			Label: Meter Offset X
 			Tooltip: ""
 		}
 
+		# не переводить
 		MeterOffsetY: {
 			Label: Meter Offset Y
 			Tooltip: ""
 		}
 
 		RiffsOverrideEventMusic: {
-			Label: Riffs Override Event Music
-			Tooltip: Toggles if Riff Music overrides Event music
+			Label: Музыка риффов поверх тем событий
+			Tooltip: Определяет, будет ли музыка риффов играть поверх тем событий.
 		}
 
 		RiffsOverrideBossMusic: {
-			Label: Riffs Override Boss Music
-			Tooltip: Toggles if Riff Music overrides Boss music
+			Label: Музыка риффов поверх тем боссов
+			Tooltip: Определяет, будет ли музыка риффов играть поверх тем боссов.
 		}
 	}
 
