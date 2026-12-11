@@ -1,6 +1,16 @@
 Items: {
+	RelicPaintingKit: {
+		DisplayName: Набор для покраски реликвий
+		Tooltip: «Использовать только в хорошо проветриваемом помещении»
+	}
+
 	AresRelic: {
 		DisplayName: Реликвия ВУ-09 Ареса
+		Tooltip: ""
+	}
+
+	AresCRelic: {
+		DisplayName: Разукрашенная реликвия ВУ-09 Ареса
 		Tooltip: ""
 	}
 
@@ -9,8 +19,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	ArtemisCRelic: {
+		DisplayName: Разукрашенная реликвия ВП-01 Артемиды
+		Tooltip: ""
+	}
+
 	ApolloRelic: {
 		DisplayName: Реликвия ВП-03 Аполлона
+		Tooltip: ""
+	}
+
+	ApolloCRelic: {
+		DisplayName: Разукрашенная реликвия ВП-03 Аполлона
 		Tooltip: ""
 	}
 
@@ -19,8 +39,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	ThatanatosCRelic: {
+		DisplayName: Разукрашенная реликвия ВМ-05 Танатоса
+		Tooltip: ""
+	}
+
 	DreamEaterRelic: {
 		DisplayName: Реликвия Пожирателя снов 
+		Tooltip: ""
+	}
+
+	DreamEaterCRelic: {
+		DisplayName: Разукрашенная реликвия Пожирателя снов
 		Tooltip: ""
 	}
 
@@ -29,8 +59,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	SlimeGodCRelic: {
+		DisplayName: Разукрашенная реликвия Бога слизней
+		Tooltip: ""
+	}
+
 	AnotherTheOverwatcherRelic: {
 		DisplayName: Альтернативная реликвия Часослова
+		Tooltip: ""
+	}
+
+	ATheOverwatcherCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Часослова
 		Tooltip: ""
 	}
 
@@ -39,8 +79,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	ATheLifebringerCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Жизненосца
+		Tooltip: ""
+	}
+
 	AnotherTheMaterealizerRelic: {
 		DisplayName: Альтернативная реликвия Материализатора
+		Tooltip: ""
+	}
+
+	ATheMaterealizerCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Материализатора
 		Tooltip: ""
 	}
 
@@ -49,8 +99,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	ADarkMageCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Тёмного мага
+		Tooltip: ""
+	}
+
 	MechdusaRelic: {
 		DisplayName: Реликвия Мехдузы
+		Tooltip: ""
+	}
+
+	MechdusaCRelic: {
+		DisplayName: Разукрашенная реликвия Мехдузы
 		Tooltip: ""
 	}
 
@@ -59,13 +119,28 @@ Items: {
 		Tooltip: ""
 	}
 
+	ATheSlimeGodCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Бога слизней
+		Tooltip: ""
+	}
+
 	HwJTwinsRelic: {
 		DisplayName: Реликвия м-ра Спазматизма и м-ра Ретинайзера
 		Tooltip: ""
 	}
 
+	HwJTwinsCRelic: {
+		DisplayName: Разукрашенная реликвия м-ра Спазматизма и м-ра Ретинайзера
+		Tooltip: ""
+	}
+
 	AnotherAstrageldonRelic: {
 		DisplayName: Альтернативная реликвия Астрагельдона
+		Tooltip: ""
+	}
+
+	AAstrageldonCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Астрагельдона
 		Tooltip: ""
 	}
 
@@ -99,8 +174,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	APolterghastCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Полтергаста
+		Tooltip: ""
+	}
+
 	AnotherEyeofCthulhuRelic: {
 		DisplayName: Альтернативная реликвия Глаза Ктулху
+		Tooltip: ""
+	}
+
+	AEyeofCthulhuCRelic: {
+		DisplayName: Разукрашенная альтернативная реликвия Глаза Ктулху
 		Tooltip: ""
 	}
 
@@ -109,8 +194,18 @@ Items: {
 		Tooltip: ""
 	}
 
+	CatastropheCRelic: {
+		DisplayName: Разукрашенная реликвия высшего Катастрофа
+		Tooltip: ""
+	}
+
 	CataclysmRelic: {
 		DisplayName: Реликвия высшего Катаклизма
+		Tooltip: ""
+	}
+
+	CataclysmCRelic: {
+		DisplayName: Разукрашенная реликвия высшего Катаклизма
 		Tooltip: ""
 	}
 
@@ -156,6 +251,56 @@ Items: {
 
 	BlisterfaceRelic: {
 		DisplayName: Реликвия нарыволицего
+		Tooltip: ""
+	}
+
+	BiomiteCoreRelic: {
+		DisplayName: Реликвия биомитового ядра
+		Tooltip: ""
+	}
+
+	BiomiteCoreCRelic: {
+		DisplayName: Разукрашенная реликвия биомитового ядра
+		Tooltip: ""
+	}
+
+	ColossusRelic: {
+		DisplayName: Реликвия колосса
+		Tooltip: ""
+	}
+
+	ColossusCRelic: {
+		DisplayName: Разукрашенная реликвия колосса
+		Tooltip: ""
+	}
+
+	CommandoRelic: {
+		DisplayName: Реликвия Коммандоса
+		Tooltip: ""
+	}
+
+	CommandoCRelic: {
+		DisplayName: Разукрашенная реликвия Коммандоса
+		Tooltip: ""
+	}
+
+	BreathtakerRelic: {
+		DisplayName: Breathtaker Relic
+		Tooltip: ""
+	}
+
+	BreathtakerCRelic: {
+		DisplayName: Breathtaker Colored Relic
+		Tooltip: ""
+	}
+
+	FairyflyRelic: {
+		DisplayName: Fairyfly Relic
+		Tooltip: ""
+	}
+
+	FairyflyCRelic: {
+		DisplayName: Fairyfly Colored Relic
 		Tooltip: ""
 	}
 }
