@@ -1,4 +1,4 @@
-Buffs: {
+/*Buffs: {
 	AntyMinion: {
 		DisplayName: Крылатый муравейка
 		Description: Муравейка будет сражаться за вас
@@ -11,7 +11,7 @@ Buffs: {
 
 	BeeMount: {
 		DisplayName: Мехадрон
-		Description: *BZZT*
+		Description: *БЗЖ-Ж-Ж*
 	}
 
 	CometBlast: {
@@ -331,7 +331,7 @@ Items: {
 
 	BlackPowder: {
 		DisplayName: Тёмная пыль
-		Tooltip: «You feel a dark essence emanating from this»
+		Tooltip: «Вы ощущаете тёмную сущность, которую источает эта пыль»
 	}
 
 	BladderBomb: {
@@ -377,8 +377,8 @@ Items: {
 		DisplayName: Corgoth Necklace
 		Tooltip:
 			'''
-			+3 defense
-			For every other player wearing this, all players get +2 defense
+			Увеличивает защиту на 3 ед.
+			Дополнительно увеличивает защиту на 2 ед. за каждого игрока, экипировавшего этот аксессуар
 			'''
 	}
 
@@ -386,8 +386,8 @@ Items: {
 		DisplayName: Slimy Corgoth Necklace
 		Tooltip:
 			'''
-			+3% critical strike chance and defense
-			For every other player wearing this, all players get +1 defense and critical strike chance
+			Увеличивает шанс критического удара на 3% и защиту на 3 ед.
+			Дополнительно увеличивает шанс критического удара на 1% и защиту на 1 ед. за каждого игрока, экипировавшего этот аксессуар
 			'''
 	}
 
@@ -420,18 +420,18 @@ Items: {
 	}
 
 	DirtYoyo: {
-		DisplayName: Грязевое йо-йо
+		DisplayName: Земляное йо-йо
 		Tooltip: При использовании ванильный йо-йо начнут наносить метательный урон
 	}
 
 	EnchantedIce: {
 		DisplayName: Зачарованный лёд
-		Tooltip: «It freezes all of your being while touching it»
+		Tooltip: «Даже одно касание может заморозить всё ваше существо»
 	}
 
 	EnchantedSeeds: {
 		DisplayName: Зачарованные семена
-		Tooltip: «The seed of a demon»
+		Tooltip: «Семена демона»
 	}
 
 	EyeOfClampula: {
@@ -460,12 +460,12 @@ Items: {
 	}
 
 	GimmimickBag: {
-		DisplayName: Мешок с сокровищами (Gimmimick)
+		DisplayName: Мешок с сокровищами (Гиммимик)
 		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 	}
 
 	GoblinBag: {
-		DisplayName: Мешок с сокровищами (Goblin King)
+		DisplayName: Мешок с сокровищами (Король гоблинов)
 		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 	}
 
@@ -537,8 +537,8 @@ Items: {
 	}
 
 	IchorBlasterBag: {
-		DisplayName: Treasure Bag (Ichor Blaster)
-		Tooltip: Right click to open
+		DisplayName: Мешок с сокровищами (Ichor Blaster)
+		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 	}
 
 	IchorCrystal: {
@@ -631,7 +631,7 @@ Items: {
 	}
 
 	SpitterKunai: {
-		DisplayName: Vilespit Kunai
+		DisplayName: Кунай плевателя
 		Tooltip: ""
 	}
 
@@ -640,7 +640,7 @@ Items: {
 		Tooltip:
 			'''
 			Даёт 35% не потратить метательный предмет
-			Worn by only the greatest
+			«Лишь величайшие будут носить его»
 			'''
 	}
 
@@ -680,7 +680,7 @@ Items: {
 	}
 
 	MamaBag: {
-		DisplayName: Мешок с сокровищами (Матерь плевунов)
+		DisplayName: Мешок с сокровищами (Матерь плевателей)
 		Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 	}
 
@@ -699,7 +699,7 @@ Items: {
 	}
 
 	MeteorFire: {
-		DisplayName: Comet
+		DisplayName: Комета
 		Tooltip:
 			'''
 			Pierces enemies 5 times
@@ -708,11 +708,11 @@ Items: {
 	}
 
 	MimicKey: {
-		DisplayName: Gimimmick Key
+		DisplayName: Ключ Гиммимика
 		Tooltip:
 			'''
-			Place in an empty chest to summon the Gimimmick
-			«Do mimics even have keyholes?»
+			Положите в пустой сундук, чтобы призвать Гиммимика
+			«А у мимиков вообще есть замочные скважины?»
 			'''
 	}
 
@@ -726,7 +726,7 @@ Items: {
 	}
 
 	MotherBrain: {
-		DisplayName: Mother Brain
+		DisplayName: Материнский мозг
 		Tooltip: Spawns spitters to spit vile spit at enemies
 	}
 
@@ -735,13 +735,13 @@ Items: {
 		Tooltip:
 			'''
 			Launches 3 mushrooms that explode into spore clouds on impace
-			Uses mushrooms for ammo
+			Использует грибы в качестве боеприпасов
 			'''
 	}
 
 	NinjaEmblem: {
-		DisplayName: Ninja Emblem
-		Tooltip: 15% increased thrown damage
+		DisplayName: Эмблема ниндзя
+		Tooltip: Увеличивает метательный урон на 15%
 	}
 
 	PearlStaff: {
@@ -755,12 +755,12 @@ Items: {
 	}
 
 	PurrStone: {
-		DisplayName: Kittenite
+		DisplayName: Мяунит
 		Tooltip: «It faintly eminates a soft purring sound»
 	}
 
 	RedCross: {
-		DisplayName: Red Cross
+		DisplayName: Красный крест
 		Tooltip: Infinite
 	}
 
@@ -770,17 +770,17 @@ Items: {
 	}
 
 	RoughFlesh: {
-		DisplayName: Rough Flesh
+		DisplayName: Грубая плоть
 		Tooltip: ""
 	}
 
 	SandyLion: {
-		DisplayName: Sandylion
-		Tooltip: Summons the Antlion Queen
+		DisplayName: Песчаный лев
+		Tooltip: Призывает Королеву муравьиных львов
 	}
 
 	ShadowEmblem: {
-		DisplayName: Emblem of the Marshall
+		DisplayName: Эмблема Маршала
 		Tooltip:
 			'''
 			Increased defense as HP gets lower
@@ -789,7 +789,7 @@ Items: {
 	}
 
 	ShizokoCharm: {
-		DisplayName: Shinobi Charm
+		DisplayName: Амулет синоби
 		Tooltip:
 			'''
 			40% increased thrown damage
@@ -853,32 +853,32 @@ Items: {
 	}
 
 	SpitterGland: {
-		DisplayName: Клык плевуна
+		DisplayName: Клык плевателя
 		Tooltip: ""
 	}
 
 	SpitterGun: {
-		DisplayName: Пистолет плевуна
+		DisplayName: Пистолет плевателя
 		Tooltip: 20% шанс не потратить боеприпасы
 	}
 
 	SpitterHamaxe: {
-		DisplayName: Молотопор плевуна
+		DisplayName: Молотопор плевателя
 		Tooltip: ""
 	}
 
 	SpitterPickaxe: {
-		DisplayName: Кирка плевуна
+		DisplayName: Кирка плевателя
 		Tooltip: ""
 	}
 
 	SpitterSpawner: {
-		DisplayName: Наживка плевуна
-		Tooltip: Призывает Матерь плевунов
+		DisplayName: Наживка плевателя
+		Tooltip: Призывает Матерь плевателей
 	}
 
 	SpitterStaff: {
-		DisplayName: Посох плевуна
+		DisplayName: Посох плевателя
 		Tooltip: Выпускает  Fires a stream of vile spit
 	}
 
@@ -907,7 +907,7 @@ Items: {
 	}
 
 	AntlionQueenTrophy: {
-		DisplayName: Antlion Queen Trophy
+		DisplayName: Трофей Королевы муравьиных львов
 		Tooltip: ""
 	}
 
@@ -922,7 +922,7 @@ Items: {
 	}
 
 	GimmimickTrophy: {
-		DisplayName: Gimimmick Trophy
+		DisplayName: Трофей Гиммимика
 		Tooltip: ""
 	}
 
@@ -942,7 +942,7 @@ Items: {
 	}
 
 	SpitterTrophy: {
-		DisplayName: Mother Spitter Trophy
+		DisplayName: Трофей Матери плевателей
 		Tooltip: ""
 	}
 
@@ -953,7 +953,7 @@ Items: {
 
 	VoidPowerCore: {
 		DisplayName: Марсианское энергоядро
-		Tooltip: «You feel a dark force consuming you»
+		Tooltip: «Вы чувствуете, как тёмная сила пожирает вас»
 	}
 
 	VoidSpawner: {
@@ -998,9 +998,9 @@ NPCs: {
 	Clampula.DisplayName: Удлинустрица
 	Corrgoth.DisplayName: Corrgoth
 	Crimgoth.DisplayName: Crimgoth
-	FleshyZombie.DisplayName: Zombie
-	Gimimmick.DisplayName: Gimimmick
-	GoblinKing.DisplayName: Goblin King
+	FleshyZombie.DisplayName: Зомби
+	Gimimmick.DisplayName: Гиммимик
+	GoblinKing.DisplayName: Король гоблинов
 	GrasperBody.DisplayName: Grasper
 	GrasperHead.DisplayName: Grasper
 	GrasperTail.DisplayName: Grasper
@@ -1014,14 +1014,14 @@ NPCs: {
 
 	IchorBlasterHand.DisplayName: Ichor Blaster Tentacle
 	Implord.DisplayName: Владыка бесов
-	KunaiMaster.DisplayName: Kunai Master
-	KunaiNovice.DisplayName: Kunai Novice
+	KunaiMaster.DisplayName: Гуру кунаев
+	KunaiNovice.DisplayName: Подмастерье кунаев
 	LavaWisp.DisplayName: Fire Wisp
-	LizardGolem.DisplayName: Lihzahrd Golem
-	MamaSpitter.DisplayName: Mother Spitter
-	MushroomBehemoth.DisplayName: Behemoth
-	MushroomWall.DisplayName: Fungus Wall
-	Shogeye.DisplayName: Eye
+	LizardGolem.DisplayName: Яхщеровый голем
+	MamaSpitter.DisplayName: Матерь плевателей
+	MushroomBehemoth.DisplayName: Грибной исполин
+	MushroomWall.DisplayName: Грибная стена
+	Shogeye.DisplayName: Глаз
 	Slimegoth.DisplayName: Slimegoth
 	SlimeSpitter.DisplayName: Slime Sentry
 	Spitty.DisplayName: Spitty
@@ -1044,7 +1044,7 @@ NPCs: {
 		}
 	}
 
-	VoidScythe.DisplayName: Blackhole Scythe
+	VoidScythe.DisplayName: Чёрная дыра
 	VoidsWrath.DisplayName: Воплощение
 }
 
@@ -1109,3 +1109,4 @@ Tiles: {
 	BossTrophy.MapEntry: Трофей
 	KittyStone.MapEntry: Мяунит
 }
+*/

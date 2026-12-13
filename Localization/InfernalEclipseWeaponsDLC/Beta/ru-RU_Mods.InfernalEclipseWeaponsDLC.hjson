@@ -219,7 +219,7 @@ Items: {
 	}
 
 	AirPodShawty: {
-		DisplayName: AirPod Shawty
+		DisplayName: «AirPod Shawty»
 		Tooltip:
 			'''
 			Может выстрелить 2 раза, после чего уходит на кратковременную перезарядку
@@ -478,7 +478,7 @@ Items: {
 		Tooltip:
 			'''
 			Увеличивает урон призывателя и симфонический урон на 20%
-			Увеличивает регенерацию здоровья на 2,5 ед./сек
+			Увеличивает скорость регенерации здоровья на 2,5 ед./сек
 			Увеличивает шанс выпадения нот вдохновения на 10%
 			Увеличивает продолжительность симфонических усилений на 3 секунды
 			'''
@@ -743,7 +743,7 @@ Items: {
 		Tooltip:
 			'''
 			Увеличивает максимальный запас вдохновения на 5 очков
-			Увеличивает симфонический урон на 15%
+			Увеличивает симфонический урон на 10%
 			Увеличивает длительность симфонических усилений на 3 секунды
 			Увеличивает уровень накладываемых усилений себе и всем союзникам на 2
 			Увеличивает радиус действия усилений
@@ -1082,6 +1082,19 @@ Items: {
 			Не позволяет изматыванию накапливаться во время использования метательного оружия
 			'''
 		DuplicationTooltip: "Повторно наносит {0}% нанесённого вами метательного урона"
+	}
+
+	HuntersBow: {
+		DisplayName: Hunter's Bow
+		Tooltip:
+			'''
+			Fires one, two then three arrows in a combo
+			Holding down <right> will aim the bow and fire a dragon piercer arrow when fully charged
+			After firing a dragon piercer arrow, empower the bow for 10 seconds
+			While empowered, deal 25% additional damage and fire an additional spread of 5 arrows at the end of your combo
+			Converts wooden arrows into hunter arrows
+			Hunter arrows cycle between close-range, paralysis and poison coatings after every dragon piercer arrow
+			'''
 	}
 }
 

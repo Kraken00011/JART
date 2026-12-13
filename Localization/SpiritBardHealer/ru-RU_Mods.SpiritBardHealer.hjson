@@ -41,7 +41,7 @@ ItemDescriptions: {
 	WayfarerSetBonus: Улучшает симфонические усиления, нацеленные на улучшение передвижения
 }
 
-/*Items: {
+Items: {
 	AntumbralTip: {
 		DisplayName: Полутеневой наконечник
 		Tooltip:
@@ -125,7 +125,7 @@ ItemDescriptions: {
 	}
 
 	Dredgenade: {
-		DisplayName: Dredgenade
+		DisplayName: Ужасната
 		Tooltip:
 			'''
 			Explodes after a short duration, releasing malicious energy
@@ -473,4 +473,4 @@ Configs: {
 				'''
 		}
 	}
-}*/
+}
