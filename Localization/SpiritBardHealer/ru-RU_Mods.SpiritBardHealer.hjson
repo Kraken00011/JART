@@ -56,8 +56,8 @@ Items: {
 		DisplayName: Пилигримокас
 		Tooltip:
 			'''
-			Play a maraca that attracts the attention of apostles
-			Apostles will swoop down enemies near your cursor
+			Игра на этих маракасах привлекает внимание пилигримов
+			Пилигримы Apostles will swoop down enemies near your cursor
 			'''
 	}
 
@@ -65,7 +65,7 @@ Items: {
 		DisplayName: Клюв ветров
 		Tooltip:
 			'''
-			Вместо вращения совершает взмахи по диагонали
+			Вместо вращения совершает взмахи в направлении курсора
 			Creates turbulent wind in the direction it is swung
 			«Shwaaahaaahaaahaa»
 			'''
@@ -116,7 +116,7 @@ Items: {
 		DisplayName: Рассветный фантом
 		Tooltip:
 			'''
-			This scythe is swung directionally instead of spun
+			Вместо вращения совершает взмахи в направлении курсора
 			Releases a short-ranged spread of shadowflame balls
 			Dealing damage accumulates primed shadowflame
 			<right> to release them
@@ -139,22 +139,22 @@ Items: {
 	}
 
 	EtherealHum: {
-		DisplayName: Ethereal Hum
+		DisplayName: Эфирный гул
 		Tooltip: Shoots two flames in a helical pattern that inflict Soul Burn
 	}
 
 	FloranHarp: {
-		DisplayName: Floran Harp
+		DisplayName: Флоранская афра
 		Tooltip: Shoots note-shaped spores that bounce once
 	}
 
 	FloranJavelin: {
-		DisplayName: Floran Javelin
+		DisplayName: Флоранское метательное копьё
 		Tooltip: Throw a light javelin that travels far
 	}
 
 	FloranScythe: {
-		DisplayName: Floran Scythe
+		DisplayName: Флоранская коса
 		Tooltip: Spins a scythe that leaves leaves behind
 	}
 
