@@ -2,7 +2,6 @@ using System;
 using Terraria.Localization;
 using Terraria.ModLoader;
 using JAtRT.Core.Config;
-using CalamityRuTranslate.Core.Config;
 
 internal class InfernalEclipseWeaponsDLCSetBonuses : ModSystem
 {
