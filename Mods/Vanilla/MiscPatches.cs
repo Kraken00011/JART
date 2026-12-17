@@ -78,32 +78,6 @@ public partial class MiscPatches : GlobalItem
                 if (tooltip.Text == Language.GetTextValue("Mods.ThoriumClassTagsConsistency.Misc.SummonerClass"))
                     tooltip.Text = Language.GetTextValue("Mods.JAtRT.Tags.Class.Summoner");
             }
-
-            // Unofficial Calamity Bard & Healer
-            if (ModLoader.HasMod("CalamityBardHealer"))
-            {
-                bool rogueThrowerMerge = true;
-
-                if (ModLoader.TryGetMod("CalamityBardHealer", out var calBard))
-                {
-                    var configType = calBard.Code?.GetType("BalanceConfig");
-                    if (configType != null)
-                    {
-                        var instanceProp = configType.GetField("Instance", BindingFlags.Static | BindingFlags.Public);
-                        var instance = instanceProp?.GetValue(null);
-
-                        rogueThrowerMerge = (bool)(configType.GetField("rogueThrowerMerge")?.GetValue(instance) ?? true);
-                    }
-                }
-
-                if (rogueThrowerMerge && item.defense <= 0 && !item.accessory && item.DamageType == ModContent.Find<DamageClass>("CalamityMod/RogueDamageClass"))
-                {
-                    tooltips.RemoveAll(l => l.Text == "-Метатель-");
-
-                    if (tooltip.Text.Contains("-Rogue"))
-                        tooltip.Text = "-Разбойник-";
-                }
-            }
         }
 
         // Ещё один патч тегов для Thorium Class Tags, меняющий их местоположение в описании
@@ -124,6 +98,32 @@ public partial class MiscPatches : GlobalItem
 
                 else
                     tooltips.RemoveAll((TooltipLine l) => l.Text == Language.GetTextValue("Mods.ThoriumClassTagsConsistency.Misc.WarriorClass"));
+            }
+        }
+
+        // Unofficial Calamity Bard & Healer
+        if (ModLoader.TryGetMod("CalamityBardHealer", out Mod calBard))
+        {
+            bool rogueThrowerMerge = true;
+
+            var configType = calBard.Code?.GetType("BalanceConfig");
+            if (configType != null)
+            {
+                var instanceField = configType.GetField("Instance", BindingFlags.Static | BindingFlags.Public);
+                var instance = instanceField?.GetValue(null);
+
+                rogueThrowerMerge = (bool)(configType.GetField("rogueThrowerMerge")?.GetValue(instance) ?? true);
+            }
+
+            if (rogueThrowerMerge && item.defense <= 0 && !item.accessory && item.DamageType == ModContent.Find<DamageClass>("CalamityMod/RogueDamageClass"))
+            {
+                tooltips.RemoveAll(l => l.Text == "-Метатель-");
+
+                foreach (TooltipLine tooltip in tooltips)
+                {
+                    if (tooltip.Text.Contains("-Rogue"))
+                        tooltip.Text = "-Разбойник-";
+                }
             }
         }
 

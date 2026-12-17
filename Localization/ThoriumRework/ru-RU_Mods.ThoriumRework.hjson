@@ -576,7 +576,7 @@ Items: {
 		Tooltip:
 			'''
 			{$DeepDarkShellShieldCosmetic.Tooltip}
-			Дополнительно генерирует ещё 20 ед. жизненного щита с течением времени 
+			Дополнительно генерирует ещё 20 ед. жизненного щита с течением времени
 			В дополнение, щит также будет увеличивать защиту и сопротивление урону
 			'''
 	}
@@ -667,7 +667,7 @@ Items: {
 			Увеличивает скорость симфонической игры на {1}%
 			Увеличивает скорость самонаведения снарядов духовых инструментов на {2}%
 			Атаки ваших духовых инструментов получают быстрое самонаведение на врагов
-            Если атака уже обладает самонаведением, его скорость значительно увеличивается
+			Если атака уже обладает самонаведением, его скорость значительно увеличивается
 			Призывает крылатую флейту, стреляющую во врагов
 			Каждый выстрел флейта накладывает усиления «{$ThoriumMod.Empowerments.FlightTime.DisplayName} II» и «{$ThoriumMod.Empowerments.ResourceRegen.DisplayName} I»
 			'''
@@ -704,7 +704,7 @@ Items: {
 			Даёт эффекты от предметов [i:ThoriumRework/BeholderTentacles]«{$ItemName.FrogLeg}», [i:ThoriumRework/BeholderTentacles]«{$ItemName.LavaWaders}» и [i:ThoriumRework/StriderMouthguard]«{$ItemName.HandWarmer}»
 			[i:ThoriumRework/BeholderTentacles][i:ThoriumRework/StriderMouthguard] Атаки будут накладывать дебаффы «{$BuffName.Frostburn2}» и «{$BuffName.OnFire3}», а также снижать вражеское сопротивление урону и давать жизненный щит при попадании по врагам, поражённым одним из этих дебаффов
 			[i:ThoriumRework/StriderMouthguard][i:ThoriumRework/UndyingGaze] Удерживайте ЛКМ, чтобы призвать до 3 морозных митов, дающих эссенции души при попадании и отпустите, чтобы выпустить их
-			[i:ThoriumRework/DeepDarkShellShield][i:ThoriumRework/BandofCratons] Даёт 40 ед. постоянного жизненного щита и невосприимчивость к дебаффу «{$ThoriumMod.Buffs.GraniteSurge.DisplayName}», а ваши атаки будут накладывать его 
+			[i:ThoriumRework/DeepDarkShellShield][i:ThoriumRework/BandofCratons] Даёт 40 ед. постоянного жизненного щита и невосприимчивость к дебаффу «{$ThoriumMod.Buffs.GraniteSurge.DisplayName}», а ваши атаки будут накладывать его
 			[i:ThoriumRework/DeepDarkShellShield] Дополнительно генерирует ещё 40 ед. жизненного щита с течением времени; щит также будет увеличивать ваши защитные характеристики соразмерно его количеству
 			[i:ThoriumRework/BandofCratons] Восстанавливает ресурсы игрока в зависимости от количества потерянного щита, а при потере более 20 ед. выпускает электрошок, уничтожающий 3 ближайших снаряда
 			[i:ThoriumRework/UndyingGaze] Нанесение критических ударов будет гарантировано давать эссенции души, а атаки, изначально дающие эссенции души, будут давать их увеличенное количество
@@ -937,7 +937,7 @@ Items: {
 			'''
 			Даёт невосприимчивость к дебаффам [i:ThoriumRework/QueenJellyPin]«{$ThoriumMod.Buffs.Bubbled.DisplayName}», [i:ThoriumRework/VampireCape]«{$BuffName.Bleeding}» и [i:ThoriumRework/VampireCape]«{$ThoriumMod.Buffs.VampiresCurseBuff.DisplayName}»
 			[i:ThoriumRework/QueenJellyPin] Призывает вокруг вас присасывающиеся к врагам щупальца, при попадании дающие различные бонусы к регенерации здоровья и восстановлению других ресурсов игрока
-			[i:ThoriumRework/QueenJellyPin] Урон щупалец будет увеличиваться соразмерно вашей защите 
+			[i:ThoriumRework/QueenJellyPin] Урон щупалец будет увеличиваться соразмерно вашей защите
 			[i:ThoriumRework/VampireCape] Пока «Стая летучих мышей» активна вы получаете значительно меньше урона, а враги будут реже выбирать вас в качестве цели
 			[i:ThoriumRework/ZephyrWings] Зацепление за воздух с помощью хватки Зефира увеличивает время полёта
 			[i:ThoriumRework/ZephyrWings] Птенца хватки Зефира можно будет призвать повтора после некоторого количества времени, проведённого в воздухе; нанесение урона может сократить время до повторного вызова
@@ -1396,7 +1396,7 @@ Configs: {
 
 		masterDropRate: {
 			Label: Частота выпадения предметов сложности Мастер (в процентах)
-			Tooltip: 
+			Tooltip:
 				'''
 				ПРИМЕЧАНИЕ: Эта настройка не работает, пока включена другая настройка: «{$eternityModeOnly.Label}».
 				Это сделано для соответствия с шансами выпадения других вечных предметов из Fargo's.
@@ -1459,7 +1459,7 @@ Configs: {
 
 		defenseDamage: {
 			Label: Поддержка механики урона по защите
-			Tooltip: 
+			Tooltip:
 				'''
 				Позволяет некоторым атакам боссов из Thorium наносить урон по защите.
 				Работает только с включённым Calamity Mod.
