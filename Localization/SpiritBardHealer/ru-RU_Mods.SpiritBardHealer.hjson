@@ -32,9 +32,9 @@ ItemDescriptions: {
 	RogueHood: Увеличивает метательный урон на 5%
 	RoguePlate: Увеличивает шанс метательного критического удара на 5%
 	RoguePants: Увеличивает скорость метательных атак на 5%
-	GraniteHelmet: "{$Mods.SpiritMod.Items.GraniteHelm.Tooltip}"
-	GraniteChestGuard: "{$Mods.SpiritMod.Items.GraniteChest.Tooltip}"
-	GraniteGreaves: "{$Mods.SpiritMod.Items.GraniteLegs.Tooltip}"
+	GraniteHelmet: "{$SpiritMod.Items.GraniteHelm.Tooltip}"
+	GraniteChestGuard: "{$SpiritMod.Items.GraniteChest.Tooltip}"
+	GraniteGreaves: "{$SpiritMod.Items.GraniteLegs.Tooltip}"
 	WayfarerHead: Увеличивает скорость восстановления вдохновения и шанс выпадения нот на 5%
 	WayfarerBody: Увеличивает симфонический урон и скорость игры на инструменте на 5%
 	WayfarerLegs: Увеличивает длительность симфонических усилений на 1 секунду
@@ -166,7 +166,7 @@ Items: {
 
 	# я твой род ебал ановен
 	HellorHighWaters: {
-		DisplayName: Hell or High Waters
+		DisplayName: Волновод
 		Tooltip: Высвобождает массивную космическую волну при полном заряде
 	}
 
@@ -215,9 +215,8 @@ Items: {
 			Когда пузырь лопается луназои вылетают из него и бросаются на ближайших врагов, чтобы нанести им урон
 			Удары в такт постепенно увеличивают количество медуз в пузырях
 			{$ThoriumMod.Common.Tooltips.BigInstrument}
-			«Let's keep this a moon jelly secret, shall we?»
+			«Давай это будет нашим маленьким лунно-медузным секретиком, договорились?»
 			'''
-		# сын хуйни
 	}
 
 	ScarabSong: {
@@ -347,7 +346,7 @@ Items: {
 			22 ед. урона от метки призывателя
 			{$CommonItemTooltip.Whips}
 			Выпускает продолжительный поток пламени, периодически испускающий молнии
-			«And the ash came falling down on the city that we love...»
+			«И пепел осыпался на город, что мы так любим...»
 			'''
 			# стрчк из песни Pompeii - Bastille, хуй адаптируешь
 	}
