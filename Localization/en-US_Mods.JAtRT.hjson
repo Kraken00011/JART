@@ -103,6 +103,11 @@ Configs: {
 			Tooltip: Включает перевод мода Unofficial Redemption Bard, Thrower & Healer.
 		}
 
+		SpiritBardHealerLocalization: {
+			Label: "Unofficial Spirit Classic Bard, Thrower & Healer"
+			Tooltip: Включает перевод мода Unofficial Spirit Classic Bard, Thrower & Healer.
+		}
+
 		# Мелкие моды
 
 		HomewardSubworldLocalization: {

@@ -99,6 +99,11 @@ public class JARTLocalizationConf : ModConfig
     [DefaultValue(true)]
     public bool SOTSBardHealerLocalization;
 
+    // Unofficial Spirit Classic Bard, Thrower & Healer
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool SpiritBardHealerLocalization;
+
     [Header("SmallMod")]
 
     // 7 Useful Items from Minecraft

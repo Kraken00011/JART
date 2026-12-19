@@ -8,11 +8,11 @@ internal class CalamityBardHealerPrefixes : ModSystem
     public override void PostSetupContent()
     {
         ModLoader.TryGetMod("CalamityRuTranslate", out Mod tru);
-        ModLoader.TryGetMod("CalamityBardHealer", out Mod calamityBardHealer);
+        ModLoader.TryGetMod("CalamityBardHealer", out Mod calamityBH);
 
-        if (tru != null && calamityBardHealer != null)
+        if (tru != null && calamityBH != null)
         {
-            tru.Call("AddFeminineItems", calamityBardHealer, new string[]
+            tru.Call("AddFeminineItems", calamityBH, new string[]
             {
                 "AnahitasArpeggio",
                 "DeathAdder",
@@ -41,7 +41,7 @@ internal class CalamityBardHealerPrefixes : ModSystem
                 "WilloftheRagnarok"
             });
 
-            tru.Call("AddNeuterItems", calamityBardHealer, new string[]
+            tru.Call("AddNeuterItems", calamityBH, new string[]
             {
                 "ChristmasCarol",
                 "PurgatoriumPandemonium",
@@ -52,7 +52,7 @@ internal class CalamityBardHealerPrefixes : ModSystem
                 "Supercluster"
             });
             
-            tru.Call("AddPluralItems", calamityBardHealer, new string[]
+            tru.Call("AddPluralItems", calamityBH, new string[]
             {
                 "ArcticReinforcement",
                 "BigBangCymbals",

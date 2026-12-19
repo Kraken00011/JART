@@ -490,6 +490,10 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath.Contains(@"JAtRT\Localization\ThoriumGemTrees\"))
 					continue;
 
+				if ((!JARTLocalizationConf.Instance.SpiritBardHealerLocalization || !ModLoader.HasMod("SpiritBardHealer"))
+				&& modpath.Contains(@"JAtRT\Localization\SpiritBardHealer\"))
+					continue;
+
 				using Stream stream = tModFile.GetStream(translationFile);
 				using StreamReader streamReader = new StreamReader(stream, Encoding.UTF8, true);
 
