@@ -16,6 +16,7 @@
     <Reference Include="..\ModAssemblies\CatalystMod*.dll" />
     <Reference Include="..\ModAssemblies\CalamityBardHealer*.dll" />
     <Reference Include="..\ModAssemblies\CalamityRuTranslate*.dll" />
+    <Reference Include="..\ModAssemblies\TheConfectionRebirth*.dll" />
   </ItemGroup>
 
 </Project>

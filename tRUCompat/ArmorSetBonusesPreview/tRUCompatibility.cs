@@ -2,6 +2,8 @@ using System;
 using Terraria.Localization;
 using Terraria.ModLoader;
 using Consolaria;
+using Consolaria.Content.NPCs.Bosses.EternalHorror;
+using Terraria;
 
 internal class tRUCompatibility : ModSystem
 {
@@ -94,11 +96,11 @@ internal class tRUCompatibility : ModSystem
                 ));
 
                 tru.Call("AddArmorSetBonusPreview", cons.Find<ModItem>("OldViperHelmet").Type, (Func<string>)(() =>
-                    Language.GetTextValue("Mods.Consolaria.Items.ViperHelmet.SetBonus")
+                    Language.GetTextValue("Mods.Consolaria.Items.ViperHelmet.SetBonus", Main.getGoodWorld ? 33 : 10)
                 ));
 
                 tru.Call("AddArmorSetBonusPreview", cons.Find<ModItem>("ViperHelmet").Type, (Func<string>)(() =>
-                    Language.GetTextValue("Mods.Consolaria.Items.ViperHelmet.SetBonus")
+                    Language.GetTextValue("Mods.Consolaria.Items.ViperHelmet.SetBonus", Main.getGoodWorld ? 33 : 10)
                 ));
             }
         }

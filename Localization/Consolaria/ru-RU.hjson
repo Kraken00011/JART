@@ -1840,7 +1840,7 @@ Mods: {
 
 			EyeOfTheEnd: {
 				Bestiary: Mods.Consolaria.NPCs.EyeOfTheEnd.Bestiary
-				DisplayName: Eye Of The End
+				DisplayName: Глаз забвения
 			}
 		}
 
@@ -2063,7 +2063,7 @@ Mods: {
 
 			WiensbrauAchievement: {
 				FriendlyName: Начали за здравие...
-				Description: Пережить смертельную атаку с помощью Фестивального пива.
+				Description: Пережить смертельную атаку и похвалить за это фестивальное пиво.
 			}
 
 			McMoneypantsAchievement: {

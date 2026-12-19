@@ -1,5 +1,8 @@
 v{ModVersion}
 Переводы:
-- Добавлен перевод мода Ragnarok
+- Добавлены переводы модов Ragnarok; Unofficial Spirit Classic Bard, Thrower & Healer
+- Добавлен фикс перевода мода Thorium Gem Trees
+- Обновлён перевод мода Additional Relics; Infernal Eclipse of Ragnarok и м.б. чего-то ещё до последней версии
+- Правки в существующие переводы
 Другие изменения:
-- Нет
+- Ну что-то было пофикшено 100%

@@ -1,4 +1,4 @@
-/*using System.Reflection;
+using System.Reflection;
 using MonoMod.Cil;
 using JAtRT.Core.MonoMod;
 using JAtRT.Common.Utilities;
@@ -14,7 +14,7 @@ public class TheConfectionRebirthMenuILPatch : ILPatcher
 
     public override ILContext.Manipulator PatchMethod { get; } = il =>
     {
-        TranslationHelper.ModifyIL(il, "Confection Menu", "Меню Confection");
+        TranslationHelper.ModifyIL(il, "Confection Menu", "Ослащение");
     };
 }
 
@@ -26,6 +26,6 @@ public class TheConfectionRebirthProgrammerArtMenuILPatch : ILPatcher
 
     public override ILContext.Manipulator PatchMethod { get; } = il =>
     {
-        TranslationHelper.ModifyIL(il, "Confection 1.3.5.3", "Меню Confection версии 1.3.5.3");
+        TranslationHelper.ModifyIL(il, "Confection 1.3.5.3", "Ослащение; меню версии 1.3.5.3");
     };
-}*/
+}
