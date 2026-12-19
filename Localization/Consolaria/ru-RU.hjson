@@ -1,7 +1,9 @@
 Mods: {
 	Consolaria: {
-		// OcramSummonCondition: ""
-		EternalHorrorSummonCondition: в Легендарном мире
+		HeartShrineGenerationMessage: Adding some love
+		JungleSanctumGenerationMessage: Сокрытие сокровищ
+		OcramSummonCondition: ""
+		EternalHorrorSummonCondition: в мире со сложностью Легенда
 		CantUseSusSkull: «Не действует в этом мире»
 		Credits: Титры Consolaria
 		Credits_Terraria: Титры Terraria
@@ -9,58 +11,59 @@ Mods: {
 
 		ConsolariaCreditsRollCategory_Creators: {
 			1: Разработчики
-			// 2: has2r
-			// 3: peege.on
-			// 4: Serork
+			2: has2r
+			3: peege.on
+			4: Serork
 		}
 
 		ConsolariaCreditsRollCategory_Contributors1: {
 			1: Контрибьюторы
-			// 2: KondiU
-			// 3: DrunkenCat
-			// 4: Synoxsis
-			// 5: Jteoh
-			// 6: DeliciousSaturn
-			// 7: Fyerow
-			// 8: Croul
-			// 9: EduaRRdo
-			// 10: StrikerRKT
-			// 11: Sparcdoctor
-			// 12: CrezyDud
+			2: KondiU
+			3: DrunkenCat
+			4: Synoxsis
+			5: Jteoh
+			6: DeliciousSaturn
+			7: Fyerow
+			8: Croul
+			9: EduaRRdo
+			10: StrikerRKT
+			11: Sparcdoctor
+			12: CrezyDud
 		}
 
 		ConsolariaCreditsRollCategory_Contributors2: {
 		}
 
 		ConsolariaCreditsRollCategory_Contributors3: {
-			// 1: OnesAndZer0s
-			// 2: CKnight
-			// 3: Heretic
-			// 4: Bripe
-			// 5: Obesedog
-			// 6: Nokilos
-			// 7: MeuRan
-			// 8: shekel
-			// 9: OrcaRequiem
-			// 10: minichibis
-			// 11: cleo.
-			// 12: ma3allim
+			1: OnesAndZer0s
+			2: CKnight
+			3: Heretic
+			4: Bripe
+			5: Obesedog
+			6: Nokilos
+			7: MeuRan
+			8: shekel
+			9: OrcaRequiem
+			10: minichibis
+			11: cleo.
+			12: ma3allim
 		}
 
 		ConsolariaCreditsRollCategory_Contributors4: {
 		}
 
 		ConsolariaCreditsRollCategory_Contributors5: {
-			// 1: Lion8cake
-			// 2: Gaerzi
-			// 3: kittenchilly
-			// 4: Efromomr
-			// 5: HenryChe
-			// 6: htoya23
-			// 7: alinahvoshch
-			// 8: Auraz
-			// 9: Ningunomas
-			// 10: KaffaZ
+			1: Lion8cake
+			2: Gaerzi
+			3: kittenchilly
+			4: Efromomr
+			5: HenryChe
+			6: htoya23
+			7: alinahvoshch
+			8: Kraken00011
+			9: Auraz
+			10: Ningunomas
+			11: KaffaZ
 		}
 
 		DownloadRoA: Зацените Rise of Ages, мод от разработчиков Consolaria!
@@ -273,19 +276,19 @@ Mods: {
 			AncientPhantasmalHeadgear: {
 				DisplayName: Древний призрачный головной убор
 				Tooltip: "{$Items.PhantasmalHeadgear.Tooltip}"
-				// Tooltip_Legendary: "{$Items.PhantasmalHeadgear.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.PhantasmalHeadgear.Tooltip_Legendary}"
 			}
 
 			AncientPhantasmalRobe: {
 				DisplayName: Древняя призрачная мантия
 				Tooltip: "{$Items.PhantasmalRobe.Tooltip}"
-				// Tooltip_Legendary: "{$Items.PhantasmalRobe.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.PhantasmalRobe.Tooltip_Legendary}"
 			}
 
 			AncientPhantasmalSubligar: {
 				DisplayName: Древние призрачные штиблеты
 				Tooltip: "{$Items.PhantasmalSubligar.Tooltip}"
-				// Tooltip_Legendary: "{$Items.PhantasmalSubligar.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.PhantasmalSubligar.Tooltip_Legendary}"
 			}
 
 			PhantasmalHeadgear: {
@@ -339,19 +342,19 @@ Mods: {
 			AncientDragonBreastplate: {
 				DisplayName: Древний драконий нагрудник
 				Tooltip: "{$Items.DragonBreastplate.Tooltip}"
-				// Tooltip_Legendary: "{$Items.DragonBreastplate.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.DragonBreastplate.Tooltip_Legendary}"
 			}
 
 			AncientDragonGreaves: {
 				DisplayName: Древние драконьи поножи
 				Tooltip: "{$Items.DragonGreaves.Tooltip}"
-				// Tooltip_Legendary: "{$Items.DragonGreaves.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.DragonGreaves.Tooltip_Legendary}"
 			}
 
 			AncientDragonMask: {
 				DisplayName: Древняя драконья маска
 				Tooltip: "{$Items.DragonMask.Tooltip}"
-				// Tooltip_Legendary: "{$Items.DragonMask.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.DragonMask.Tooltip_Legendary}"
 			}
 
 			DragonBreastplate: {
@@ -426,19 +429,19 @@ Mods: {
 			AncientTitanHelmet: {
 				DisplayName: Древний титанический шлем
 				Tooltip: "{$Items.TitanHelmet.Tooltip}"
-				// Tooltip_Legendary: "{$Items.TitanHelmet.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.TitanHelmet.Tooltip_Legendary}"
 			}
 
 			AncientTitanLeggings: {
 				DisplayName: Древние титанические поножи
 				Tooltip: "{$Items.TitanLeggings.Tooltip}"
-				// Tooltip_Legendary: "{$Items.TitanLeggings.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.TitanLeggings.Tooltip_Legendary}"
 			}
 
 			AncientTitanMail: {
 				DisplayName: Древний титанический нагрудник
 				Tooltip: "{$Items.TitanMail.Tooltip}"
-				// Tooltip_Legendary: "{$Items.TitanMail.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.TitanMail.Tooltip_Legendary}"
 			}
 
 			TitanHelmet: {
@@ -458,7 +461,7 @@ Mods: {
 				SetBonus:
 					'''
 					Использование стрелкового оружия периодически вызывает взрывную отдачу
-					Дважды нажмите клавишу {0}, чтобы переключить этот эффект
+					Дважды нажмите клавишу {0}, чтобы включить/выключить этот эффект
 					'''
 			}
 
@@ -497,19 +500,19 @@ Mods: {
 			AncientWarlockHood: {
 				DisplayName: Древний капюшон чернокнижника
 				Tooltip: "{$Items.WarlockHood.Tooltip}"
-				// Tooltip_Legendary: "{$Items.WarlockHood.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.WarlockHood.Tooltip_Legendary}"
 			}
 
 			AncientWarlockLeggings: {
 				DisplayName: Древние поножи чернокнижника
 				Tooltip: "{$Items.WarlockLeggings.Tooltip}"
-				// Tooltip_Legendary: "{$Items.WarlockLeggings.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.WarlockLeggings.Tooltip_Legendary}"
 			}
 
 			AncientWarlockRobe: {
 				DisplayName: Древняя мантия чернокнижника
 				Tooltip: "{$Items.WarlockRobe.Tooltip}"
-				// Tooltip_Legendary: "{$Items.WarlockRobe.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.WarlockRobe.Tooltip_Legendary}"
 			}
 
 			WarlockHood: {
@@ -1302,55 +1305,55 @@ Mods: {
 			OldSeraphimChestplate: {
 				DisplayName: Древнее одеяние серафима
 				Tooltip: "{$Items.SeraphimChestplate.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SeraphimChestplate.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SeraphimChestplate.Tooltip_Legendary}"
 			}
 
 			OldSeraphimHelmet: {
 				DisplayName: Древний шлем серафима
 				Tooltip: "{$Items.SeraphimHelmet.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SeraphimHelmet.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SeraphimHelmet.Tooltip_Legendary}"
 			}
 
 			OldSeraphimLegs: {
 				DisplayName: Древние ботфорты серафима
 				Tooltip: "{$Items.SeraphimLegs.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SeraphimLegs.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SeraphimLegs.Tooltip_Legendary}"
 			}
 
 			OldSirenChestplate: {
 				DisplayName: Древний нагрудник сирены
 				Tooltip: "{$Items.SirenChestplate.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SirenChestplate.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SirenChestplate.Tooltip_Legendary}"
 			}
 
 			OldSirenHelmet: {
 				DisplayName: Древний головной убор сирены
 				Tooltip: "{$Items.SirenHelmet.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SirenHelmet.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SirenHelmet.Tooltip_Legendary}"
 			}
 
 			OldSirenLegs: {
 				DisplayName: Древний хвост сирены
 				Tooltip: "{$Items.SirenLegs.Tooltip}"
-				// Tooltip_Legendary: "{$Items.SirenLegs.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.SirenLegs.Tooltip_Legendary}"
 			}
 
 			OldViperChestplate: {
 				DisplayName: Древняя рубашка гадюки
 				Tooltip: "{$Items.ViperChestplate.Tooltip}"
-				// Tooltip_Legendary: "{$Items.ViperChestplate.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.ViperChestplate.Tooltip_Legendary}"
 			}
 
 			OldViperHelmet: {
 				DisplayName: Древний шлем гадюки
 				Tooltip: "{$Items.ViperHelmet.Tooltip}"
-				// Tooltip_Legendary: "{$Items.ViperHelmet.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.ViperHelmet.Tooltip_Legendary}"
 			}
 
 			OldViperLegs: {
 				DisplayName: Древние штаны гадюки
 				Tooltip: "{$Items.ViperLegs.Tooltip}"
-				// Tooltip_Legendary: "{$Items.ViperLegs.Tooltip_Legendary}"
+				Tooltip_Legendary: "{$Items.ViperLegs.Tooltip_Legendary}"
 			}
 
 			SeraphimChestplate: {
@@ -1481,13 +1484,13 @@ Mods: {
 				DisplayName: Шлем гадюки
 				Tooltip:
 					'''
-					Увеличивает урон метателя на 20%
+					Увеличивает метательный урон на 20%
 					Даёт 33% шанс не потратить метательный предмет
 					Увеличивает максимальное число очков техники на 2
 					'''
 				Tooltip_Legendary:
 					'''
-					Увеличивает урон метателя на 30%
+					Увеличивает метательный урон на 30%
 					Даёт 50% шанс не потратить метательный предмет
 					Увеличивает максимальное число очков техники на 4
 					'''
@@ -1607,8 +1610,8 @@ Mods: {
 			}
 
 			ArchWyvernKite: {
-				DisplayName: Воздушный змей - архививерна
-				// Tooltip: ""
+				DisplayName: Воздушный змей — архививерна
+				Tooltip: ""
 			}
 		}
 
@@ -1836,8 +1839,8 @@ Mods: {
 			}
 
 			EyeOfTheEnd: {
-				// Bestiary: Mods.Consolaria.NPCs.EyeOfTheEnd.Bestiary
-				// DisplayName: Eye Of The End
+				Bestiary: Mods.Consolaria.NPCs.EyeOfTheEnd.Bestiary
+				DisplayName: Eye Of The End
 			}
 		}
 
@@ -1929,7 +1932,7 @@ Mods: {
 			SeraphimHeal.DisplayName: Лечение серафима
 			SirenSeaCreature.DisplayName: Морское существо сирены
 			AlbinoRunt.DisplayName: Альбинос-недоросток
-			// .DisplayName: ""
+			.DisplayName: ""
 			EternalHorrorLaser.DisplayName: Смертельный лазер
 			EternalHorrorCloneExplosion.DisplayName: Демонический взрыв
 			EternalHorrorCloneExplosionSkull.DisplayName: Ужасающий череп
@@ -1949,6 +1952,16 @@ Mods: {
 		}
 
 		Conditions: {
+			DrunkWorldCondition: Выпадает в мирах с генерацией «Drunk»
+			ForTheWorthyCondition: Выпадает только, если вы действительно достоины
+			AnniversaryWorldCondition: Выпадает в мирах с генерацией «Celebration»
+			GetFixedBoiCondition: Выпадает на сложности Легенда
+			UpsideDownWorldCondition: Выпадает, если вы вверх тормашками
+			HardSeedsCondition: Выпадает в мирах с любой хардкорной генерацией
+			EasterDropCondition: Выпадает во время Пасхи
+			ThanksgivingDropCondition: Выпадает во время Дня благодарения
+			ChineseNewYearDropCondition: Выпадает во время Китайского Нового года
+			LanternNightDropCondition: Выпадает во время ночи фонарей
 			SellingDuringThanksgiving: Во время Дня благодарения
 			SellingDuringOktoberfest: Во время Октоберфеста
 			SellingDuringValentineDay: Во время Дня святого Валентина
@@ -2098,8 +2111,8 @@ Mods: {
 			}
 
 			AltOcram: {
-				Author: Jteoh
-				DisplayName: Иномирный Окрам: Mirror Image
+				Author: Delicious Saturn
+				DisplayName: Иномирный Окрам
 			}
 
 			AltTurkor: {

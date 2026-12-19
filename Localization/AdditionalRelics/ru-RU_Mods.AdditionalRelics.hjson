@@ -285,22 +285,22 @@ Items: {
 	}
 
 	BreathtakerRelic: {
-		DisplayName: Breathtaker Relic
+		DisplayName: Реликвия Светила
 		Tooltip: ""
 	}
 
 	BreathtakerCRelic: {
-		DisplayName: Breathtaker Colored Relic
+		DisplayName: Разукрашенная реликвия Светила
 		Tooltip: ""
 	}
 
 	FairyflyRelic: {
-		DisplayName: Fairyfly Relic
+		DisplayName: Реликвия Феерии
 		Tooltip: ""
 	}
 
 	FairyflyCRelic: {
-		DisplayName: Fairyfly Colored Relic
+		DisplayName: Разукрашенная реликвия Феерии
 		Tooltip: ""
 	}
 }
