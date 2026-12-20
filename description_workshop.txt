@@ -117,7 +117,6 @@ Just Another RU Translator (JART/Джарт) — очередной мод-ру�
 
 [h3]Мод также «фиксит» некоторые устаревшие или просто не понравившиеся мне встроенные переводы[/h3]
 [list]
-[*] Calamity - Fargo's Souls DLC
 [*] Calamity: Hunt of the Old God
 [*] Cataclysm Mod
 [*] Compact Mods (For TML)
