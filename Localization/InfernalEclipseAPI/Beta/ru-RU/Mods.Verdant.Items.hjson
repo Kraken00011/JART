@@ -1,0 +1,71 @@
+AquamarineItem: {
+	DisplayName: Аквамарин цветения
+	Tooltip: ""
+}
+
+EmbeddedAquamarineItem: {
+	DisplayName: Изобильная почва из аквамарина цветения
+	Tooltip: ""
+}
+
+AquamarineTorchItem: {
+	DisplayName: Факел из аквамарина цветения
+	Tooltip: ""
+}
+
+EmbeddedStoneAquamarineItem: {
+	DisplayName: Аквамариновый камень цветения
+	Tooltip: ""
+}
+
+GemsparkAquamarineItem: {
+	DisplayName: Искристый аквамарин цветения
+	Tooltip: ""
+}
+
+GemsparkAquamarineWallItem: {
+	DisplayName: Стена из искристого аквамарина цветения
+	Tooltip: ""
+}
+
+GemsparkAquamarineWallOfflineItem: {
+	DisplayName: Неактивная стена из искристого аквамарина цветения
+	Tooltip: ""
+}
+
+AquamarineHook: {
+	DisplayName: Крюк из аквамарина цветения
+	Tooltip: ""
+}
+
+AquamarinePhaseblade: {
+	DisplayName: Лазерный меч из аквамарина цветения
+	Tooltip: ""
+}
+
+AquamarinePhasesaber: {
+	DisplayName: Лазерная сабля из аквамарина цветения
+	Tooltip: ""
+}
+
+AquamarinePlatinumStaff: {
+	DisplayName: Посох из аквамарина цветения
+	Tooltip:
+		'''
+		Если у вас есть призванные миньоны, заряды будут вылетать из них
+		Заряды, выпущенные из миньонов, наносят больше урона
+		— После множества проведённых исследований была создана более простая версия
+		экспериментальной матрицы термоядерного синтеза
+		'''
+}
+
+AquamarineStaff: {
+	DisplayName: Посох из аквамарина цветения
+	Tooltip:
+		'''
+		Если у вас есть призванные миньоны, заряды будут вылетать из них
+		Заряды, выпущенные из миньонов, наносят больше урона
+		— После множества проведённых исследований была создана более простая версия
+		экспериментальной матрицы термоядерного синтеза
+		'''
+}
