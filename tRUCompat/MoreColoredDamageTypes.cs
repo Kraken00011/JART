@@ -224,6 +224,12 @@ public class MoreColoredDamageTypes : GlobalItem
                 {
                     tooltip.OverrideColor = new Color(255, 138, 248);
                 }
+
+                // Murasama Rework
+                if (ModLoader.HasMod("MurasamaStandalone") && (item.type == ModContent.Find<ModItem>("MurasamaStandalone/Murasama").Type) && tooltip.Name == "Damage")
+                {
+                    tooltip.OverrideColor = new Color(255, 85, 85);
+                }
             }
         }
     }

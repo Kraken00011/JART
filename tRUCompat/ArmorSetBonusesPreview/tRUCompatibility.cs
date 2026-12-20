@@ -2,7 +2,6 @@ using System;
 using Terraria.Localization;
 using Terraria.ModLoader;
 using Consolaria;
-using Consolaria.Content.NPCs.Bosses.EternalHorror;
 using Terraria;
 
 internal class tRUCompatibility : ModSystem

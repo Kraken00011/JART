@@ -1,4 +1,4 @@
-using System.Reflection;
+/*using System.Reflection;
 using MonoMod.Cil;
 using JAtRT.Core.MonoMod;
 using JAtRT.Common.Utilities;
@@ -28,4 +28,4 @@ public class RedemptionEpidotraMapMenuILPatch : ILPatcher
     {
         TranslationHelper.ModifyIL(il, "Epidotra Map", "Карта Эпидотры");
     };
-}
+}*/
