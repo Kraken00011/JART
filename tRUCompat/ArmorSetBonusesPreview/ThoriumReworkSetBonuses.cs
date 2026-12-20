@@ -13,22 +13,22 @@ internal class ThoriumReworkSetBonuses : ModSystem
 
         if (tru != null && thRew != null)
         {
-            string titanRework = Language.GetTextValue("Mods.ThoriumRework.ItemDescriptions.TitanArmor");
+            // string titanRework = Language.GetTextValue("Mods.ThoriumRework.ItemDescriptions.TitanArmor");
 
             tru.Call("AddArmorSetBonusPreview", thRew.Find<ModItem>("TitanHat").Type, (Func<string>)(() =>
-                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18) + "\n" + titanRework
+                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18)/*+ "\n" + titanRework*/
             ));
 
             tru.Call("AddArmorSetBonusPreview", thRew.Find<ModItem>("TitanHood").Type, (Func<string>)(() =>
-                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18) + "\n" + titanRework
+                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18)/*+ "\n" + titanRework*/
             ));
 
             tru.Call("AddArmorSetBonusPreview", thRew.Find<ModItem>("TitanVisage").Type, (Func<string>)(() =>
-                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18) + "\n" + titanRework
+                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18)/*+ "\n" + titanRework*/
             ));
 
             tru.Call("AddArmorSetBonusPreview", thRew.Find<ModItem>("TitanVisor").Type, (Func<string>)(() =>
-                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18) + "\n" + titanRework
+                Language.GetTextValue("Mods.ThoriumMod.Items.TitanHelmet.SetBonus", 18)/*+ "\n" + titanRework*/
             ));
 
             tru.Call("AddArmorSetBonusPreview", thRew.Find<ModItem>("WhistlersHat").Type, (Func<string>)(() =>

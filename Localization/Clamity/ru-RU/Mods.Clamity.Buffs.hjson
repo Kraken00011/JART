@@ -20,7 +20,7 @@ WarCleave: {
 
 ExoBaguetteBuff: {
 	DisplayName: Экзо-багет
-	Description: "[c/04c000:'Экзо-бонжур' ~WitherTaco]"
+	Description: "[c/04c000:«Экзо-бонжур» ~WitherTaco]"
 }
 
 BrimChairBuff: {
@@ -35,7 +35,7 @@ PlagueChairBuff: {
 
 PlanterrorStaffBuff: {
 	DisplayName: Гантера
-	Description: Welcome To The Jungle!
+	Description: «Welcome To The Jungle!»
 }
 
 HeavyMetalTrashCanBuff: {
@@ -49,6 +49,6 @@ TitanScalePotionBuff: {
 }
 
 GlacialRevenge: {
-	DisplayName: Ледниковая месть
+	DisplayName: Ледниковое возмездие
 	Description: ""
 }

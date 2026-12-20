@@ -51,11 +51,9 @@ public class ToggleableLocalizations : OnPatcher
 			var entries = tModFile.Where(entry => Path.GetExtension(entry.Name) == ".hjson").ToList();
 			var orderedEntries = entries.OrderBy(e =>
 			{
-				if (e.Name.Contains("Localization/CBUFFS/")) return 2;
-				if (e.Name.Contains("Localization/CBUFFS(Cal+Fargos)/")) return 3;
-				if (e.Name.Contains("Localization/RagnarokMod/")) return 4;
-				if (e.Name.Contains("Localization/WHummusMultiModBalancing/")) return 5;
-				if (e.Name.Contains("Localization/InfernalEclipseAPI/")) return 6;
+				if (e.Name.Contains("Localization/RagnarokMod/")) return 2;
+				if (e.Name.Contains("Localization/WHummusMultiModBalancing/")) return 3;
+				if (e.Name.Contains("Localization/InfernalEclipseAPI/")) return 4;
 				return 1;
 			});
 
@@ -116,8 +114,7 @@ public class ToggleableLocalizations : OnPatcher
 
 				// Evil Bosses Rework
 				if ((!JARTLocalizationConf.Instance.EvilBossesReworkLocalization || !ModLoader.HasMod("EvilBossesRework"))
-				&& (modpath.Contains(@"JAtRT\Localization\EvilBossesRework\")
-				|| modpath == @"JAtRT\Localization\CBUFFS\ru-RU_Mods.EvilBossesRework.hjson"))
+				&& modpath.Contains(@"JAtRT\Localization\EvilBossesRework\"))
 					continue;
 
 				// More Pylons
@@ -163,8 +160,14 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath == @"JAtRT\Localization\HypnosMod\ru-RU_Mods.HypnosMod.hjson")
 					continue;
 
-				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.HasMod("InfernalEclipseAPI"))
-				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\"))
+				// IEoR
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.TryGetMod("InfernalEclipseAPI", out Mod iEoR) || iEoR.Version != new Version(0, 10, 8))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\ru-RU\"))
+					continue;
+
+				// IEoR Test
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseLocalization || !ModLoader.TryGetMod("InfernalEclipseAPI", out Mod iEoRTest) || iEoRTest.Version < new Version(0, 10, 8, 1))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseAPI\Beta\ru-RU\"))
 					continue;
 
 				if (!JARTLocalizationConf.Instance.ToolsPrefixesFix
@@ -343,48 +346,48 @@ public class ToggleableLocalizations : OnPatcher
 				// v1.3.2.0
 
 				if ((!JARTLocalizationConf.Instance.ShroomariaLocalization || !ModLoader.HasMod("Shroomaria"))
-				&& (modpath == @"JAtRT\Localization\Shroomaria\ru-RU_Mods.Shroomaria.hjson"
-				|| modpath == @"JAtRT\Localization\CBUFFS\ru-RU_Mods.Shroomaria.hjson"))
+				&& (modpath.Contains(@"JAtRT\Localization\Shroomaria\")
+				|| modpath == @"JAtRT\Localization\JBUFFS\ru-RU_Mods.Shroomaria.hjson"))
 					continue;
 
-				if (!JARTLocalizationConf.Instance.InfernumMasterPatchLocalization
-				&& modpath == @"JAtRT\Localization\InfernumMasterPatch\ru-RU_Mods.InfernumMasterPatch.hjson")
+				if ((!JARTLocalizationConf.Instance.InfernumMasterPatchLocalization || !ModLoader.HasMod("InfernumMasterPatch"))
+				&& modpath.Contains(@"JAtRT\Localization\InfernumMasterPatch\"))
 					continue;
 
-				if (!JARTLocalizationConf.Instance.CalamitySimpleWhipAddonLocalization
-				&& modpath == @"JAtRT\Localization\CalamitySimpleWhipAddon\ru-RU.hjson")
+				if ((!JARTLocalizationConf.Instance.CalamitySimpleWhipAddonLocalization || !ModLoader.HasMod("CalamitySimpleWhipAddon"))
+				&& modpath.Contains(@"JAtRT\Localization\CalamitySimpleWhipAddon\"))
 					continue;
 
-				if (!JARTLocalizationConf.Instance.SWBADTsLocalization
-				&& modpath == @"JAtRT\Localization\SWBADTs\ru-RU_Mods.SWBADTs.hjson")
+				if ((!JARTLocalizationConf.Instance.SWBADTsLocalization || !ModLoader.HasMod("SWBADTs"))
+				&& modpath.Contains(@"JAtRT\Localization\SWBADTs\"))
 					continue;
 
-				if (!JARTLocalizationConf.Instance.FlinxHatFix
-				&& modpath == @"JAtRT\Localization\FlinxHat\ru-RU_Mods.FlinxHat.hjson")
+				if ((!JARTLocalizationConf.Instance.InfernumLegendAndMasFix || !ModLoader.HasMod("InfernumLegendAndMas"))
+				&& modpath.Contains(@"JAtRT\Localization\InfernumLegendAndMas\"))
 					continue;
 
-				if (!JARTLocalizationConf.Instance.InfernumLegendAndMasFix
-				&& modpath == @"JAtRT\Localization\InfernumLegendAndMas\ru-RU.hjson")
+				if ((!JARTLocalizationConf.Instance.FlinxHatFix || !ModLoader.HasMod("FlinxHat"))
+				&& (modpath.Contains(@"JAtRT\Localization\FlinxHat\")
+				|| modpath == @"JAtRT\Localization\JBUFFS\ru-RU_Mods.FlinxHat.hjson"))
 					continue;
-
 				// 1.4.0.0
 
-				if (Skip(JARTLocalizationConf.Instance.MunchiesAuricSoulsAddonLocalization, "MunchiesAuricSoulsAddon",
-				modpath, @"JAtRT\Localization\MunchiesAuricSoulsAddon\ru-RU_Mods.MunchiesAuricSoulsAddon.hjson"))
+				if ((!JARTLocalizationConf.Instance.MunchiesAuricSoulsAddonLocalization || !ModLoader.HasMod("MunchiesAuricSoulsAddon"))
+				&& modpath.Contains(@"JAtRT\Localization\MunchiesAuricSoulsAddon\"))
 					continue;
 
-				if (Skip(JARTLocalizationConf.Instance.FutureBossesLocalization, "FutureBosses",
-				modpath, @"JAtRT\Localization\FutureBosses\ru-RU_Mods.FutureBosses.hjson"))
+				if ((!JARTLocalizationConf.Instance.FutureBossesLocalization || !ModLoader.HasMod("FutureBosses"))
+				&& modpath.Contains(@"JAtRT\Localization\FutureBosses\"))
 					continue;
 
-				if (Skip(JARTLocalizationConf.Instance.ExtraBeginningsLocalization, "ExtraBeginnings",
-				modpath, @"JAtRT\Localization\ExtraBeginnings\ru-RU_Mods.ExtraBeginnings.hjson"))
+				if ((!JARTLocalizationConf.Instance.ExtraBeginningsLocalization || !ModLoader.HasMod("ExtraBeginnings"))
+				&& modpath.Contains(@"JAtRT\Localization\ExtraBeginnings\"))
 					continue;
 
 				// 1.4.1.0
 
-				if (Skip(JARTLocalizationConf.Instance.HomewardWorldGenFixLocalization, "HomewardWorldGenFix",
-				modpath, @"JAtRT\Localization\HomewardWorldGenFix\ru-RU_Mods.HomewardWorldGenFix.hjson"))
+				if ((!JARTLocalizationConf.Instance.HomewardWorldGenFixLocalization || !ModLoader.HasMod("HomewardWorldGenFix"))
+				&& modpath.Contains(@"JAtRT\Localization\HomewardWorldGenFix\"))
 					continue;
 
 				// 1.5.0.0
@@ -449,8 +452,14 @@ public class ToggleableLocalizations : OnPatcher
 
 				// 1.6
 
-				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.HasMod("InfernalEclipseWeaponsDLC"))
-				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\"))
+				// Infernal Arsenal; IA
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.TryGetMod("InfernalEclipseWeaponsDLC", out Mod iA) || iA.Version != new Version(0, 6, 0, 4))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\ru-RU_InfernalEclipseWeaponsDLC\"))
+					continue;
+
+				// IA Test
+				if ((!JARTLocalizationConf.Instance.InfernalEclipseWeaponsDLCLocalization || !ModLoader.TryGetMod("InfernalEclipseWeaponsDLC", out Mod iATest) || iATest.Version < new Version(0, 7))
+				&& modpath.Contains(@"JAtRT\Localization\InfernalEclipseWeaponsDLC\Beta\"))
 					continue;
 
 				if ((!JARTLocalizationConf.Instance.AdditionalRelicsLocalization || !ModLoader.HasMod("AdditionalRelics"))
@@ -473,19 +482,17 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath.Contains(@"JAtRT\Localization\TheDepths\"))
 					continue;
 
-				if ((/*!JARTLocalizationConf.Instance.RagnarokModLocalization || */!ModLoader.HasMod("RagnarokMod"))
+				if ((!JARTLocalizationConf.Instance.RagnarokModLocalization || !ModLoader.HasMod("RagnarokMod"))
 				&& modpath.Contains(@"JAtRT\Localization\RagnarokMod\"))
 					continue;
-				
-				// Другое
 
-				/*if ((!JARTClientCfg.Instance.CBuffsForOtherMods || !ModLoader.HasMod("CalamityMod") || !ModLoader.HasMod("CalamityRuTranslate"))
-				&& modpath.Contains(@"JAtRT\Localization\CBUFFS\"))
+				if ((!JARTLocalizationConf.Instance.ThoriumGemTreesFix || !ModLoader.HasMod("ThoriumGemTrees"))
+				&& modpath.Contains(@"JAtRT\Localization\ThoriumGemTrees\"))
 					continue;
 
-				if ((!JARTClientCfg.Instance.CBuffsForOtherMods || !ModLoader.HasMod("CalamityMod") || !ModLoader.HasMod("CalamityRuTranslate") || !ModLoader.HasMod("FargowiltasSouls"))
-					&& modpath.Contains(@"JAtRT\Localization\CBUFFS(Cal+Fargos)\"))
-					continue;*/
+				if ((!JARTLocalizationConf.Instance.SpiritBardHealerLocalization || !ModLoader.HasMod("SpiritBardHealer"))
+				&& modpath.Contains(@"JAtRT\Localization\SpiritBardHealer\"))
+					continue;
 
 				using Stream stream = tModFile.GetStream(translationFile);
 				using StreamReader streamReader = new StreamReader(stream, Encoding.UTF8, true);

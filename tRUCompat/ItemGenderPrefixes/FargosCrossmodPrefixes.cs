@@ -1,4 +1,4 @@
-using Terraria.Localization;
+/*using Terraria.Localization;
 using Terraria.ModLoader;
 using JAtRT.Core.Config;
 
@@ -40,4 +40,4 @@ internal class FargoswiltasCrossmodPrefixes : ModSystem
             });
         }
     }
-}
+}*/

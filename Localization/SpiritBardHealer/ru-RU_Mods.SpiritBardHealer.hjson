@@ -2,7 +2,7 @@ ItemDescriptions: {
 	ElectricGuitar:
 		'''
 		Каждое попадание цепной молнии восстанавливает 1 очко вдохновения
-		'Зажигай, детка, зажигай!'
+		«Зажигай, детка, зажигай!»
 		'''
 	Ukelele: Попадание цепной молнии может с определённым шансом восстановить 1 очко вдохновения
 	TerrariumParticleSprinters: Значительно увеличивает манёвренность в воздухе
@@ -32,16 +32,16 @@ ItemDescriptions: {
 	RogueHood: Увеличивает метательный урон на 5%
 	RoguePlate: Увеличивает шанс метательного критического удара на 5%
 	RoguePants: Увеличивает скорость метательных атак на 5%
-	GraniteHelmet: "{$Mods.SpiritMod.Items.GraniteHelm.Tooltip}"
-	GraniteChestGuard: "{$Mods.SpiritMod.Items.GraniteChest.Tooltip}"
-	GraniteGreaves: "{$Mods.SpiritMod.Items.GraniteLegs.Tooltip}"
+	GraniteHelmet: "{$SpiritMod.Items.GraniteHelm.Tooltip}"
+	GraniteChestGuard: "{$SpiritMod.Items.GraniteChest.Tooltip}"
+	GraniteGreaves: "{$SpiritMod.Items.GraniteLegs.Tooltip}"
 	WayfarerHead: Увеличивает скорость восстановления вдохновения и шанс выпадения нот на 5%
 	WayfarerBody: Увеличивает симфонический урон и скорость игры на инструменте на 5%
 	WayfarerLegs: Увеличивает длительность симфонических усилений на 1 секунду
-	WayfarerSetBonus: Улучшает симфонические усиления, связанные с передвижением
+	WayfarerSetBonus: Улучшает симфонические усиления, нацеленные на улучшение передвижения
 }
 
-/*Items: {
+Items: {
 	AntumbralTip: {
 		DisplayName: Полутеневой наконечник
 		Tooltip:
@@ -56,8 +56,8 @@ ItemDescriptions: {
 		DisplayName: Пилигримокас
 		Tooltip:
 			'''
-			Play a maraca that attracts the attention of apostles
-			Apostles will swoop down enemies near your cursor
+			Игра на этих маракасах привлекает внимание пилигримов
+			Пилигримы будут влетать во врагов рядом с вашим курсором, нанося им урон
 			'''
 	}
 
@@ -65,9 +65,9 @@ ItemDescriptions: {
 		DisplayName: Клюв ветров
 		Tooltip:
 			'''
-			Вместо вращения совершает взмахи по диагонали
-			Creates turbulent wind in the direction it is swung
-			'Shwaaahaaahaaahaa'
+			Вместо вращения совершает взмахи в направлении курсора
+			Выпускает небольшой вихрь в направлении курсора
+			«Шваахахахахаха»
 			'''
 	}
 
@@ -75,20 +75,21 @@ ItemDescriptions: {
 		DisplayName: Раковины болатилуса
 		Tooltip:
 			'''
-			Hold <left> to spin a bolas made of volatile nautilus shells
-			Release <left> to throw the bolas, travelling further and dealing increased damage based on spin time
-			Explodes on impact when fully wound up
-			'Раковины это от наутилуса, умывальника или из чьего-то уха — из всех можно сделать босалы'
+			Удерживайте ЛКМ, чтобы раскручивать болас из хрупких раковин наутилусов
+			Отпустите ЛКМ, чтобы бросить болас, урон и дальность полёта которого будут зависеть от длительности раскручивания
+			При достаточно долгом раскручивании болас будет взрываться при столкновении с чем-либо
+			«Раковины это от наутилуса, умывальника или из чьего-то уха — из всех можно сделать босалы»
 			'''
 	}
 
+	# уёбок
 	Clairvoyage: {
-		DisplayName: Clairvoyage
+		DisplayName: Провидеяж
 		Tooltip:
 			'''
-			Shoots a small, piercing star that bounces on any hit
-			Upon bouncing at least once, the star will fall down
-			'Sometimes, all you need is to float alone in space'
+			Выпускает небольшие звёзды, отскакивающие от врагов и поверхностей
+			После отскока звёзды обретают гравитацию
+			«Иногда всё, что нужно — парить одному в космосе»
 			'''
 	}
 
@@ -96,9 +97,9 @@ ItemDescriptions: {
 		DisplayName: Криолитовый морозильщик
 		Tooltip:
 			'''
-			Shoots a cooling beam that heals allies
-			Does not trigger on-heal effects
-			'Вы когда-нибудь чувствовали такую жару, что хотели спрятаться в морозилке?'
+			Выпускает поток студёного воздуха, исцеляющий союзников
+			Не активирует эффекты других предметов, срабатывающих при исцелении
+			«Вы когда-нибудь чувствовали такую жару, что хотели спрятаться в морозилке?»
 			'''
 	}
 
@@ -108,84 +109,85 @@ ItemDescriptions: {
 			'''
 			Бросает криолитовый сюрикен-снежинку, которая вонзается в поражённых врагов
 			При попадании накладывает дебафф «{$SpiritMod.Buffs.CryoCrush.DisplayName}»
-			'Creeping chill? Creeping attrition.'
+			«Подкрадывающийся холод? Медленное изнурение.»
 			'''
 	}
 
 	DawnPhantom: {
-		DisplayName: Рассветный фантом
+		DisplayName: Рассветный призрак
 		Tooltip:
 			'''
-			This scythe is swung directionally instead of spun
-			Releases a short-ranged spread of shadowflame balls
-			Dealing damage accumulates primed shadowflame
-			<right> to release them
-			Primed shadowflame homes into nearby enemies
+			Вместо вращения совершает взмахи в направлении курсора
+			Выпускает несколько сфер теневого пламени короткой дальности
+			При нанесении урона призывает заряды теневого пламени
+			Нажмите ПКМ, чтобы выпустить их
+			Заряды теневого пламени самонаводятся на ближайших врагов
 			'''
 	}
 
 	Dredgenade: {
-		DisplayName: Dredgenade
+		DisplayName: Ужасната
 		Tooltip:
 			'''
-			Explodes after a short duration, releasing malicious energy
-			Malicious energy inflict 'Surging Anguish', slowly depleting enemy life
+			Взрывается вскоре после броска, выпуская заряды злобной энергии
+			Заряды накладывают дебафф «{$SpiritMod.Buffs.SurgingAnguish.DisplayName}», постепенно истощающий вражеское здоровье
 			'''
 	}
 
 	DuskSerenade: {
 		DisplayName: Сумеречная серенада
-		Tooltip: Shoots dusk notes that creates homing lunates on bounce
+		Tooltip: Выпускает сумеречные ноты, призывающие самонаводящиеся полумесяцы после каждого отскока
 	}
 
 	EtherealHum: {
-		DisplayName: Ethereal Hum
-		Tooltip: Shoots two flames in a helical pattern that inflict Soul Burn
+		DisplayName: Эфирный гул
+		Tooltip: Выпускает 2 огонька, движущихся по спиралевидной траектории и накладывающих дебафф «{$SpiritMod.Buffs.SoulBurn.DisplayName}» при попадании по врагу
 	}
 
 	FloranHarp: {
-		DisplayName: Floran Harp
-		Tooltip: Shoots note-shaped spores that bounce once
+		DisplayName: Флоранская афра
+		Tooltip: Выпускает нотаобразные споры, способные отскакивать от поверхностей 1 раз
 	}
 
 	FloranJavelin: {
-		DisplayName: Floran Javelin
-		Tooltip: Throw a light javelin that travels far
+		DisplayName: Флоранское метательное копьё
+		Tooltip: Бросает лёгкое метательное копьё, способное пролететь большую дистанцию
 	}
 
 	FloranScythe: {
-		DisplayName: Floran Scythe
-		Tooltip: Spins a scythe that leaves leaves behind
+		DisplayName: Флоранская коса
+		Tooltip: Вращает вокруг вас косу, оставляющую за собой наносящие урон листья
 	}
 
 	GildedChakram: {
-		DisplayName: Gilded Chakram
-		Tooltip: Can hit the same enemies multiple times on its way back
+		DisplayName: Позолоченный чакрам
+		Tooltip: По пути назад может атаковать одного и того же врага несколько раз
 	}
 
+	# я твой род ебал ановен
 	HellorHighWaters: {
-		DisplayName: Hell or High Waters
-		Tooltip: Displaces a mass of cosmic tides on impact
+		DisplayName: Волновод
+		Tooltip: Высвобождает массивную космическую волну при полном заряде
 	}
 
 	IllumiteZapper: {
-		DisplayName: Illumite Zapper
+		DisplayName: Иллюмитовый разрядник
 		Tooltip:
 			'''
 			9 ед. урона от метки призывателя
 			{$CommonItemTooltip.Whips}
-			Fires a powerful burst of illuminating beams
-			Hit enemies will be illuminated and take 10% more damage
+			Выпускает мощный поток подсвечивающих лучей
+			При попадании накладывает дебафф «{$ThoriumMod.Buffs.IlluminatedNPC.DisplayName}», увеличивающий получаемый врагами урон на 10%
 			'''
 	}
 
 	LavenderAcupuncture: {
-		DisplayName: Lavender Acupuncture
+		DisplayName: Лавандовая иглотерапия
 		Tooltip:
 			'''
-			Rapidly shoots out tiny lavender thorns that hit both players and enemies
-			Hitting players boosts their life regeneration for a short time
-			Healed players also recover from negative status effects faster
+			Стремительно выпускает крошечные колючки лаванды, способные попадать как по врагам, нанося им урон, так и по игрокам, исцеляя их
+			Попадание по игроку ненадолго увеличит его скорость регенерации здоровья
+			В дополнение с исцелённых игроков быстрее снимаются дебаффы
 			'''
 	}
 
@@ -196,24 +198,24 @@ ItemDescriptions: {
 			Наносит больше урона в падении
 			Разбрасывает несколько камней разные стороны при полном заряде
 			При попадании накладывает дебафф «{$ThoriumMod.Buffs.Sundered.DisplayName}», увеличивающий получаемый врагами урон от всех источников на 10%
-			'Магнетически притягивается к черепушкам ваших врагов'
+			«Магнетически притягивается к черепушкам ваших врагов»
 			'''
 	}
 
 	MoonGelStaff: {
-		DisplayName: Moon Gel Staff
-		Tooltip: Leaves behind traces of moon jelly that heals allies
+		DisplayName: Посох лунных медуз
+		Tooltip: Выпускает сгустки лунной слизи, исцеляющей союзников
 	}
 
 	MoonJellyJazz: {
-		DisplayName: Moon Jelly Jazz
+		DisplayName: Джаз лунных медуз
 		Tooltip:
 			'''
-			Shoots bubbles containing tiny lunazoa jellyfish
-			When the bubble pops, the jellyfish are released and homes into enemies
-			Successfully timing hits increase the amount of jellyfish inside the bubbles
-			{$Mods.ThoriumMod.Common.Tooltips.BigInstrument}
-			"Let's keep this a moon jelly secret, shall we?"
+			Выпускает пузыри с маленькими луназоями внутри
+			Когда пузырь лопается луназои вылетают из него и бросаются на ближайших врагов, чтобы нанести им урон
+			Удары в такт постепенно увеличивают количество медуз в пузырях
+			{$ThoriumMod.Common.Tooltips.BigInstrument}
+			«Давай это будет нашим маленьким лунно-медузным секретиком, договорились?»
 			'''
 	}
 
@@ -221,8 +223,8 @@ ItemDescriptions: {
 		DisplayName: Скарапесня
 		Tooltip:
 			'''
-			Creates a swarm of mini scarab spirits when played
-			"To the cockroaches under my bed, this one's for you!"
+			При игре выпускает рой небольших духов скарабеев
+			«Тараканы под моей кроватью, эта песня посвящается вам!»
 			'''
 	}
 
@@ -230,9 +232,9 @@ ItemDescriptions: {
 		DisplayName: Крик ужаса
 		Tooltip:
 			'''
-			Shoots a blood shockwave that collapses then explodes
-			Shockwaves inflict 'Surging Anguish', slowly depleting enemy life
-			'Would it go like AHHHH or RAARGGHHHH?'
+			Выпускает кровавую ударную волну, вызывающую взрыв при попадании по врагу
+			Ударные волны накладывают дебафф «{$SpiritMod.Buffs.SurgingAnguish.DisplayName}», постепенно истощающий вражеское здоровье
+			«Как думаешь, этот крик звучит как „А-А-А-А-А“ или „РА-А-А-РГХ-Х-Х“?»
 			'''
 	}
 
@@ -240,46 +242,47 @@ ItemDescriptions: {
 		DisplayName: Падающая звезда
 		Tooltip:
 			'''
-			Causes a duplicate of itself to fall from the skies on hit
-			'Загадай желание'
+			Вызывает падение своей точной копии с неба при попадании по врагу
+			«Загадай желание»
 			'''
 	}
 
 	SpiritHatchet: {
-		DisplayName: Spirit Hatchet
-		Tooltip: Spawns apparitions of itself on impact that apply Soul Burn
+		DisplayName: Топорик духов
+		Tooltip: Призывает собственные проекции, атакующие поражённого врага и накладывающие на него дебафф «{$SpiritMod.Buffs.SoulBurn.DisplayName}»
 	}
 
 	Sporophyll: {
-		DisplayName: Sporophyll
-		Tooltip: Throw a bouquet of spores upward that home into an enemy
+		DisplayName: Спорофилл
+		Tooltip: Бросает букет из самонаводящихся спор
 	}
 
 	Staggerang: {
-		DisplayName: Staggerang
+		DisplayName: Ступоранг
 		Tooltip:
 			'''
 			Отскакивает от врага к врагу, оглушая их в процессе
-			'Voltaic Stun Sweeper!'
+			«Наэлектризованная, сметающая всё на своём пути оглушалка!»
 			'''
 	}
 
 	StarScythe: {
-		DisplayName: Star Scythe
+		DisplayName: Звёздная коса
 		Tooltip:
 			'''
-			This scythe is swung directionally instead of spun
-			Hits summon stars from above that land on hit enemies
+			Вместо вращения совершает взмахи в направлении курсора
+			Призывает падающие с неба звёзды при попадании по врагу
 			'''
 	}
 
+	# ...
 	Tashortinus: {
-		DisplayName: Tashortinus
+		DisplayName: Ташортинус
 		Tooltip:
 			'''
-			Throw a sharp talon at foes
-			Critical hits causes your next attack to throw three talons
-			'Also doubles as a back scratcher'
+			Бросает острые когти во врагов
+			При критическом ударе ваша следующая атака бросит сразу 3 когтя
+			«Также служит и как спиночесалка»
 			'''
 	}
 
@@ -295,7 +298,7 @@ ItemDescriptions: {
 
 	TerrariumWorldShaker: {
 		DisplayName: Террариевый землетряс
-		Tooltip: Выпускает цветные взрывные кластеры при полном заряде
+		Tooltip: Высвобождает кластеры цветных взрывов при полном заряде
 	}
 
 	ThornBlow: {
@@ -303,12 +306,12 @@ ItemDescriptions: {
 		Tooltip:
 			'''
 			Стремительно выпускает самонаводящиеся колючки
-			'Просто попробуй не вдыхать их'
+			«Просто попробуй не вдыхать их»
 			'''
 	}
 
 	TitanSlammer: {
-		DisplayName: Титановый громитель
+		DisplayName: Титанический громитель
 		Tooltip:
 			'''
 			Высвобождает волну титанической энергии при полном заряде
@@ -317,12 +320,12 @@ ItemDescriptions: {
 	}
 
 	Transfusion: {
-		DisplayName: Трансфузия
+		DisplayName: Переливание
 		Tooltip:
 			'''
-			Casts a homing beam that heals nearby allies
-			'One does not simply heal themselves by wounding others...
-			Unless it's blood transfusion, or any organ transplant really'
+			Выпускает самонаводящийся луч, исцеляющий ближайших союзников
+			«Нельзя исцелять кого-то, просто раня другого...
+			Разве что если это не переливание крови, ну, или трансплантация какого-нибудь органа»
 			'''
 	}
 
@@ -342,9 +345,10 @@ ItemDescriptions: {
 			'''
 			22 ед. урона от метки призывателя
 			{$CommonItemTooltip.Whips}
-			Shoots a continuous stream of flame that emits lightning from time to time
-			'And the ash came falling down on the city that we love...'
+			Выпускает продолжительный поток пламени, периодически испускающий молнии
+			«И пепел осыпался на город, что мы так любим...»
 			'''
+			# стрчк из песни Pompeii - Bastille, хуй адаптируешь
 	}
 }
 
@@ -473,4 +477,4 @@ Configs: {
 				'''
 		}
 	}
-}*/
+}

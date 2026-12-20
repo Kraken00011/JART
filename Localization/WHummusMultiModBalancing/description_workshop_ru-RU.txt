@@ -1,8 +1,8 @@
-[h2]A mod that utilises tPackBuilder to create as cohesive an experience possible between the Thorium and Calamity mods![/h2]
+[h2]Мод использует возможности tPackBuilder для создания максимально целостного игрового опыта при игре с Thorium и Calamity одновременно![/h2]
 
-[h3]Changes include:[/h3]
-[*] Modifying item recipes to fit into Calamity progression
-[*] Adding recipes to keep Thorium and Calamity recipes consistent
+[h3]Мод включает в себя:[/h3]
+[*] Изменение рецептов предметов для встраивания их в прогрессию Calamity
+[*] Добавление новых рецептов создания Adding recipes to keep Thorium and Calamity recipes consistent
 [*] Balance changes to Vanilla, Thorium and Calamity weapons with the aim to make every weapon viable and fun to use for when they are available
 
 [h3]ВАЖНОЕ ПРИМЕЧАНИЕ:[/h3]
@@ -17,7 +17,7 @@
 [*] Thorium
 [*] Unofficial Calamity Bard & Healer
 [*] Ragnarok
-[*] Thorium Bosses Reworked
+[*] Thorium Helheim
 [*] Thrower Unification
 [*] Calamity Crossmod Vulnerabilities
 [*] Infernal Arsenal
@@ -30,7 +30,7 @@
 [*] Calamity: Wrath of the Gods
 [*] Thorium Chest Loot Tweaks
 
-[h3]Несовместимые/Нерекомендуемые моды:[/h3]
+[h3]Несовместимые/нерекомендуемые моды:[/h3]
 [*] Thorium + Calamity Convergence Mod REDUX
 
 [h3]Также рекомендуем попробовать:[/h3]
@@ -42,7 +42,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3456517686
 https://docs.google.com/document/d/1OXvTO6N6GqzAbOSZU_1n-OKzIuk4gCR6c1Otr_dAiiE/edit?tab=t.0#heading=h.o92rlt67w89w
 
 [h3]Discord-сервер:[/h3]
-Wanna suggest some changes, report bugs or just chat Terraria? Join the server!
+Хотите предложить какие-либо изменения, сообщить об ошибке или просто пообщаться? Тогда заходите на наш Discord-сервер!
 https://discord.gg/8qpjNQt6TS
 
 [h3]Поддержать команду можно по этой ссылке:[/h3]

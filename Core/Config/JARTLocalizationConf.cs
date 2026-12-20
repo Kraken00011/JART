@@ -27,6 +27,11 @@ public class JARTLocalizationConf : ModConfig
     [DefaultValue(true)]
     public bool PrimeReworkLocalization;
 
+    // Ragnarok Mod
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool RagnarokModLocalization;
+
     // Thorium Helheim
     [ReloadRequired]
     [DefaultValue(true)]
@@ -93,6 +98,11 @@ public class JARTLocalizationConf : ModConfig
     [ReloadRequired]
     [DefaultValue(true)]
     public bool SOTSBardHealerLocalization;
+
+    // Unofficial Spirit Classic Bard, Thrower & Healer
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool SpiritBardHealerLocalization;
 
     [Header("SmallMod")]
 
@@ -553,6 +563,11 @@ public class JARTLocalizationConf : ModConfig
     [DefaultValue(true)]
     public bool TheDepthsFix;
 
+    // Thorium Gem Trees
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool ThoriumGemTreesFix;
+
     // Tools Prefixes
     [ReloadRequired]
     [DefaultValue(true)]
@@ -570,7 +585,7 @@ public class JARTClientCfg : ModConfig
     [DefaultValue(true)]
     public bool ExtraClassTags;
 
-    /*[ReloadRequired]
-    [DefaultValue(false)]
-    public bool CBuffsForOtherMods;*/
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool CoolerBuffs;
 }

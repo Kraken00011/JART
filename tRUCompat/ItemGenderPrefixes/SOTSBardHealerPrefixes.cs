@@ -11,10 +11,10 @@ internal class SOTSBardHealerPrefixes : ModSystem
         if (!ModLoader.TryGetMod("CalamityRuTranslate", out Mod tru))
             return;
 
-        if (!ModLoader.TryGetMod("SOTSBardHealer", out Mod sotsBardHealer))
+        if (!ModLoader.TryGetMod("SOTSBardHealer", out Mod sotsBH))
             return;
 
-        tru.Call("AddFeminineItems", sotsBardHealer, new string[]
+        tru.Call("AddFeminineItems", sotsBH, new string[]
         {
             "AncientHarp",
             "BladedSnowflake",
@@ -22,7 +22,7 @@ internal class SOTSBardHealerPrefixes : ModSystem
             "SerpentFangScythe"
         });
 
-        tru.Call("AddNeuterItems", sotsBardHealer, new string[]
+        tru.Call("AddNeuterItems", sotsBH, new string[]
         {
             "AbsoLute",
             "PromiseofDemise",
@@ -30,7 +30,7 @@ internal class SOTSBardHealerPrefixes : ModSystem
             "TwilightAscendance"
         });
 
-        tru.Call("AddPluralItems", sotsBardHealer, new string[]
+        tru.Call("AddPluralItems", sotsBH, new string[]
         {
             "DeathThroesThrows"
         });

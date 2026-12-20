@@ -1,0 +1,721 @@
+# English localization for MurasamaEnhancements
+/*Mods: {
+	MurasamaStandalone: {
+		Projectiles: {
+			MuraSlashBeam.DisplayName: Murasama Slash Beam
+			MuraThousandSlices.DisplayName: Blade Mirage - Thousand Slices
+			MuraOverheatReticle.DisplayName: Murasama Overheat Reticle
+			MuraExplosionProjectile.DisplayName: Mura Explosion Projectile
+			MuraSpatialCutLine.DisplayName: Murasama Spatial Cut Line
+			MuraHeartsteelMark.DisplayName: Murasama Heartsteel Mark
+			MuraZeroSlash.DisplayName: Mura Zero Slash
+			MuraBladeEcho.DisplayName: Mura Blade Echo
+		}
+
+		Modules: {
+			SpeedResonator: {
+				Name: Джекпот
+				Description: High-frequency micro-actuators amplify strike force with resonant harmonics.
+				Pros:
+					'''
+					Attacks have a 5% chance to deal 250% damage and restore 10 weapon charge
+					Chance increases by 5% per hit until triggered
+					Resets chance after triggering
+					'''
+			}
+
+			Jackpot: {
+				Name: Джекпот
+				Description: High-frequency micro-actuators amplify strike force with resonant harmonics.
+				Pros:
+					'''
+					Attacks have a 5% chance to deal 250% damage and restore 10 weapon charge
+					Chance increases by 5% per hit until triggered
+					Resets chance after triggering
+					'''
+			}
+
+			OverchargeCapacitor: {
+				Name: Overcharge
+				Description: Stores kinetic shockwaves, discharging chained lightning arcs across nearby enemies on critical cuts.
+				Pros:
+					'''
+					12% increased critical strike chance
+					Critical strikes unleash chained lightning to nearby enemies (0.25s cooldown)
+					'''
+			}
+
+			DodgeSense: {
+				Name: Dodge Sense
+				Description: Neural precognition matrices enhance evasive reflexes to slip past fatal blows.
+				Pros:
+					'''
+					25% chance to dodge attacks (10s cooldown)
+					Dodging grants 0.5 seconds of immunity and 25% increased damage for 2 seconds
+					'''
+			}
+
+			LifeSteal: {
+				Name: Life Steal
+				Description: Siphons biological and mechanical essence from wounded targets using homing essence to repair vitality.
+				Pros:
+					'''
+					Attacks heal 10 life (0.3s cooldown)
+					Increases damage taken by 10%
+					'''
+			}
+
+			# --- 16 New Socket Modules ---
+			# Group 1: ATK
+			SharpEdge: {
+				Name: Sharp Edge
+				Description: Nanometer-honed edge maximizes physical blade shearing efficiency.
+				Pros:
+					'''
+					Increases base damage by 10% (+0.5% per Trial Level)
+					Upgrades socket rarity tier for every 10% bonus damage
+					'''
+			}
+
+			PrecisionSensor: {
+				Name: Precision Sensor
+				Description: Integrated optical sensor array calculates micro-fractures in enemy weak points.
+				Pros: 10% increased critical strike chance
+			}
+
+			ArmorCleaver: {
+				Name: Armor Cleaver
+				Description: Serrated plasma blade bypasses composite plating and shreds vulnerable vitals.
+				Pros:
+					'''
+					Attacks ignore 20 plus 15% of enemy defense
+					10% increased damage against enemies below 50% life
+					'''
+			}
+
+			ThunderousImpact: {
+				Name: Thunderous Impact
+				Description: Electromagnetic ionizer calls down a high-voltage lightning strike upon landing a critical incision, briefly stunning the target.
+				Pros:
+					'''
+					Critical strikes call down thunder dealing 120% damage (1.5s cooldown)
+					Lightning strikes stun enemies and bosses for 0.5 seconds
+					'''
+			}
+
+			# Group 2: DEFEND
+			HardenedPlating: {
+				Name: Hardened Plating
+				Description: Titanium-alloy reinforced chassis enhances kinetic absorption.
+				Pros:
+					'''
+					Increases defense by 8
+					Reduces damage taken by 4%
+					'''
+			}
+
+			RegenMatrix: {
+				Name: Super Healing
+				Description: Cellular rejuvenation biogel constantly regenerates bio-mechanical structures, enhanced while stationary.
+				Pros:
+					'''
+					Increases life regeneration by 3 HP/s
+					Life regeneration is doubled while standing still or charging the blade
+					'''
+			}
+
+			NanoBarrier: {
+				Name: Nano Barrier
+				Description: Projects a high-density nano-crystalline energy shield that absorbs lethal impacts and regenerates when disengaged.
+				Pros:
+					'''
+					Generates a 150 life barrier that absorbs incoming damage
+					Recharges after 10 seconds without taking damage
+					Breaking the barrier grants 1 second of immunity
+					'''
+			}
+
+			# Group 3: UTILITY
+			OverclockedServos: {
+				Name: Lightweight
+				Description: High-torque servomotors installed into leg joints boost acceleration and jump thrust.
+				Pros:
+					'''
+					12% increased movement speed
+					10% increased jump speed
+					'''
+			}
+
+			ChargeCapacitor: {
+				Name: Charge Capacitor
+				Description: Low-resistance dielectric capacitor accelerates right-click charge generation rate.
+				Pros: Increases right-click weapon charge rate by 50%
+			}
+
+			AerialStabilizer: {
+				Name: Aerial Stabilizer
+				Description: Gyroscopic momentum dampener grants supplementary mid-air thrust, zero fall impact, and accelerated descent.
+				Pros:
+					'''
+					Allows the holder to double jump
+					Increases maximum fall speed by 25%
+					Grants immunity to fall damage
+					'''
+			}
+
+			PerpetualCell: {
+				Name: Perpetual Cell
+				Description: Generates continuous energy to maintain and restore weapon charge.
+				Pros:
+					'''
+					Weapon charge never decays outside combat
+					Restores 10% weapon charge every 1 second
+					'''
+			}
+
+			# Group 4: UNIQUE (Max 1 Equipped)
+			IAmWizard: {
+				Name: I Am Wizard
+				Description: Infuses Murasama with Empress of Light celestial sorcery.
+				Pros:
+					'''
+					Converts Murasama to Magic damage
+					Uses 20 mana
+					-50% damage when out of mana
+										Every 3 hits, summons a random Gem Lance on the enemy
+					and a matching Gem Bolt that orbits the player
+					Each Gem grants a unique buff, stacking up to 3 times per gem
+					When 3 Gem Lances are on the target, they unleash a powerful attack
+					Collecting all 7 Gem Bolts unleashes a devastating attack
+					and grants Prismatic Convergence for 8 seconds
+					While Prismatic Convergence is active, all Gem buffs are fully stacked
+					Basic attacks launch 7 homing Nightglow Prismatic Bolts
+					'''
+			}
+
+			SummonerConduit: {
+				Name: Summoner Whip
+				Description: Reconfigures Murasama into a high-voltage summoner whip.
+				Pros:
+					'''
+					Converts Murasama to Summon whip damage (+30% size, -50% base damage)
+					Strikes focus minions and apply Summon Tag (+6 to +30 tag damage scaling with trial level, +10% tag crit)
+					Tag damage applies exclusively to minion and sentry strikes
+					Strikes grant Minion Frenzy (+15% minion attack speed for 4s)
+					Attacks inflict Bleeding (1 base stack, +1 per summoned minion, max 5 stacks)
+					'''
+				DynamicPros:
+					'''
+					Converts Murasama to Summon whip damage (+30% size, -50% base damage)
+					Strikes focus minions and apply Summon Tag (+{0} tag damage, +10% tag crit)
+					Tag damage applies exclusively to minion and sentry strikes
+					Strikes grant Minion Frenzy (+15% minion attack speed for 4s)
+					Attacks inflict Bleeding (1 base stack, +1 per summoned minion, max 5 stacks)
+					'''
+			}
+
+			GunslingerCatalyst: {
+				Name: Gunslinger Catalyst
+				Description: Reconfigures Murasama into a high-caliber ranged weapon that fires devastating Overheat vacuum beams.
+				Pros:
+					'''
+					Converts Murasama to Ranged damage (-30% base damage, +8% critical strike chance)
+					Basic slashes fire piercing plasma beams and call down sky bullets (inheriting ammunition effects)
+					Removes the 12-stack heat limit during Overheat Stance
+					Locks Murasama blade size at its starting scale (0.60x)
+					'''
+			}
+
+			Heartsteel: {
+				Name: Heartsteel
+				Description: Forges the soul with indestructible bloody titanium.
+				Pros:
+					'''
+					Increases maximum life by 150 [c/FF69B4:(+{0}/{1} Max HP)]
+					50% increased life regeneration and healing received
+					Reduces defense to 0
+					Attacks deal bonus damage equal to 5% of maximum life
+					Marks nearby bosses; breaking the mark permanently increases maximum life by 10% of the mark damage
+					'''
+			}
+
+			# Expansion Modules
+			StylishRank: {
+				Name: Stylish Style
+				Description: Channel the art of stylish combat.
+				Pros:
+					'''
+					Aggressive combos build Style Rank up to SSS
+					Grants up to 40% increased damage based on Style Rank
+					Taking damage or leaving combat resets rank
+					'''
+			}
+
+			ExecutionerBlade: {
+				Name: Execution
+				Description: Ruthlessly executes weakened foes.
+				Pros:
+					'''
+					Instantly executes enemy below 10% life with 999,999 damage
+					Defeated targets drop 50% more coins
+					'''
+			}
+
+			BladeEcho: {
+				Name: Blade Echo
+				Description: Empowers Murasama with temporal resonance.
+				Pros:
+					'''
+					Not attacking for 3 seconds empowers your next 3 basic attacks
+					Empowered attacks are guaranteed critical strikes dealing 400% damage
+					'''
+			}
+
+			BloodAegis: {
+				Name: Blood Aegis
+				Description: Defers lethal trauma into a staggered crimson bleed that can be purged through combat kills.
+				Pros:
+					'''
+					35% of incoming damage is not taken immediately and is instead drained gradually over 4 seconds
+					Defeating an enemy immediately cleanses all remaining delayed damage
+					'''
+			}
+
+			PhoenixProtocol: {
+				Name: Revive
+				Description: Autonomous emergency resurrection subroutine prevents catastrophic system failure.
+				Pros:
+					'''
+					Prevents death from fatal damage, restoring 50% maximum life (3 minute cooldown)
+					Grants 4 seconds of immunity
+					'''
+			}
+
+			AdaptivePlating: {
+				Name: Adaptive Plating
+				Description: Reactive nanomaterial hardens in response to sustained hostile trauma.
+				Pros:
+					'''
+					Taking damage grants +4 defense and 2% damage reduction for 7 seconds
+					Stacks up to 5 times (+20 defense and 10% damage reduction)
+					Grants immunity to knockback at maximum stacks
+					'''
+			}
+
+			TitanCleaver: {
+				Name: True Melee
+				Description: Transforms Murasama into a heavy greatsword fueled by a 3-tier Fury gauge.
+				Pros:
+					'''
+					Hold Right Click to charge and unleash a powerful slash
+					Each charge increases damage by 35% / 80% / 150% and blade size by 25% / 45% / 70%
+					Fully charged slash always critically strikes
+					Grants immunity to knockback while charging or attacking
+					Charge skills no longer consume Charge Energy, but have cooldowns instead
+					'''
+			}
+
+			PhantomBlink: {
+				Name: Phantom Blink
+				Description: Chains lethal strikes into distant foes via spatial teleportation.
+				Pros:
+					'''
+					Defeating an enemy teleports you to the nearest foe outside Murasama's maximum reach
+					Grants brief invulnerability after teleporting
+					'''
+			}
+
+			UndyingRage: {
+				Name: Undying Rage
+				Description: Increases damage by up to 40% based on missing life.
+				Pros:
+					'''
+					Increases damage by up to 40% based on missing life
+					Taking fatal damage grants 10 seconds of immortality and immunity to crowd control
+					(2 minute cooldown)
+					Prevents all healing while Undying Rage is active
+					'''
+			}
+
+			Stealth: {
+				Name: Stealth
+				Description: Gradually cloaks the wielder in shadows when out of combat.
+				Pros:
+					'''
+					Not attacking gradually fades you into stealth over 2.5 seconds
+					While in stealth, increases movement speed by 30% and greatly reduces enemy aggro
+					Attacking or taking damage breaks stealth
+					'''
+			}
+
+			FlameOn: {
+				Name: Flame On
+				Description: Ignites Murasama's sheath with searing high-frequency flames.
+				Pros:
+					'''
+					Basic attacks ignite enemies with Hellfire on hit
+					Ignited enemies take 10% increased damage
+					'''
+			}
+		}
+
+		UI: {
+			HeaderTitle: УЛУЧШЕНИЯ МУРАСАМЫ
+			HeaderSubtitle: Cybernetic Matrix & Skill Tree Customization
+			TabTrials: TRIALS
+			TabEnhance: ENHANCE
+			TabSocket: СОКЕТЫ
+			TabSkillTree: НАВЫКИ
+			TabGuide: UI GUIDE
+			TrialLevel: TRIAL LEVEL {0}
+			RankInitiate: CYBORG INITIATE
+			RankAdept: TACTICAL SWORDSMAN
+			RankPrime: PRIME CYBORG
+			RankGodslayer: БОГОУБИЙЦА
+			SocketBay1: BAY 01
+			SocketBay2: BAY 02
+			SocketSlots: SOCKET SLOTS
+			Slot1: SLOT 1
+			Slot2: SLOT 2
+			SocketOnline: ONLINE
+			SocketEmpty: EMPTY
+			DockSocketPrompt: + DOCK CHIP
+			EjectChipTooltip: Click [?] or Right-Click to Eject
+			SocketInventoryTitle: NANO-SOCKET INVENTORY
+			InventoryTitle: INVENTORY
+			SocketInventoryHint: Click chip to dock into active bay // Or Drag & Drop to Bay above
+			BladeTelemetryTitle: BLADE TELEMETRY // REAL-TIME METRICS
+			ActiveSocketPerks: ACTIVE SOCKET PERKS // REAL-TIME PERKS
+			EmptySocketPerk: No nano-chip installed
+			TelemetryDamage: УРОН
+			TelemetryCrit: КРИТ.
+			TelemetrySpeed: СКОРОСТЬ
+			TelemetryCharge: ЗАРЯД
+			TelemetryActiveForm: ФОРМА
+			StandardForm: STANDARD COMBO
+			OverheatForm: OVERHEAT STANCE
+			ZeroDashForm: ZERO DASH
+			MirageForm: BLADE MIRAGE
+			SlotBasicAtk: БАЗОВАЯ АТАКА
+			SlotKuuenzan: KUUENZAN
+			SlotRisingDragon: RISING DRAGON
+			SlotGroundSmash: GROUND SMASH
+			SlotDimensionExecution: DIMENSION EXECUTION
+			SlotBasicAttackTitle: БАЗОВАЯ АТАКА
+			SlotSkill1Title: 1 НАВЫК
+			SlotSkill2Title: 2 НАВЫК
+			SlotSkill3Title: 3 НАВЫК
+			SlotUltimateTitle: УЛЬТИМЕЙТ
+			DropChipPrompt: DROP CHIP TO DOCK
+			SocketGuideHint: "[ DRAG CHIP TO DOCK // RIGHT-CLICK BAY TO EJECT ]"
+			SocketSynergiesTitle: ACTIVE SOCKET SYNERGIES
+			NoSocketsTitle: "[ NO SOCKETS INSTALLED ]"
+			NoSocketsHint: Drag and drop modules from below into Socket Bays to activate enhancements.
+			StatMeleeDamage: Base Melee Damage +{0}%
+			StatCritChance: Critical Strike Chance +{0}%
+			StatMeleeSpeed: Melee Attack Speed +{0}%
+			StatArmorPen: Enemy Armor Penetration +{0}
+			StatDefShred: Enemy Defense Shred -{0}
+			StatDefense: Defense +{0}
+			StatDmgReduction: Damage Reduction +{0}%
+			StatRegen: Life Regeneration +{0} HP/s
+			StatLifeSteal: Life Steal +{0}%
+			StatDodge: Dodge Chance +{0}%
+			StatMoveSpeed: Movement Speed +{0}%
+			StatJumpBoost: Jump Height +{0}%
+			StatNanoBarrier: Nano Barrier Shield {0} HP
+			StatChargeRate: Right-Click Charge Rate +{0}%
+			StatCooldownReduction: Skill Cooldown Reduction -{0}%
+			StatChargeRestore: Weapon Charge +{0:0.0} per strike
+			StatPassiveCharge: Passive Charge +{0:0.0} / 1s
+			PassiveArmorCleaver: Deals +10% bonus damage to targets below 50% HP.
+			PassiveThunderousImpact: Critical hits strike targets with skyward lightning (1.2x DMG, 1.5s CD).
+			PassiveRegenMatrix: Doubles life regeneration (+6 HP/s) while standing still.
+			PassiveNanoBarrier: Nano-shield absorbs up to 120 damage, fully recharging after 10s disengaged.
+			PassiveAerialStabilizer: Grants +1 mid-air jump, +25% fall speed, and negates all fall damage.
+			PassiveOverchargeCapacitor: Critical cuts unleash chained electric arcs across nearby enemies.
+			PassiveLifeSteal: Siphons vitality on hit, but wielder takes +10% incoming damage.
+			PassiveDodgeSense: Evasive reflexes grant 1s invulnerability and +20% damage on dodge (10s CD).
+			PassiveSpeedResonator: Basic slashes stack +5% chance up to 1.5x damage on trigger.
+			PassiveIAmWizard: Converts Murasama to Magic damage (+20% damage); summons Empress Ethereal Lances & multi-stacked gems, unleashing 3D Helix Grand Convergence & Nightglow bolts.
+			PassiveSummonerConduit: Converts Murasama to Summoner whip (+30% weapon size, -50% damage); applies Summon Tag (+20 minion damage, +10% minion critical strike chance).
+			FundsLabel: FUNDS:
+			SkillTreeHint: Click any skill slot to open compatible skills matrix
+			ModalTitle: COMPATIBLE SKILLS // {0}
+			ConfirmBtn: (A) CONFIRM
+			CancelBtn: (B) CANCEL
+			EquippedBadge: "[EQUIPPED]"
+			AvailableBadge: "[AVAILABLE]"
+			LockedBadge: "[LOCKED (LVL {0})]"
+			BeamsToggle: BEAM VFX
+			BeamsOn: VFX: [FULL]
+			BeamsOff: VFX: [CLEAN]
+			BeamsToggleHint: Toggle optical bloom and particle effects on Overheat Slash Beams
+			ResetToDefault: RESET
+			EnhanceTabTitle: ENHANCE
+			UniversalSockets: UNIVERSAL NANO-SOCKETS
+			SkillMatrix: SKILL LOADOUT & STANCE MATRIX
+			Diagnostics: SYSTEM DIAGNOSTICS
+			DiagnosticsHint: Hover over any Nano-Socket, Trade-Off Modifier, or Alternate Stance to review cybernetic specs, buffs and debuffs.
+			OverheatStance: OVERHEAT STANCE (Cross-Slash)
+			AssignSocket1: ASSIGN SOCKET 1
+			AssignSocket2: ASSIGN SOCKET 2
+			Unequip: (Unequip)
+			SummarySharpEdge: Increases base damage by 10% (+{0}% from weapon level)
+			SummaryPrecisionSensor: Increases critical strike chance by 10%
+			SummaryArmorCleaver: Ignores 20 enemy defense; increases damage by 10% to targets below half health
+			SummaryThunderousImpact: Critical strikes summon lightning from the sky and briefly stun enemies
+			SummaryHardenedPlating: Increases defense by 8 and reduces damage taken by 4%
+			SummaryRegenMatrix: Increases life regeneration by 3, doubled while standing still
+			SummaryNanoBarrier: Generates an energy barrier that absorbs 150 damage, recharges when disengaged
+			SummaryOverclockedServos: Increases movement speed by 12% and jump height by 10%
+			SummaryChargeCapacitor: Increases sword charge rate by 50%
+			SummaryAerialStabilizer: Grants the ability to double jump, increases fall speed and negates fall damage
+			SummaryPerpetualCell: Prevents sword charge from decaying outside combat and slowly restores charge
+			SummaryOverchargeCapacitor: Increases critical strike chance by 12%; critical strikes unleash chained lightning that inherits hit effects
+			SummaryLifeSteal: Restores 20 health on strike with homing essence; increases damage taken by 10%
+			SummaryDodgeSense: Grants a 25% chance to dodge attacks; grants invulnerability and bonus damage upon dodging
+			SummarySpeedResonator: Strikes have a chance to deal 250% damage and restore 10 weapon charge, chance increases with each hit
+			SummaryIAmWizard: Converts Murasama to magic damage; summons Empress Ethereal Lances & multi-stacked gems, unleashing 3D Helix Grand Convergence & Nightglow bolts
+			SummarySummonerConduit: Converts Murasama to a summoner whip (+{0} minion tag damage); commands minions, grants minion frenzy and bleed (1 base, +1/minion, max 5)
+			SummaryGunslingerCatalyst: Converts Murasama to ranged damage (blade size locked at 0.60x); slashes fire beams and call down sky bullets
+			SummaryHeartsteel: +150 maximum health [c/FF69B4:(+{0}/{1} Max HP)], increased healing, zero defense; marks bosses to permanently increase health
+			SummaryStylishRank: Builds Style Rank up to SSS for increased damage; taking hits resets rank
+			SummaryExecutionerBlade: Instantly executes any enemy below 10% maximum health with 999,999 damage; defeated enemies drop 50% more coins
+			SummaryBladeEcho: After 3 seconds without attacking, next 3 basic attacks critically strike for 400% damage
+			SummaryBloodAegis: Delays 35% of incoming damage over 4 seconds; defeating an enemy immediately cleanses remaining delayed damage
+			SummaryPhoenixProtocol: Fatal damage restores 50% health and grants invulnerability (3 minute cooldown)
+			SummaryAdaptivePlating: Taking damage temporarily increases defense and damage reduction
+			UnlockReqBossOrLevel: "{0} or Weapon Level {1}"
+			UnlockReqLevelOnly: Weapon Level {0}
+			TagLocked: "[ Locked ]"
+			UnlockPrefix: "Unlock: "
+			DefaultBadge: "[DEFAULT]"
+			SocketBlockedUnique: "[c/ff3060:BLOCKED: 1 UNIQUE MAX]"
+			PresetTooltipFormat:
+				'''
+				[c/ffaf50:PRESET {0}]
+				Click to switch to Preset {0} socket configuration
+				'''
+			PointsFormat: POINTS: [c/00FFAA:{0}]
+			RefundBtn: REFUND
+			RefundTooltip:
+				'''
+				Refund Sockets
+				[c/a0c8e0:Refunds 100% of spent Trial Points]
+				[c/888888:Unequips all purchased modules from all presets]
+				'''
+			PointsRefundedCombatText: 100% Trial Points Refunded!
+			EquippedCountFormat: "[ {0}/3 EQUIPPED ]"
+			AdaptWorldTooltip: Adapt to Current World Progression
+			UIGuideTooltip:
+				'''
+				Murasama UI Guide
+				[c/00FFAA:Click to open interactive UI guide]
+				'''
+			ResizeWindowTooltip: Drag to resize window
+			UniqueLimitNotice: "[c/ff00ff:Cannot equip multiple Unique modules! Eject the existing Unique module first.]"
+			GuideSkip: ✕ Skip
+			GuideGotIt: ✔ Got It
+
+			Guide: {
+				P1Title: RESIZE UI ◢
+				P1Action: "[ Drag Corner ◢ ]"
+				P1ActionSub: " -> Scales UI (60% - 135%)"
+				P1Bullet: Click and drag the bottom-right corner grip ◢ to scale the interface.
+				P2Title: PROGRESSION MODE
+				P2Action: "[ Toggle Spoiler ]"
+				P2ActionSub: " -> Hide Future Boss Trials"
+				P2Bullet: Click to hide unencountered bosses and undiscovered skills until unlocked.
+				P3Title: ADAPT PROGRESSION
+				P3Action: "[ Sync World ]"
+				P3ActionSub: " -> Match Current Progression"
+				P3Bullet1: Click to sync trial points with defeated bosses in this world.
+				P3Bullet2: Safely retains all your earned trial points across worlds.
+				P4Title: SOCKET UPGRADE SLOTS
+				P4Desc: There are 3 slots where you can equip sockets to enhance Murasama.
+				P4Bullet: Each socket grants upgrade effects and stat bonuses.
+				P4UniqueNote: Note: Only 1 Unique socket can be equipped at a time.
+				P5Title: SOCKET TYPES & RARITIES
+				P5Desc: Sockets come in 4 types: Attack, Defense, Utility, and Unique.
+				P5RarityHeader: Rarity Tiers:
+				P5Common: Common: 1 Trial Point
+				P5Uncommon: Uncommon: 2 Trial Points
+				P5Rare: Rare: 3 Trial Points
+				P5Epic: Epic: 4 Trial Points
+				P5Legendary: Legendary: 5 Trial Points
+				P5Unique: Unique: 1 Trial Point (Special conditions)
+				P6Title: PRESET LOADOUTS
+				P6Action: "[ Presets I - V ]"
+				P6ActionSub: " -> Quick-swap configurations"
+				P6Desc: There are 5 socket preset loadouts you can switch freely using keybinds or direct clicks.
+				P7Title: REFUND
+				P7Desc: Refunds all spent trial points.
+				P7Bullet: Freely experiment with different socket and skill combinations.
+				P8Title: SKILL TREE
+				P8Desc: Murasama has a basic attack and 4 special skills.
+				P9Title: SKILL SLOTS
+				P9Desc: Each skill slot has alternative skills to replace the current one.
+				P9Bullet: Select any skill from the list to equip it.
+				P10Title: UI GUIDE
+				P10Action: "[ ? Button ]"
+				P10ActionSub: " -> Reopen Guide"
+				P10Desc: You can watch this tutorial again anytime using this button.
+				BtnSkip: ✕ Skip
+				BtnGotIt: ✔ Got It
+				BtnBack: ◀ Back
+			}
+		}
+
+		Skills: {
+			BasicSlashCombo: {
+				Name: Basic Slash Combo
+				Description: Right-click to aim and charge the sword's energy. 3-hit true melee slash combo (Hit 3 deals 200% damage, ignores 100% defense).
+				Advantage:
+					'''
+					Basic attack restore sword's energy.
+					Sword's energy will charges slowly when facing powerful enemies.
+					'''
+				InputHint: ""
+			}
+
+			Kuuenzan: {
+				Name: Kuuenzan
+				Description:
+					'''
+					Press [c/ffaf50:'{0}'] mid-air to consume 1/2 sword charge and unleash Kuuenzan, [c/ffaf50:deflecting] [c/ffaf50:projectiles].
+					Each successful deflect consumes a small amount of sword charge.
+					'''
+				Advantage: + Kuuenzan dashes and slashes faster; canceling into Ground Smash boosts impact by 25%
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			EndlessCyclone: {
+				Name: Endless Cyclone
+				Description: Required [c/ffaf50:100% weapon charge]. Mid-air [c/ffaf50:'{0}'] to continuously spin along boss hitbox.
+				Advantage: Deflections cost 0 charge. Does not receive damage during spin (-25% damage).
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			ZeroDashSlash: {
+				Name: Zero Dash Slash
+				Description: Mid-air [c/ffaf50:'{0}'] dashes towards cursor. At [c/ffaf50:100% charge], executes 12 rapid cuts on hit.
+				Advantage: Does not receive damage while dealing damage. Kills refund 50% charge. Dash costs 25% weapon charge (max 2 airborne). 3s cooldown.
+				InputHint: "[ {0}: {1} ] (Towards cursor)"
+			}
+
+			RisingDragon: {
+				Name: Rising Dragon
+				Description:
+					'''
+					When the sword's energy is fully charged, press [c/ffaf50:'{0}'] to release the blade.
+					During the blade's flight, [c/ffaf50:Left Click] to unleash an [c/cd2432:Ascending] [c/cd2432:Slash].
+					Hitting an enemy with the [c/cd2432:Ascending] [c/cd2432:Slash] will charge weapon energy.
+					'''
+				Advantage: ""
+				InputHint: "[ {0}: {1} ] -> [ Left Click ]"
+			}
+
+			ReflexAscension: {
+				Name: Reflex Ascension
+				Description: At [c/ffaf50:100% weapon charge], automatically dashes forward lunging with an empowered slash (-25% damage).
+				Advantage: Grants Bloodbath Frenzy for 5s: burns life essence, increases weapon size by 30%, and basic attacks heal 5% of damage dealt (capped at 8 HP per hit). Disables manual launcher dash.
+				InputHint: "[ Passive: 100% Charge ]"
+			}
+
+			OverheatStance: {
+				Name: Overheat Stance
+				Description: At [c/ffaf50:100% charge], press [c/ffaf50:'{0}'] to fire a Colossal Slash Beam and enter Overheat Stance for 10s.
+				Advantage: Slashes fire plasma beams and build heat stacks (up to 12). Press [c/ffaf50:'{0}'] again to detonate a thermal explosion (+20% damage).
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			GroundSmash: {
+				Name: Ground Smash
+				Description: Press [c/ffaf50:'{0}'] to consume 1 point of weapon charge and perform a downward strike.
+				Advantage: Canceling from Kuuenzan increases fall speed and empowers impact damage by 25%.
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			WeightlessImpact: {
+				Name: Weightless Impact
+				Description: Mid-air [c/ffaf50:'{0}'] to slam downward (-40% damage, -30% radius). Consumes 0 charge points (2.5s cooldown).
+				Advantage: Consumes 0 weapon charge with a 2.5s cooldown
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			BladeMirage: {
+				Name: Blade Mirage
+				Description: "[c/ffaf50:'{0}'] consumes 1 charge point to rapidly slash forward."
+				Advantage: Destroys frontal projectiles. Implants rifts that snap shut in a vacuum implosion.
+				InputHint: "[ {0}: {1} ]"
+			}
+
+			DimensionalExecution: {
+				Name: Dimensional Execution
+				Description: When weapon charge reaches 10 points, hitting with [c/cd2432:Ascending] [c/cd2432:Slash] triggers the Dimensional Execution.
+				Advantage: ""
+				InputHint: ""
+			}
+
+			BladeMode: {
+				Name: Blade Mode: Zandatsu
+				Description: When weapon charge reaches 10 points, press [c/ffaf50:'{0}'] to enter Blade Mode. Executing a target during Blade Mode restores 20% HP
+				Advantage: ""
+				InputHint: "[ {0}: {1} ]"
+			}
+		}
+
+		Enhancements: {
+			Sockets: {
+				SharpEdge.DynamicPros:
+					'''
+					Increases base damage by {0}% (+0.5% per Trial Level)
+					Upgrades socket rarity tier for every 10% bonus damage
+					'''
+				Heartsteel.DynamicPros:
+					'''
+					Increases maximum life by 150 [c/FF69B4:(+{0}/{1} Max HP)]
+					50% increased life regeneration and healing received
+					Reduces defense to 0
+					Attacks deal bonus damage equal to 5% of maximum life
+					Marks nearby bosses; breaking the mark permanently increases maximum life by 10% of the mark damage
+					'''
+				SummonerConduit.DynamicPros:
+					'''
+					Converts Murasama to Summon whip damage (+30% size, -50% base damage)
+					Strikes focus minions and apply Summon Tag (+{0} tag damage, +10% tag crit)
+					Tag damage applies exclusively to minion and sentry strikes
+					Strikes grant Minion Frenzy (+15% minion attack speed for 4s)
+					Attacks inflict Bleeding (1 base stack, +1 per summoned minion, max 5 stacks)
+					'''
+
+				IAmWizard: {
+					GemDetails:
+						'''
+						[c/FF1E3C:Ruby: +5% Crit Chance per stack]
+						[c/1E8CFF:Sapphire: +3 Mana Regen per stack]
+						[c/FFC81E:Topaz: +5% Knockback per stack]
+						[c/1EFF64:Emerald: +1 HP/s Life Regen per stack]
+						[c/B4F5FF:Diamond: +5% Damage per stack]
+						[c/D22DFF:Amethyst: +5% Movement Speed per stack]
+						[c/FF7819:Amber: +5% Weapon Size per stack]
+						'''
+					HoldShiftPrompt: "[c/96A8B8:[Hold Shift for Gem Buff details]]"
+				}
+
+				UniqueQuests: {
+					HeartsteelMet: Max Life >= 200 (Completed)
+					HeartsteelUnmet: Requires at least 200 Max HP
+					ZoologistMet: Zoologist in world (Completed)
+					ZoologistUnmet: Requires Zoologist NPC present in world
+					WizardMet: Max Mana >= 100 (Completed)
+					WizardUnmet: Requires at least 100 Max Mana
+					ArmsDealerMet: Arms Dealer in world (Completed)
+					ArmsDealerUnmet: Requires Arms Dealer NPC present in world
+				}
+			}
+		}
+	}
+}
+*/

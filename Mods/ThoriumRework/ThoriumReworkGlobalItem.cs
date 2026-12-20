@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+/*using System.Collections.Generic;
 using Terraria;
 using Terraria.ModLoader;
 using Terraria.Localization;
@@ -27,4 +27,4 @@ public class ThoriumReworkGlobalItem : GlobalItem
             }
         }
     }
-}
+}*/

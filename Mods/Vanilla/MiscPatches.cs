@@ -47,6 +47,16 @@ public partial class MiscPatches : GlobalItem
                     tooltip.Text = tooltip.Text.Replace("% basic damage", "% базового урона");
                     tooltip.Text = tooltip.Text.Replace("basic damage", "ед. базового урона");
                 }
+
+                if (tooltip.Name == "ScytheSoulCharge")
+                {
+                    string[] parts = tooltip.Text.Split(' ');
+                    string scytheSoulCharge = parts[1];
+                    if (int.TryParse(scytheSoulCharge, out int value))
+                    {
+                        tooltip.Text = Language.GetTextValue("Mods.JAtRT.ModCompat.Thorium.ScytheSoulCharge", scytheSoulCharge);
+                    }
+                }
             }
 
             // ??? (При включении какого-то из модов у реликвий добавился этот текст в строке Master и я решил его перевести)
@@ -75,7 +85,7 @@ public partial class MiscPatches : GlobalItem
         {
             if (item.type == ItemID.FlaskofPoison || item.type == ItemID.FlaskofVenom || item.type == ItemID.FlaskofCursedFlames ||
             item.type == ItemID.FlaskofFire || item.type == ItemID.FlaskofGold || item.type == ItemID.FlaskofIchor || item.type == ItemID.FlaskofNanites)
-                ItemHelper.ReplaceTooltip(tooltips, "ThoriumClassTagsConsistency", "ClassTag", afterName: "ItemName");
+                ItemHelper.ReplaceTooltip(tooltips, mod: "ThoriumClassTagsConsistency", name: "ClassTag", afterName: "ItemName");
         }
 
         // Патч тегов для Calamity
@@ -92,31 +102,31 @@ public partial class MiscPatches : GlobalItem
         }
 
         // Unofficial Calamity Bard & Healer
-        if (ModLoader.HasMod("CalamityBardHealer"))
+        if (ModLoader.TryGetMod("CalamityBardHealer", out Mod calBard))
         {
             bool rogueThrowerMerge = true;
 
-            if (ModLoader.TryGetMod("CalamityBardHealer", out var calamityBard))
+            var configType = calBard.Code?.GetType("BalanceConfig");
+            if (configType != null)
             {
-                var configType = calamityBard.Code.GetType("BalanceConfig");
-                if (configType != null)
-                {
-                    var instanceProp = configType.GetField("Instance", BindingFlags.Static | BindingFlags.Public);
-                    var instance = instanceProp?.GetValue(null);
+                var instanceField = configType.GetField("Instance", BindingFlags.Static | BindingFlags.Public);
+                var instance = instanceField?.GetValue(null);
 
-                    rogueThrowerMerge = (bool)(configType.GetField("rogueThrowerMerge")?.GetValue(instance) ?? true);
-                }
+                rogueThrowerMerge = (bool)(configType.GetField("rogueThrowerMerge")?.GetValue(instance) ?? true);
             }
 
             if (rogueThrowerMerge && item.defense <= 0 && !item.accessory && item.DamageType == ModContent.Find<DamageClass>("CalamityMod/RogueDamageClass"))
             {
                 tooltips.RemoveAll(l => l.Text == "-Метатель-");
 
-                ItemHelper.TranslateTooltip(tooltips, l => l.Text == "-Rogue Class-", tooltip =>
-                    tooltip.Text = tooltip.Text.Replace("-Rogue Class-", "-Разбойник-"));
+                foreach (TooltipLine tooltip in tooltips)
+                {
+                    if (tooltip.Text.Contains("-Rogue"))
+                        tooltip.Text = "-Разбойник-";
+                }
             }
         }
 
-        ItemHelper.ReplaceTooltip(tooltips, "JAtRT", "VoidTag", afterName: "ItemName");
+        ItemHelper.ReplaceTooltip(tooltips, mod: "JAtRT", name: "VoidTag", afterName: "ItemName");
     }
 }

@@ -1418,5 +1418,23 @@ public class ArmorPrefixesPrefixes : ModSystem
                 "WhistlersTunic"
             });
         }
+
+        if (ModLoader.TryGetMod("RagnarokMod", out Mod ragMod) && JARTLocalizationConf.Instance.RagnarokModLocalization)
+        {
+            tru.Call("AddFeminineItems", ragMod, new[]
+            {
+                "AerospecBard",
+                "GodSlayerHeadBard",
+                "StatigelHeadBard",
+                "TarragonShroud",
+                "VictideHeadBard",
+                "DaedalusHeadHealer"
+            });
+
+            tru.Call("AddPluralItems", ragMod, new[]
+            {
+                "NightfallenGreaves"
+            });
+        }
     }
 }

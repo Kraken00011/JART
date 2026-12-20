@@ -37,12 +37,12 @@ public class BeaconMapLayerPatch : ILPatcher
             { "Crimson Beacon", "Маяк багрянца" },
             { "Corruption Beacon", "Маяк искажения" },
             { "Hallow Beacon", "Маяк освящения" },
-            { "Confection Beacon", "Маяк сладкоземья" },
+            { "Confection Beacon", "Маяк ослащения" },
             { "Disconnected Connector", "Отключённый соединитель" },
             { "Hallow Connector", "Освящённый соединитель" },
             { "Corruption Connector", "Искажённый соединитель" },
             { "Crimson Connector", "Багрянцевый соединитель" },
-            { "Confection Connector", "Сладкоземный соединитель" }
+            { "Confection Connector", "Ослащённый соединитель" }
         };
 
         foreach (var (original, translated) in translations)

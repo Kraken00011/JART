@@ -3,22 +3,23 @@
 [b]Если вам понравился мод, пожалуйста, поставьте ему лайк, так вы поможете продвинуть его в массы[/b]
 [img]https://i.imgur.com/W2c5CX6.gif[/img]
 
-[i]У мода не так давно появился [b]Discord-сервер[/b], заходите, если хотите как-либо помочь с разработкой мода, узнать планы переводов или просто пообщаться: https://discord.gg/QGRhuA839T[/i]
+[i]У мода также есть [b]Discord-сервер[/b], заходите, если хотите как-либо помочь с разработкой мода (или последить за ней), узнать планы переводов или просто пообщаться: https://discord.gg/QGRhuA839T (пожалуйста, зайдите, мне скучно. А ещё мне нужен фидбек)[/i]
 
 [b][h2]Немного про мод[/h2][/b]
-Just Another RU Translator (JART/Джарт) – очередной мод-русификатор, переводящий самые разные моды, у которых этого самого перевода либо нет вовсе, либо он мне просто не понравился.
+Just Another RU Translator (JART/Джарт) — очередной мод-русификатор, переводящий самые разные моды, у которых этого самого перевода либо нет вовсе, либо он нам просто не понравился.
 
 [h3]Крупные моды[/h3]
 [list]
-[*] Corruption Core Boss
 [*] Infernal Eclipse of Ragnarok (встройка)
-[*] Mech Bosses Rework
 [*] Thorium Helheim
+[*] Ragnarok
 [/list]
 
 [h3]Средние моды[/h3]
 [list]
 [*] Calamity Simple Whip Addon (на странице мода находится сильно устаревшая версия перевода)
+[*] Consolaria (встройка)
+[*] Corruption Core Boss
 [*] Enchanted Moons
 [*] Evil Bosses Rework
 [*] Fargo Rush Mod
@@ -26,6 +27,7 @@ Just Another RU Translator (JART/Джарт) – очередной мод-ру�
 [*] HP Awareness
 [*] Infernal Arsenal
 [*] Jungle Bosses Rework
+[*] Mech Bosses Rework
 [*] Ophioid - A Boss fight mod
 [*] Revengeance+
 [*] Spirit Classic Bosses Rework
@@ -80,7 +82,7 @@ Just Another RU Translator (JART/Джарт) – очередной мод-ру�
 [*] Multiclass Armors
 [*] Munchies - Calamity Addon
 [*] Munchies - Consumables Checklist
-[*] Munchies Crossmod Addon
+[*] Munchies Crossmod Addon (встройка)
 [*] Music Box Slot
 [*] Ore Helmets for Summoner
 [*] Petrified Voodoo Doll
@@ -115,7 +117,6 @@ Just Another RU Translator (JART/Джарт) – очередной мод-ру�
 
 [h3]Мод также «фиксит» некоторые устаревшие или просто не понравившиеся мне встроенные переводы[/h3]
 [list]
-[*] Calamity - Fargo's Souls DLC
 [*] Calamity: Hunt of the Old God
 [*] Cataclysm Mod
 [*] Compact Mods (For TML)
@@ -126,7 +127,7 @@ Just Another RU Translator (JART/Джарт) – очередной мод-ру�
 [h3]Помимо переводов, в моде также есть[/h3]
 [list]
 [*] Совместимость с Project tRU (склонение префиксов по родам предметов, предосмотр бонусов комплектов и цветная маркировка урона).
-Играйте именно с ним, ведь свои переводы я делал опираясь на их стиль! (да и мод почему-то без него не фурычит)
+Играйте именно с ним, ведь свои переводы я делал опираясь на их стиль!
 [*] Дополнительные классовые теги для предметов из модов ([i]большинство из них появляются только с модом Thorium Class Tags Consistency![/i])
 [*] Конфигурация, в которой вы можете отключить ненужные/не понравившиеся переводы и не только
 [/list]
@@ -134,7 +135,7 @@ Just Another RU Translator (JART/Джарт) – очередной мод-ру�
 [h3][b]Доп информация[/b][/h3]
 На данный момент в команде есть 2 человека:
  
-Kraken: главный хряк, переводит всё подряд
-Htoya23: новичок, начавший переводить моды относительно недавно, сейчас занимается Synergia и проверкой переводов
+Kraken_: главный хряк, переводит всё подряд
+Htoya23: новичок, начавший переводить моды относительно недавно, сейчас занимается НИЧЕМ
 
 Также отдельную благодарность также хочется выразить Alino4kaHvosch за предоставленную и предоставляемую помощь в переводах

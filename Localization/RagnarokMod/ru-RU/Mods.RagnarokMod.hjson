@@ -1,14 +1,14 @@
-/*Buffs: {
+Buffs: {
 	AntarcticCreativityBuff: {
 		DisplayName: Антарктическая креативность
 		Description: Мороз дарует вам невероятное вдохновение
-		ItemTooltip: +15% inspiration regeneration rate and +10% increased symphonic playing speed
+		ItemTooltip: Увеличивает скорость восстановления вдохновения на 15% и игры на инструменте на 10%
 	}
 
 	AntarcticReinforcementBuff: {
 		DisplayName: Антарктические укрепления
-		Description: Мороз защищает вас
-		ItemTooltip: +8 ед. защиты и +2 ед. бонусного исцеления
+		Description: Мороз окутывает вас
+		ItemTooltip: Увеличивает защиту на 8 ед. и бонусное исцеление на 2 ед.
 	}
 
 	AntarcticExhaustionDebuff: {
@@ -17,339 +17,348 @@
 	}
 
 	GuardianHealerBeamBuff: {
-		DisplayName: Guardian Healer's Blessing
-		Description: You are under a profane blessing
-		ItemTooltip: +10% damage reduction and +5 hp/s life regen
+		DisplayName: Благословение стража-целительницы
+		Description: Вы находитесь под воздействием осквернённого благословения
+		ItemTooltip: Увеличивает сопротивление урону на 10% и скорость регенерации здоровья на 5 ед./сек
 	}
 
 	ElementalScytheCooldown: {
-		DisplayName: Elemental Reaper Cooldown
-		Description: Elemental Reaper is on cooldown!
+		DisplayName: Перезарядка элементального жнеца
+		Description: Элементальный жнец перезаряжается!
 	}
 
 	ScytheAirBuff: {
-		DisplayName: Blessing of the Air
-		Description: You always have a tailwind
-		ItemTooltip: +20% movement speed and wing time
+		DisplayName: Благословение воздуха
+		Description: Ветер подталкивает вас
+		ItemTooltip: Увеличивает скорость передвижения и время полёта на 20%
 	}
 
 	ScytheBrimstoneBuff: {
-		DisplayName: Blessing of the Brimstone
-		Description: Your enemies erupt into accursed flames
-		ItemTooltip: При попадании накладывает дебафф [cbuff:CalamityMod/BrimstoneFlames]
+		DisplayName: Благословение серы
+		Description: Ваши враги вспыхивают серным пламенем
+		ItemTooltip: Атаки будут накладывать дебафф [cbuff:CalamityMod/BrimstoneFlames]
 	}
 
 	ScytheEarthBuff: {
-		DisplayName: Blessing of the Earth
-		Description: The earth protects you
-		ItemTooltip: +10 defense
+		DisplayName: Благословение Земли
+		Description: Земля защищает вас
+		ItemTooltip: Увеличивает защиту на 10 ед.
 	}
 
 	ScytheOasisBuff: {
-		DisplayName: Blessing of the Oasis
-		Description: You feel rejuvenated from the desert oasis
-		ItemTooltip: +15 hp/s life regen
+		DisplayName: Благословение оазиса
+		Description: Оазис омолаживает вас
+		ItemTooltip: Увеличивает скорость регенерации здоровья на 15 ед./сек
 	}
 
 	ScytheSandBuff: {
-		DisplayName: Blessing of the Sand
-		Description: The sands strengthen you
-		ItemTooltip: +5% attack damage
+		DisplayName: Благословение песков
+		Description: Пески усиливают вас
+		ItemTooltip: Увеличивает урон на 5%
 	}
 
 	ScytheWaterBuff: {
-		DisplayName: Blessing of the Water
-		Description: The water guides your hand
-		ItemTooltip: +5% all attack speed
+		DisplayName: Благословение вод
+		Description: Вода направляет ваши руки
+		ItemTooltip: Увеличивает скорость атаки на 5%
 	}
 
 	AuricSurge: {
-		DisplayName: Auric Surge
-		Description: You are being smited from within.
+		DisplayName: Ауритовый всплеск
+		Description: Вас поразила сила извне
 	}
 
 	KellyPetBuff: {
-		DisplayName: Kelly!
-		Description: Kelly will follow you.
+		DisplayName: Келли!
+		Description: Келли следует за вами
 	}
 
 	NightfallenDebuff: {
-		DisplayName: Nightfallen
-		Description: The darkness consumes.
+		DisplayName: Сумрак
+		Description: Тьма поглощает вас
 		ItemTooltip:
 			'''
-			Typeless - 100 DPS
-			+10% damage taken from all sources
+			Бесклассовый — 100 ед. урона в секунду
+			Увеличивает получаемый урон от всех источников на 10%
 			'''
 	}
 
 	LeviathanHeartBubble: {
-		DisplayName: Leviathan Bubble
-		Description: The Leviathan's Bubble grants you +5% damage reduction
-		ItemTooltip: +5% damage reduction
+		DisplayName: Пузырь Левиафан
+		Description: Пузырь Левиафан увеличивает ваше сопротивление урону на 5%
+		ItemTooltip: Увеличивает сопротивление урону на 5%
 	}
 
 	LeviathanHeartBubbleCorrupted: {
-		DisplayName: Corrupted Leviathan Bubble
-		Description:
+		DisplayName: Искажённый пузырь Левиафан
+		Description: Искажённый пузырь Левиафан увеличивает ваш урон на 10%, но вместе с этим снижает сопротивление урону на 5%
+		ItemTooltip:
 			'''
-			The Corrupted Leviathan's Bubble grants you +10% damage
-			But you take 5% more damage
+			Увеличивает урон на 10%
+			Увеличивает получаемый урон от всех источников на 5%
 			'''
-		ItemTooltip: +10% attack damage, +5% damage taken from all sources
 	}
 }
 
 Tooltips: {
 	WhiteDwarfSetBonus:
 		'''
-		Rogue attacks have a 5% chance unleash an ivory flare from the cosmos for 1.75x damage
-		The flare's damage is based on non-crit damage, but itself can crit
+		Разбойные атаки будут с 5% высвобождать изумрудные вспышки из космоса, наносящие в 1,75 больше урона атаки
+		Изумрудные вспышки наносят урон, равный урону атаки без критического удара
+		При этом сами изумрудные вспышки могут наносить критические удары
 		'''
 
 	LeviathanHeart: {
 		NormalTooltip:
 			'''
-			Healing spells heal 25% more hp
-			Healing spells apply [rbuff:RagnarokMod/LeviathanHeartBubble] to their target.
+			Увеличивает бонусное исцеление на 25%
+			Исцеляющие заклинания будут давать бафф [rbuff:RagnarokMod/LeviathanHeartBubble] задетым игрокам
 			'''
 		CorruptTooltip:
 			'''
-			The Leviathan's Bubble reacts to your dark energy!
-			All health costs are reduced by 1
-			Spending health grants you [rbuff:RagnarokMod/LeviathanHeartBubbleCorrupted]
-			10% increased radiant attack speed
+			Пузыри Левиафан резонируют с тёмной энергией!
+			Снижает расход здоровья на 1 ед.
+			Использование здоровья на лучезарные заклинания будет давать бафф [rbuff:RagnarokMod/LeviathanHeartBubbleCorrupted]
+			Увеличивает скорость лучезарных атак на 10%
 			'''
 	}
 }
 
 Compat: {
 	TechPoints: Увеличивает максимальное число очков техники на
-	Recharge: and recharge by
+	Recharge: и перезарядку на
 	BasicDamage: ед. базового урона
-	DupeDamage: вашего разбойного урона наносится повторно
-	DupeCap: Duplication damage caps at
-	NoGuideStack: Этот эффект не суммируется с эффектами других Effect does not stack with other Guides
+	DupeDamage: вашего разбойного урона будет наноситься повторно
+	DupeCap: "Максимальное количество повторно нанесённого урона:"
+	NoGuideStack: Этот эффект не суммируется с эффектами других руководств
 	Power: % Сила
-	Smited: был сражён.
+	Smited: был поражён.
 	Darkness: свалился во тьму.
-	TurnedToAmmo: был конвертирован в боеприпас.
+	TurnedToAmmo: был превращён в боеприпас.
 	Recoil: не выдержал отдачи.
 }
 
 Items: {
 	DrumStick: {
-		DisplayName: Drum Stick
-		Tooltip: "'Your enemies are your drums!'"
+		DisplayName: Барабанная палочка
+		Tooltip: «Ваши враги теперь будут ещё и вашими барабанами!»
 	}
 
 	AerospecBard: {
-		DisplayName: Aerospec Shovel Hat
+		DisplayName: Аэрофазовая выгнутая шляпа
 		Tooltip:
 			'''
-			5% increased playing and inspiration regeneration speed
-			+2 seconds to empowerment duration
+			Увеличивает скорость игры на инструменте и восстановления вдохновения на 5%
+			Увеличивает длительность симфонических усилений на 2 секунды
 			'''
 		SetBonus:
 			'''
-			Taking over 25 damage in one hit will cause a spread of homing feathers to fall
-			Allows you to fall more quickly and disables fall damage
-			6% increased symphonic damage
-			7% increased movement speed
+			Получение более 25 ед. урона за удар вызывает шквал самонаводящихся перьев
+			Позволяет быстрее падать и защищает от урона при падении
+			Увеличивает симфонический урон на 6%
+			Увеличивает скорость передвижения на 7%
 			'''
 	}
 
 	AerospecHealer: {
-		DisplayName: Aerospec Hood
+		DisplayName: Аэрофазовый капюшон
 		Tooltip:
 			'''
-			10% decreased non-radiant damage
-			10% increased radiant damage
-			+20 maximum mana
+			Снижает весь урон, кроме лучезарного, на 10%
+			Увеличивает лучезарный урон на 10%
+			Увеличивает максимальный запас маны на 20 ед.
 			'''
 		SetBonus:
 			'''
-			10% decreased non-radiant damage
-			10% increased radiant damage
-			Taking over 25 damage in one hit will cause a spread of homing feathers to fall
-			Allows you to fall more quickly and disables fall damage
-			Healing spells heal an additional 2 life
-			10% increased movement speed
+			Снижает весь урон, кроме лучезарного, на 10%
+			Увеличивает лучезарный урон на 10%
+			Получение более 25 ед. урона за удар вызывает шквал самонаводящихся перьев
+			Позволяет быстрее падать и защищает от урона при падении
+			Увеличивает бонусное исцеление на 2 ед. здоровья
+			Увеличивает скорость передвижения на 10%
 			'''
 	}
 
 	AuricTeslaFrilledHelmet: {
-		DisplayName: Auric Tesla Frilled Helmet
-		DisplayNameEclipse: Primordial Tesla Frilled Helmet
+		DisplayName: Ауритовый воротниковый тесла-шлем
+		DisplayNameEclipse: Первородный воротниковый тесла-шлем
 		Tooltip:
 			'''
-			20% increased symphonic damage, critical strike chance, and wind instrument homing speed
-			5% increased movement speed
-			30% increased inspiration regeneration
-			+15 max inspiration
-			+2 string instrument projectile bounces
+			Увеличивает симфонический урон, шанс симфонического критического удара и скорость самонаведения духовых инструментов на 20%
+			Увеличивает скорость передвижения на 5%
+			Увеличивает скорость восстановления вдохновения на 30%
+			Увеличивает максимальный запас вдохновения на 15 очков
+			Снаряды струнных инструментов будут отскакивать 2 дополнительных раза
 			'''
 		SetBonus:
 			'''
-			Bloodflare, God Slayer, and Rhapsodist armor effects
-			Pressing the '{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}' key will trigger both Rhapsodist armor abilities
+			Бонусы от комплектов брони барда: кровавой вспышки, богоубийцы и рапсода
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» активирует обе способности брони рапсода
 			'''
-		SetBonusHelheim: Tarragon, Bloodflare, and God Slayer armor effects
+		SetBonusHelheim: Бонусы от комплектов брони барда: эстрагоновой, кровавой вспышки и богоубийцы
 	}
 
 	AuricTeslaHealerHead: {
-		DisplayName: Auric Tesla Irradiant Visage
-		DisplayNameEclipse: Primordial Tesla Irradiant Visage
+		DisplayName: Ауритовый озаряющий тесла-визор
+		DisplayNameEclipse: Первородный озаряющий тесла-визор
 		Tooltip:
 			'''
-			Corrupts your radiant powers
-			100% increased radiant damage but 80% decreased non-radiant damage
-			25% increased radiant critical strike chance
-			5% increased movement speed
-			25% decreased mana usage
-			Healing spells heal an additional 10 life
-			+100 maximum mana
+			Усиливает некоторые лучезарные атаки тёмной энергией
+			Увеличивает лучезарный урон на 100%
+			Снижает весь урон, кроме лучезарного, на 80%
+			Увеличивает шанс лучезарного критического удара на 25%
+			Увеличивает скорость передвижения на 5%
+			Снижает расход маны на 25%
+			Увеличивает бонусное исцеление на 10 ед. здоровья
+			Увеличивает максимальный запас маны на 100 ед.
 			'''
-		ToggleTooltip: "[c/aaaaaa:Shift-Right Click this item in your inventory to toggle] [c/CC44FF:corrupted radiant powers]"
+		ToggleTooltip: "[c/aaaaaa:Нажмите Shift+ПКМ по этому предмету в инвентаре, чтобы переключить] [c/CC44FF:усиление тёмной энергией]"
 		SetBonus:
 			'''
-			Bloodflare, Silva, and Dreamweaver armor effects
-			Pressing the '{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}' key will trigger both Dreamweaver armor abilities
-			50% increased radiant damage
+			Бонусы от комплектов брони целителя: кровавой вспышки, Сильвы и ткача сновидений
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» активирует обе способности брони ткача сновидений
+			Увеличивает лучезарный урон на 50%
 			'''
 		SetBonusHelheim:
 			'''
-			Tarragon, Bloodflare, and Silva armor effects
-			50% increased radiant damage
+			Бонусы от комплектов брони целителя: эстрагоновой, кровавой вспышки и Сильвы
+			Увеличивает лучезарный урон на 50%
 			'''
 	}
 
 	BlazingDrumBeat: {
-		DisplayName: Emblazoned Drum Stick
+		DisplayName: Изысканная барабанная палочка
 		Tooltip:
 			'''
-			Successfully timing hits will steadily increase its damage and empowerment level
-			Mistiming hits will decrease these bonuses greatly and cost 9 inspiration
-			These bonuses will stay between weapon swaps, but gradually fade while not your active weapon
-			Chaining two or more successes will let out a large flaming slash
-			Flaming slashes inflict all enemies in range with [cbuff:CalamityMod/HolyFlames]
+			Удары в такт постепенно увеличивают урон и уровень усиления
+			Удары не в такт значительно снижают эти бонусы и расходуют 9 ед. вдохновения
+			Бонусы сохраняются при смене оружия, но постепенно ослабевают, пока это оружие не выбрано
+			Выполнение более 2 последовательных ударов в такт высвобождает массивный язык пламени
+			Язык пламени накладывает на всех в радиусе поражения дебафф [cbuff:CalamityMod/HolyFlames]
 			'''
 	}
 
 	BloodflareHeadBard: {
-		DisplayName: Bloodflare Spiked Helmet
+		DisplayName: Обшипованный шлем кровавой вспышки
 		Tooltip:
 			'''
-			20% increased symphonic damage and 12% increased symphonic critical strike chance
-			+15% increased inspiration regeneration and +6 maximum inspiration
-			+15% chance for inspiration notes to drop from enemies
+			Увеличивает симфонический урон и шанс симфонического критического удара на 20%
+			Увеличивает скорость восстановления вдохновения на 15%
+			Увеличивает максимальный запас вдохновения на 6 очков
+			Увеличивает шанс выпадения нот вдохновения на 15%
 			'''
 		SetBonus:
 			'''
-			Doing symphonic damage will apply Burning Blood on enemies
-			You will build a blood lust, 2 points for every hit enemy (can only occur 3 times a second)
-			Upon reaching 100 points: 20% increased symphonic damage and strike chance, 25% increased movement speed
-			Empowerments will be prolonged for an additional 3 seconds and 10% faster inspiration regen
-			Pressing the 'Armor Ability' key will consume 20 points to replenish 10 inspiration
-			You will lose 25 points upon getting hit and rapidly points when not hitting enemies for more than 5 seconds
-			Your points are also reset when a boss is spawned
+			Симфонические атаки будут накладывать дебафф [cbuff:CalamityMod/BurningBlood]
+			Вы будете накапливать очки кровожадности, по 2 очка за каждого поражённого симфоническим уроном врага (не чаще трёх раз в секунду)
+			При достижении 100 очков увеличивает симфонический урон и шанс симфонического критического удара на 20%, а также скорость передвижения на 25%
+			В дополнение увеличивает длительность усилений на 3 секунды и скорость восстановления вдохновения на 10%
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» потратит 20 очков кровожадности и взамен восстановит 10 вдохновения
+			При получении урона у вас заберётся 25 очков
+			Очки также будут стремительно пропадать, если не наносить урон более 5 секунд
+			Ваши очки обнуляются во время появления босса
 			'''
 	}
 
 	BloodflareHeadHealer: {
-		DisplayName: Bloodflare Grim Visage
+		DisplayName: Мрачный лик кровавой вспышки
 		Tooltip:
 			'''
-			20% reduced mana usage
-			70% decreased non-radiant damage and 50% increased radiant damage
-			20% increased radiant critical strike chance
-			Healing spells will heal for an additional 7 life
-			+60 maximum mana
+			Снижает расход маны на 20%
+			Снижает весь урон, кроме лучезарного, на 70%
+			Увеличивает лучезарный урон на 50%
+			Увеличивает шанс лучезарного критического удара на 20%
+			Увеличивает бонусное исцеление на 7 ед. здоровья
+			Увеличивает максимальный запас маны на 60 ед.
 			'''
 		SetBonus:
 			'''
-			Doing radiant damage will apply Burning Blood on enemies
-			You will build a blood lust, 2 points for every hit enemy (can only occur 3 times a second)
-			Upon reaching 100 points: 20% increased radiant damage and strike chance, 20% increased movement speed
-			and your healing spells will heal for an additional 3 health
-			Additionally you get healed for a small fraction of your dealt damage
-			Pressing the 'Armor Ability' key will consume 20 points to replenish 25 + bonus heal life 
-			You will lose 25 points upon getting hit and rapidly points when not hitting enemies for more than 5 seconds
-			Your points are also reset when a boss is spawned
+			Лучезарные атаки будут накладывать дебафф [cbuff:CalamityMod/BurningBlood]
+			Вы будете накапливать очки кровожадности, по 2 очка за каждого поражённого лучезарным уроном врага (не чаще трёх раз в секунду)
+			При достижении 100 очков увеличивает лучезарный урон и шанс лучезарного критического удара на 20%, а также скорость передвижения на 20%
+			В дополнение увеличивает бонусное исцеление на 3 ед. здоровья, а также исцеляет вас на величину, равную небольшой части нанесённого урона
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» потратит 20 очков кровожадности и взамен восстановит здоровье на величину, равную 25 ед. + значение вашего бонусного исцеления
+			При получении урона у вас заберётся 25 очков
+			Очки также будут стремительно пропадать, если не наносить урон более 5 секунд
+			Ваши очки обнуляются во время появления босса
 			'''
 	}
 
 	CalamityBell: {
-		DisplayName: Calamity Bell
-		Tooltip: Shoots homing brimstone fireblasts that inflict [cbuff:CalamityMod/BrimstoneFlames] on hit
+		DisplayName: Бедственный колокол
+		Tooltip: Выпускает самонаводящийся шар серного пламени, накладывающий дебафф [cbuff:CalamityMod/BrimstoneFlames]
 	}
 
-	CelestialManaCost: 20% decreased mana cost
+	CelestialManaCost: Снижает расход маны на 20%
 
 	DaedalusHeadBard: {
-		DisplayName: Daedalus Headgear
+		DisplayName: Головной убор Дедала
 		Tooltip:
 			'''
-			12% increased symphonic damage and 5% increased symphonic critical strike chance
-			+2 max inspiration
+			Увеличивает симфонический урон на 12%
+			Увеличивает шанс симфонического критического удара на 5%
+			Увеличивает максимальный запас вдохновения на 2
 			'''
 		SetBonus:
 			'''
-			+10% increased inspiration regeneration speed
-			Pressing the '{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}' key will grant you [rbuff:RagnarokMod/AntarcticCreativityBuff] for 15 seconds.
-			Costs 12 inspiration
+			Увеличивает скорость восстановления вдохновения на 10%
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» даст вам бафф [rbuff:RagnarokMod/AntarcticCreativityBuff] на 15 секунд
+			Использование способности расходует 12 очков вдохновения
 			'''
 	}
 
 	DaedalusHeadHealer: {
-		DisplayName: Daedalus Visage
+		DisplayName: Личина Дедала
 		Tooltip:
 			'''
-			10% reduced mana usage
-			15% decreased non-radiant damage
-			15% increased radiant damage and 7% increased radiant critical strike chance
-			+40 maximum mana
+			Снижает расход маны на 10%
+			Снижает весь урон, кроме лучезарного, на 15%
+			Увеличивает лучезарный урон на 15%
+			Увеличивает шанс лучезарного критического удара на 7%
+			Увеличивает максимальный запас маны на 40 ед.
 			'''
 		SetBonus:
 			'''
-			Healing spells heal an additional 3 life
-			Pressing the '{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}' key will shield you for 50 life and grants you [rbuff:RagnarokMod/AntarcticReinforcementBuff] for 15 seconds
-			Costs 100 mana
+			Увеличивает бонусное исцеление на 3 ед. здоровья
+			Нажатие клавиши «{$ThoriumMod.Keybinds.ArmorAbility.DisplayName}» даст вам 50 ед. жизненного щита и бафф [rbuff:RagnarokMod/AntarcticReinforcementBuff] на 15 секунд
+			Использование способности расходует 100 ед. маны
 			'''
 	}
 
 	GodSlayerHeadBard: {
-		DisplayName: God Slayer Tricorn Helm
+		DisplayName: Треуголка богоубийцы
 		Tooltip:
 			'''
-			25% increased symphonic damage and 15% increased symphonic critical strike chance
-			15% increased inspiration regeneration
-			+7 max inspiration
-			+15% chance for inspiration notes to drop from enemies
+			Увеличивает симфонический урон на 25%
+			Увеличивает шанс симфонического критического удара на 15%
+			Увеличивает скорость восстановления вдохновения на 15%
+			Увеличивает максимальный запас вдохновения на 7 очков
+			Увеличивает шанс выпадения нот вдохновения на 15%
 			'''
-		SetBonus: While you are holding an instrument you will apply random empowerments
+		SetBonus: Периодически накладывает на вас случайные усиления, пока вы держите в руках любой симфонический инструмент
 	}
 
 	SilvaHeadHealer: {
-		DisplayName: Silva Wreathed Helmet
+		DisplayName: Венцовый шлем Сильвы
 		Tooltip:
 			'''
-			25% reduced mana usage
-			70% decreased non-radiant damage and 55% increased radiant damage
-			20% increased radiant critical strike chance
-			Healing spells will heal for an additional 9 life
-			+80 maximum mana
+			Снижает расход маны на 25%
+			Снижает весь урон, кроме лучезарного, на 70%
+			Увеличивает лучезарный урон на 55%
+			Увеличивает шанс лучезарного критического удара на 20%
+			Увеличивает бонусное исцеление на 9 ед. здоровья
+			Увеличивает максимальный запас маны на 80 ед.
 			'''
 		SetBonus:
 			'''
-			Your healing spells will increase the life recovery and life recovery rate of your allies
-			Healed allies will be granted 50 more maximum health
-			Occasionally you will be blessed by heals or life shields
-			Will trigger more frequently on low health
-			+3 HP/s life regen
-			5% increased max run speed and acceleration
-			Taking fatal damage will revive you and make you invulnerable to all damage for 5 seconds
-			This effect has a 5 minute cooldown, which does not decrement if any bosses or events are active
+			Произнесение исцеляющих заклинаний будет увеличивать скорость регенерации здоровья ваших союзников
+			Исцелённые союзники будут получать дополнительные 50 ед. жизненного щита
+			Периодически благословляет вас исцелением или жизненным щитом
+			Частота благословений увеличивается при низком показателе здоровья
+			Увеличивает скорость регенерации здоровья на 3 ед./сек
+			Увеличивает максимальную скорость и ускорение бега на 5%
+			Получение смертельного урона воскресит вас и сделает неуязвимым ко всему урону на 5 секунд
+			Перезарядка эффекта занимает 5 минут, но её отсчёт приостанавливается во время битв с боссами и событий
 			'''
 	}
 
@@ -357,8 +366,8 @@ Items: {
 		DisplayName: Громовое перо
 		Tooltip:
 			'''
-			Can be sold for a very good price to shops
-			'A small feather fallen from the Grand Thunder Bird, it crackles with lightning'
+			Можно продать за очень неплохую сумму
+			«Небольшое перо, оставленное Великой громовой птицей. Из него так и хлещут молнии»
 			'''
 	}
 
@@ -366,8 +375,8 @@ Items: {
 		DisplayName: Подозрительная инопланетная матплата
 		Tooltip:
 			'''
-			The motherboard from the Star Scouter
-			'This technology is beyond your knowledge'
+			Материнская плата, вырванная из Звёздного разведчика
+			«Эта технология находится за гранью нашего понимания»
 			'''
 	}
 
@@ -378,7 +387,7 @@ Items: {
 
 	AnahitasArpeggioOverride: {
 		DisplayName: "{$CalamityMod.Items.Weapons.Magic.AnahitasArpeggio.DisplayName}"
-		Tooltip: Casts slow-moving treble clefs that confuse enemies
+		Tooltip: "{$CalamityMod.Items.Weapons.Magic.AnahitasArpeggio.TooltipNormal}"
 	}
 
 	FaceMelterOverride: {
@@ -388,29 +397,29 @@ Items: {
 
 	EmpoweredGranite: {
 		DisplayName: Усиленный гранит
-		Tooltip: "'Гранитный блок, напитавшийся энергией с Гранитного энергетического шторма'"
+		Tooltip: «Гранитный блок, напитавшийся энергией Гранитного энергетического шторма»
 	}
 
 	EnchantedMarble: {
 		DisplayName: Зачарованный мрамор
-		Tooltip: "'Особый мрамор, наполненный древней святой магией'"
+		Tooltip: «Особый мрамор, напитанный древней божественной магией»
 	}
 
 	StatigelHeadBard: {
-		DisplayName: Statigel Hat
+		DisplayName: Статигелевая шляпа
 		Tooltip:
 			'''
-			10% increased symphonic damage
-			7% increased symphonic critical strike chance
+			Увеличивает симфонический урон на 10%
+			Увеличивает шанс симфонического критического удара на 7%
 			'''
 		SetBonus:
 			'''
-			When you take over 100 damage in one hit you become immune to damage for an extended period of time
-			Grants an extra jump and increased jump height
-			12% increased jump speed
-			+10% inspiration note drop chance
-			+5% inspiration regeneration rate
-			Symphonic empowerments last 2 seconds longer
+			При получении более 100 ед. урона единовременно увеличивает длительность временной неуязвимости
+			Даёт дополнительный прыжок и увеличивает высоту прыжка
+			Увеличивает скорость прыжка на 12%
+			Увеличивает шанс выпадения нот вдохновения на 10%
+			Увеличивает скорость восстановления вдохновения на 5%
+			Увеличивает длительность симфонических усилений на 2 секунды
 			'''
 	}
 
@@ -418,416 +427,423 @@ Items: {
 		DisplayName: Статигелевый головной убор
 		Tooltip:
 			'''
-			10% decreased non-radiant damage
-			10% increased radiant damage
-			7% increased radiant critical strike chance
+			Снижает весь урон, кроме лучезарного, на 10%
+			Увеличивает лучезарный урон на 10%
+			Увеличивает шанс лучезарного критического удара на 7%
 			'''
 		SetBonus:
 			'''
-			When you take over 100 damage in one hit you become immune to damage for an extended period of time
-			Grants an extra jump and increased jump height
-			12% increased jump speed
-			Healing spells heal an additional 2 life
-			Maximum mana increased by 20
-			5% decreased mana usage
+			При получении более 100 ед. урона единовременно увеличивает длительность временной неуязвимости
+			Даёт дополнительный прыжок и увеличивает высоту прыжка
+			Увеличивает скорость прыжка на 12%
+			Увеличивает бонусное исцеление на 2 ед. здоровья
+			Увеличивает максимальный запас маны на 20 ед.
+			Снижает расход маны на 5%
 			'''
 	}
 
 	StriderFang: {
-		DisplayName: Strider Fang
-		Tooltip: "'An icy fang straight from the Borean Strider's mouth'"
+		DisplayName: Клык шагателя
+		Tooltip: «Ледяной клык, вырванный прямо из пасти Борейского шагателя»
 	}
 
 	TarragonCowl: {
-		DisplayName: Tarragon Cowl
+		DisplayName: Эстрагоновый клобук
 		Tooltip:
 			'''
-			5% increased damage reduction
-			60% decreased non-radiant damage
-			40% increased radiant damage and 15% increased critical radiant strike chance
-			Bonus healing increased by 7
-			Maximum mana increased by 60
-			Mana usage reduced by 20%
+			Увеличивает сопротивление урону на 5%
+			Снижает весь урон, кроме лучезарного, на 60%
+			Увеличивает лучезарный урон на 40%
+			Увеличивает шанс лучезарного критического удара на 15%
+			Увеличивает бонусное исцеление на 7 ед. здоровья
+			Увеличивает максимальный запас маны на 60 ед.
+			Снижает расход маны на 20%
 			'''
 		SetBonus:
 			'''
-			A Guardian healer will assist you in healing your allies
-			Heals ally life equal to your bonus healing + 5 health
-			and grants them [rbuff:RagnarokMod/GuardianHealerBeamBuff] for 20 seconds
+			Призывает Стража-целительницу помогать в битвах, исцеляя ваших союзников
+			Количество исцеляемого здоровья равно величине вашего бонусного исцеления + 5 ед. здоровья
+			Исцеление союзника будет давать ему бафф [rbuff:RagnarokMod/GuardianHealerBeamBuff] на 20 секунд
 			{$CalamityMod.Items.Armor.PostMoonLord.TarragonBreastplate.CommonSetBonus}
 			'''
 	}
 
 	TarragonShroud: {
-		DisplayName: Tarragon Shroud
+		DisplayName: Эстрагоновая пелена
 		Tooltip:
 			'''
-			5% increased damage reduction
-			20% increased symphonic damage and 15% increased critical symphonic strike chance
-			15% increased playing speed
-			Greatly increased inspiration regen
-			+15% chance for inspiration notes to drop from enemies
-			+4 maximum inspiration
+			Увеличивает сопротивление урону на 5%
+			Увеличивает симфонический урон на 20%
+			Увеличивает шанс симфонического критического удара на 15%
+			Увеличивает скорость игры на инструменте на 15%
+			Значительно увеличивает скорость восстановления вдохновения
+			Увеличивает шанс выпадения нот вдохновения на 15%
+			Увеличивает максимальный запас вдохновения на 4 очка
 			'''
 		SetBonus:
 			'''
-			Symphonic critical strikes cause a random active empowerment to increase by one level
-			Your empowerments last 50% longer
+			Нанесение симфонического критического удара будет увеличивать уровень случайного наложенного усиления на 1
+			Увеличивает длительность накладываемых усилений на 50%
 			{$CalamityMod.Items.Armor.PostMoonLord.TarragonBreastplate.CommonSetBonus}
 			'''
 	}
 
 	VictideHeadHealer: {
-		DisplayName: Victide Sponge Hood
-		Tooltip: 5% increased radiant damage but 5% decreased non-radiant damage
+		DisplayName: Влаговпитывающий капюшон прилива
+		Tooltip:
+			'''
+			Увеличивает лучезарный урон на 5%
+			Снижает весь урон, кроме лучезарного, на 5%
+			'''
 		SetBonus:
 			'''
-			Enemies are less likely to target you
-			+3 life regen and 10% increased radiant but 10% decreased non-radiant damage while submerged in liquid
+			Враги будут реже выбирать вас в качестве цели
+			При погружении в жидкость увеличивает скорость регенерации здоровья на 3 ед. и лучезарный урон на 10%, но снижает любой урон, кроме лучезарного, на те же 10%
 			'''
 	}
 
 	NightfallenHelmet: {
-		DisplayName: Nightfallen Helmet
+		DisplayName: Сумрачный шлем
 		Tooltip:
 			'''
-			Corrupts your radiant powers
-			33% decreased non-radiant damage
-			33% increased radiant damage
-			16% increased radiant critical strike chance
-			25% decreased mana cost
-			Maximum mana increased by 60
+			Усиливает некоторые лучезарные атаки тёмной энергией
+			Снижает весь урон, кроме лучезарного, на 33%
+			Увеличивает лучезарный урон на 33%
+			Увеличивает шанс лучезарного критического удара на 16%
+			Снижает расход маны на 25%
+			Увеличивает максимальный запас маны на 60 ед.
 			'''
 		SetBonus:
 			'''
-			Healing spells will heal an additional 4 life
-			All attacks inflict [rbuff:RagnarokMod/NightfallenDebuff]
+			Увеличивает бонусное исцеление на 4 ед. здоровья
+			Все атаки будут накладывать дебафф [rbuff:RagnarokMod/NightfallenDebuff]
 			'''
 	}
 
 	NightfallenBreastplate: {
-		DisplayName: Nightfallen Breastplate
+		DisplayName: Сумрачный нагрудник
 		Tooltip:
 			'''
-			25% decreased non-radiant damage
-			25% increased radiant damage
-			16% increased radiant critical strike chance
-			20% decreased mana cost
+			Снижает весь урон, кроме лучезарного, на 25%
+			Увеличивает лучезарный урон на 25%
+			Увеличивает шанс лучезарного критического удара на 16%
+			Снижает расход маны на 20%
 			'''
 	}
 
 	NightfallenGreaves: {
-		DisplayName: Nightfallen Greaves
+		DisplayName: Сумрачные поножи
 		Tooltip:
 			'''
-			20% decreased non-radiant damage
-			20% increased radiant damage
-			12% increased radiant critical strike chance
-			20% decreased mana cost
-			20% increased movement speed
+			Снижают весь урон, кроме лучезарного, на 20%
+			Увеличивают лучезарный урон на 20%
+			Увеличивают шанс лучезарного критического удара на 12%
+			Снижают расход маны на 20%
+			Увеличивают скорость передвижения на 20%
 			'''
 	}
 
 	VictideHeadBard: {
-		DisplayName: Victide Hatanemone
-		Tooltip: 5% increased symphonic damage
+		DisplayName: Шапка-анемона прилива
+		Tooltip: Увеличивает симфонический урон на 5%
 		SetBonus:
 			'''
-			Enemies are less likely to target you
-			+3 life regen and 10% increased symphonic damage while submerged in liquid
+			Враги будут реже выбирать вас в качестве цели
+			При погружении в жидкость увеличивает скорость регенерации здоровья на 3 ед. и симфонический урон на 10%
 			'''
 	}
 
 	EquivalentExchange: {
-		DisplayName: Equivalent Exchange
+		DisplayName: Равноценный обмен
 		Tooltip:
 			'''
-			Fires a life stealing bolt
-			Press <right> to fire fast moving healing bolts instead
-			'You must follow the law of equivalent exchange'
-			'You can only get out equal to what you put in'
+			Выпускает похищающий здоровье заряд
+			Нажмите ПКМ, чтобы выпустить стремительный исцеляющий заряд
+			«Вы обязаны следовать правилу равноценного обмена, которое гласит:
+			„Чтобы что-то получить, нужно отдать взамен нечто равноценное“»
 			'''
 	}
 
 	ProfanedScythe: {
-		DisplayName: Profaned Scythe
+		DisplayName: Осквернённая коса
 		Tooltip:
 			'''
-			A holy inferno of a scythe
-			Press <right> to throw the scythe in a returning arc
-			The scythe deals 20% more damage when thrown and flings molten blobs during flight
+			Святое инферно, скрывающееся под видом косы
+			Нажмите ПКМ, чтобы бросить косу, которая затем вернётся обратно бумерангом
+			В броске коса наносит на 20% больше урона и разбрасывает раскалённые сгустки в разные стороны
 			'''
 	}
 
 	MarbleScythe: {
-		DisplayName: Marble Scythe
-		Tooltip: The magic marble imbues the scythe head with extra radiance
+		DisplayName: Мраморная коса
+		Tooltip: Волшебный мрамор напитывает лезвие косы дополнительной лучезарностью
 	}
 
 	ScoriaDualscythe: {
-		DisplayName: Scoria Dualscythe
+		DisplayName: Вулканическая двойная коса
 		Tooltip:
 			'''
-			The scoria allows you to spin the scythe much faster by constantly expelling steam
-			Press <right> to throw the scythe, which will curve on it's way back
-			The scythe deals 20% more damage when thrown
+			Шлак внутри косы позволяет вам вращать её значительно быстрее за счёт постоянно выпускаемого пара
+			Нажмите ПКМ, чтобы бросить косу, которая затем вернётся обратно бумерангом
+			В броске коса наносит на 20% больше урона
 			'''
 	}
 
-	InspirationEssence.DisplayName: Inspiration Essence
+	InspirationEssence.DisplayName: Эссенция вдохновения
 
 	AstralRipper: {
-		DisplayName: Astral Ripper
+		DisplayName: Астральный жнец
 		Tooltip:
 			'''
-			Spinning this scythe creates stars that orbit you. 
-			After completing a full circle, they pulsate once before exploding.
-			Holding <right> will start charging the scythe.
-			While charging, stars will begin to rapidly fall towards your cursor.
-			Release the charge to swing the scythe in a massive arc.
-			Landing the swing causes a large group of stars to crash down on the target.
-			All hits from this weapon inflict [cbuff:CalamityMod/AstralInfectionDebuff].
+			Во время вращения создаёт звёзды, которые будут кружить вокруг вас и наносить врагам урон
+			После завершения полного круга звёзды отлетают на небольшое расстояние после чего возвращаются и взрываются
+			Удерживайте ПКМ, чтобы зарядить косу
+			Во время зарядки с неба постепенно начинают падать звёзды в точку курсора
+			Отпустите ПКМ, чтобы совершить мощный взмах косой
+			Попадание этим взмахом по врагу вызывает одновременное падение целого скопления звёзд
+			При попадании накладывает дебафф [cbuff:CalamityMod/AstralInfectionDebuff]
 			'''
 	}
 
 	RadioMic: {
-		DisplayName: Radio Mic
+		DisplayName: Радиомикрофон
 		Tooltip:
 			'''
-			Sing a song that creates a spread of shadowflame sound waves
-			The central sound wave will instead be cursed
-			The cursed sound will summon a tendril to attack the first enemy hit
-			'The microphone of a famous demon'
+			Проигрывает песню, выпускающую веер звуковых волн теневого пламени
+			Центральные звуковые выпущенные волны будут проклятыми, а не пламенными
+			Проклятые волны будут выпускать щупальца, атакующие первого атакованного врага
+			«Микрофон одного знаменитого демона»
 			'''
 	}
 
 	CorrosiveFlux: {
-		DisplayName: Corrosive Flux
-		Tooltip: Fires 3 toxic bubbles
+		DisplayName: Едкий поток
+		Tooltip: Выпускает 3 ядовитых пузырька
 	}
 
 	WindReaver: {
-		DisplayName: Wind Reaver
-		Tooltip: Releases an occasional wind slice when spun
+		DisplayName: Ветробой
+		Tooltip: Во время вращения периодически высвобождает волну воздуха в направлении курсора
 	}
 
 	TrueSquirrelScarf: {
-		DisplayName: True Squirrel Scarf
+		DisplayName: Истинный беличий шарф
 		Tooltip:
 			'''
-			The true, original form of the squirrel scarf.
-			Grants +999 Sentry Slots
+			Ультимативная форма беличьего шарфа.
+			Увеличивает максимальное количество стражей на 999
 			'''
 	}
 
 	Prisma: {
-		DisplayName: Prisma
-		Tooltip: Fire a holy water sea star that shatters into 5 spikes
+		DisplayName: Призма
+		Tooltip: Выпускает морскую звезду, наполненную святой водой, которая при попадании по врагу разлетается на 5 осколков, наносящих урон
 	}
 
 	VoidseerPearl: {
-		DisplayName: Voidseer Pearl
+		DisplayName: Жемчужна пустотного провидца
 		Tooltip:
 			'''
-			Can be sold for a very good price to shops
-			'They say beauty is in the eye of the beholder... I don't think they meant that literally'
+			Можно продать за очень неплохую сумму
+			«Говорят, красота — в глазе Созерцателя... Но не думаю, что это нужно было воспринимать буквально»
 			'''
 	}
 
 	QueenJelly: {
-		DisplayName: Queen Jelly
+		DisplayName: Королевское желе
 		Tooltip:
 			'''
-			Restores 100 life
-			Medium improvements to all stats
-			'A delicious jellyfish jelly
-			One could say it makes the tastiest sandwich in the sea'
+			Восстанавливает 100 ед. здоровья
+			{$CommonItemTooltip.MediumStats}
+			«Великолепное медузное желе
+			Кто-то наверное даже скажет, что из него можно приготовить самый вкусный бургер на всём морском дне»
 			'''
 	}
 
 	Steampipes: {
-		DisplayName: Steampipes
-		Tooltip: Steam-Powered Bagpipes!
+		DisplayName: Паропровод
+		Tooltip: «Волынка, работающая на пару!»
 	}
 
 	ElysianSong: {
-		DisplayName: Elysian Song
-		Tooltip: "'So close to an angel's trumpet, yet so far...'"
+		DisplayName: Элизийская песнь
+		Tooltip: «Так близка к ангельской трубе, и всё равно слишком далека...»
 	}
 
 	ExecutionerMark05: {
-		DisplayName: The Executioner: Mark 05
+		DisplayName: Палач, обр. №05
 		Tooltip:
 			'''
-			It starts slow, but will continuously build speed
-			Once at maximum speed, it will launch itself into the nearest enemy and explode for a massive area of effect
-			'The core of XM-05 Thanatos rebuilt as a scythe'
+			Нажмите ЛКМ, чтобы раскручивать косу, постепенно увеличивая её скорость
+			При достижении максимальной скорости вращения коса вырывается из ваших рук и бросается в направлении ближайшего к курсору врага
+			При попадании по врагу коса вызывает массивный взрыв
+			«Ядро Танатоса, пересобранное в качестве косы»
 			'''
 	}
 
 	JellySlicer: {
-		DisplayName: Jelly Slicer
-		Tooltip: Shoots a fan of bouncing slime projectiles when swung
+		DisplayName: Желейный рассекатель
+		Tooltip: Во время вращения разбрасывает прыгучие слизневые сгустки в направлении курсора
 	}
 
 	Splattercannon: {
-		DisplayName: Splattercannon
+		DisplayName: Брызгомёт
 		Tooltip:
 			'''
-			Press <right> to add 8 rounds into the chamber
-			Can hold a maximum of 64 rounds in the chamber
-			Press <left> to release all rounds at once
-			Will always have 8 rounds in the chamber
-			Spews blood orbs upon enemy hits
-			Picking up these blood orbs reduces the duration of [rbuff:PotionSickness]
-			'BLOOD IS FUEL'
+			Нажмите ПКМ, чтобы зарядить ещё 8 патронов в патронник
+			Патронник может вместить в себя до 64 патронов
+			Нажмите ЛКМ, чтобы выпустить все накопленные пули одновременно
+			Патронник всегда заряжен минимум на 8 патронов
+			При попадании по врагу пули выпускают подбираемые кровавые сферы
+			Подбор кровавых сфер сокращает время действия дебаффа [cbuff:PotionSickness]
+			«КРОВЬ — ТОПЛИВО»
 			'''
 	}
 
 	ProfanedBell: {
-		DisplayName: Profaned Bell
+		DisplayName: Осквернённый колокол
 		Tooltip:
 			'''
-			Shoots holy flame blasts
-			Hit enemies are afflicted with [cbuff:CalamityMod/HolyFlames] for 3 seconds
+			Выпускает шары святого огня
+			При попадании накладывает дебафф [cbuff:CalamityMod/HolyFlames] на 3 секунды
 			'''
 	}
 
 	AuricDamru: {
-		DisplayName: Auric Damru
+		DisplayName: Ауритовый дамру
 		Tooltip:
 			'''
-			Play the bongos, dealing damage to all nearby enemies
-			Press <right> to shoot a Flare Bomb
-			Flare Bombs afflict enemies with [cbuff:CalamityMod/Dragonfire] for 3 seconds
+			Нажмите ЛКМ, чтобы ударить по бонго, нанеся урон всем врагам в радиусе досягаемости
+			Нажмите ПКМ, чтобы выпустить бомбу-вспышку
+			Бомбы-вспышки накладывают дебафф [cbuff:CalamityMod/Dragonfire] на 3 секунды
 			'''
 	}
 
 	NewLichRequirement: {
-		DisplayName: New Lich Requirement
-		Tooltip: you're uhhhh... not supposed to see this
+		DisplayName: Новое условие для призыва Лича
+		Tooltip: ...Ты не должен был это увидеть
 	}
 
 	EldritchShellFragment: {
-		DisplayName: Eldritch Shell Fragment
+		DisplayName: Хтонический фрагмент панциря
 		Tooltip:
 			'''
-			Fetches quite a fortune on the market
-			'An enchanted shard from the prison of an ancient god'
+			За такую вещицу торговцы вас с руками оторвут
+			«Зачарованный осколок оков древнего божества»
 			'''
 	}
 
 	SigilOfACruelWorld: {
-		DisplayName: Sigil of a Cruel World
+		DisplayName: Скрижаль жестокого мира
 		Tooltip:
 			'''
-			Increases symphonic damage by 15%
-			Increases symphonic playing speed by 8%
-			Increases inspiration regeneration rate by 8%
-			Increases maximum inspiration by 3
+			Увеличивает симфонический урон на 15%
+			Увеличивает скорость игры на инструменте на 8%
+			Увеличивает скорость восстановления вдохновения на 8%
+			Увеличивает максимальный запас вдохновения на 3 очка
 			'''
 	}
 
 	UniversalHeadset: {
-		DisplayName: Universal Headset
+		DisplayName: Вселенские наушники
 		Tooltip:
 			'''
-			Increases symphonic damage by 20%
-			Increases symphonic critical strike chance by 7%
-			Increases symphonic playing speed by 10%
-			Increases inspiration regeneration rate by 10%
-			Increases maximum inspiration by 5
-			Each unique empowerment you have increases movement speed by 2% and playing speed by 1%
+			Увеличивает симфонический урон на 20%
+			Увеличивает шанс симфонического критического удара на 7%
+			Увеличивает скорость игры на инструменте и восстановления вдохновения на 10%
+			Увеличивает максимальный запас вдохновения на 5 очков
+			Каждое уникальное усиление увеличивает скорость передвижения на 2% и игры на инструменте на 1%
 			'''
 	}
 
 	GoldenBatDroppings: {
-		DisplayName: Golden Bat Droppings
+		DisplayName: Помёт золотистой летучей мыши
 		Tooltip:
 			'''
-			+25% coins from enemies (50% while in rage mode)
-			Increases damage based on held coins (coinslots only)
-			This bonus is increased by 50% while in adrenaline mode.
-			You will lose 25% of your coins permanently upon death (50% on death or master mode)
-			"You're not greedy, you're just batshit crazy!"
+			Увеличивает количество выпадающих с врагов монет на 25%
+			Этот бонус увеличивается до 50% в режиме ярости
+			Увеличивает урон в зависимости от количества и качества монет, находящихся в инвентаре (только в слотах для монет)
+			Этот бонус увеличивается до 50% в режиме адреналина
+			При смерти навсегда отнимает 25% от вашего запаса монет (50% на сложности Мастер или в режиме Смерть)
+			«У той мыши должно быть отлично развиты её летучие мышцы, раз она смогла оставить такое»
 			'''
 	}
 
 	VerdurantBloom: {
-		DisplayName: Verdurant Bloom
-		Tooltip: Fire a spread of various flower petals
+		DisplayName: Зазеленевший цветок
+		Tooltip: Выпускает веерообразный шквал различных цветочных лепестков
 	}
 
 	CosmicInjector: {
-		DisplayName: Cosmic Injector
+		DisplayName: Космическая инъекция
 		Tooltip:
 			'''
-			Rapid fires both healing and damaging needles
-			Inflicts [cbuff:CalamityMod/GodSlayerInferno] on hit
-			Uses Syringes as ammo
+			Стремительно стреляет одновременно исцеляющими и наносящими урон шприцевыми иглами
+			При попадании накладывает дебафф [cbuff:CalamityMod/GodSlayerInferno]
+			Расходует шприцы в качестве боеприпасов
 			'''
 	}
 
 	Korobeiniki: {
-		DisplayName: Korobeiniki
+		DisplayName: Коробушка
 		Tooltip:
 			'''
-			Causes Tetriminos to fall from the sky
-			'A non-descript game console'
+			Призывает стремительно падающие Тетримино
+			«Ничем не примечательная игровая консоль»
 			'''
 	}
 
 	GraspofVoid: {
-		DisplayName: Grasp of Void
-		Tooltip: Fires a shard of void essence, inflicting [rbuff:ShadowFlame] on hit
+		DisplayName: Ветвь пустоты
+		Tooltip: Выпускает пустотную эссенцию, накладывающую дебафф [cbuff:ShadowFlame]
 	}
 
 	PhantasmalEdge: {
-		DisplayName: Phantasmal Edge
+		DisplayName: Призрачная грань
 		Tooltip:
 			'''
-			Spinning this scythe creates many miniature fireballs that follow as you continue to spin the scythe
-			Once you stop spinning the scythe, the fireballs immediately seek out the nearest target and explode
-
-			Press <right> to launch the scythe like a hook, pulling enemies towards you
-			However, the strongest of enemies will pull you instead!
+			Во время вращения призывает множество небольших взрывных огоньков, которые будут следовать за вами, пока вы продолжаете вращать её
+			Прекратите вращать косу, чтобы выпустить взрывные огоньки искать ближайших врагов
+			Нажмите ПКМ, чтобы бросить косу в направлении курсора, тем самым притягивая врага к себе
+			Но если враг окажется сильнее вас, то уже он притянет вас к себе!
 			'''
 	}
 
 	GodSlayersReap: {
-		DisplayName: God Slayer's Reap
+		DisplayName: Жнец богоубийцы
 		Tooltip:
 			'''
-			Creates a small hologram resembling the Devourer of Gods at the very edge of your scythe spin
-			This hologram will grow in damage over time to a cap and inflict [cbuff:CalamityMod/GodSlayerInferno] on hit
-			Stopping use of the scythe while a hologram is active will release it to attack the nearest enemy 
-			The released hologram will deal increased damage and inflict [cbuff:CalamityMod/WhisperingDeath]
+			Во время вращения создаёт небольшую проекцию Пожирателя богов у самого лезвия косы
+			С течением времени урон проекции будет увеличиваться, пока не достигнет максимума
+			При достижении максимального урона проекция начнёт накладывать дебафф [cbuff:CalamityMod/GodSlayerInferno]
+			Прекратите вращать косу, пока проекция активна, чтобы выпустить её в направлении ближайшего врага
+			Выпущенная проекция будет наносить дополнительный урон и накладывать дебафф [cbuff:CalamityMod/WhisperingDeath]
 			'''
 	}
 
 	LucentGemini: {
-		DisplayName: Lucent Gemini
+		DisplayName: Сверкающие Близнецы
 		Tooltip:
 			'''
-			Spinning this scythe surrounds you with an ethereal moonlight pulse
-			Hits generate [c/78C8FF:Soul Essence] and have a chance to generate [c/78C8FF:Stratus Starburst]
-			Press <right> with 5 or more Starburst to summon the [c/A0DCFF:Gemini] constellation
-			Each star fires piercing rays of moonlight that inflict [cbuff:CalamityMod/Voidfrost]
-			Press <right> again to dismiss the constellation
+			Во время вращения периодически высвобождает импульсы лунного света
+			При прямом попадании даёт [c/78C8FF:эссенции души] и с определённым шансом [c/78C8FF:звёздные вспышки]
+			Нажмите ПКМ, пока у вас есть более 5 звёздных вспышек, чтобы призвать созвездие [c/A0DCFF:Близнецов]
+			Каждая из звёзд выпускает пронзающие лучи лунного света, накладывающие дебафф [cbuff:CalamityMod/Voidfrost]
+			Повторно нажмите ПКМ, чтобы отозвать созвездие
 			'''
 	}
 
 	Arpeggiator: {
-		DisplayName: Arpeggiator
-		Tooltip: Rapid-fires projectiles in an arpeggio pattern
+		DisplayName: Арпеджиатор
+		Tooltip: Стремительно выпускает снаряды в последовательности, напоминающей арпеджио
 	}
 
 	ElementalReaper: {
-		DisplayName: Elemental Reaper
+		DisplayName: Элементальный жнец
 		Tooltip:
 			'''
-			Spinning this scythe creates homing projectiles that inflict [rbuff:CalamityMod/ElementalMix]
-			Press <right> to grant you and all allies one of the following Elemental Blessings for 10 seconds:
+			Во время вращения выпускает самонаводящиеся снаряды, накладывающие дебафф [cbuff:CalamityMod/ElementalMix]
+			Нажмите ПКМ, чтобы дать себе и своим союзникам 1 названных ниже элеменатльных усилений на 10 секунд:
 			[rbuff:RagnarokMod/ScytheAirBuff]
 			[rbuff:RagnarokMod/ScytheBrimstoneBuff]
 			[rbuff:RagnarokMod/ScytheEarthBuff]
@@ -838,12 +854,12 @@ Items: {
 	}
 
 	BrimScythe: {
-		DisplayName: Brimscythe
+		DisplayName: Серакоса
 		Tooltip:
 			'''
-			While spinning, you are surrounded in a circle of Brimstone Flames that deals constant damage
-			Enemies hit by the circle are also afflicted by [cbuff:CalamityMod/BrimstoneFlames] for 5 seconds
-			While below 25% hp, killing an enemy with the fire circle will heal you for 3 + 5% of the enemy maximum health
+			Во время вращения создаёт кольцо серного пламени, наносящее постоянный урон
+			Враги, атакованные кольцом, также получают дебафф [cbuff:CalamityMod/BrimstoneFlames] на 5 секунд
+			Если здоровье ниже 25%, убийство врагов будет исцелять вас на величину, равную 3 ед. + 5% от максимального здоровья врага
 			'''
 	}
 
@@ -853,367 +869,367 @@ Items: {
 	}
 
 	UnbreakableCombatUkulele: {
-		DisplayName: Unbreakable Combat Ukulele
+		DisplayName: Несокрушимое боевое укулеле
 		Tooltip:
 			'''
-			Press <left> to play the ukulele
-			Press <right> to throw the ukulele
-			'Does not make for a good apology'
+			Нажмите ЛКМ, чтобы сыграть на укулеле
+			Нажмите ПКМ, чтобы бросить укулеле
+			«Не тянет на хорошее извинение»
 			'''
 	}
 
 	NightmareFreezer: {
-		DisplayName: Nightmare Freezer
+		DisplayName: Кошмарный обморозитель
 		Tooltip:
 			'''
-			Spinning the scythe periodically releases a barrage of chilling darts
-			'Found somewhere between Halloween and Christmas... you could make a movie about that!'
+			Во время вращения периодически выпускает веер из замораживающих дротиков
+			«Найден где-то между Хэллоуином и Рождеством... Звучит как сюжет для целого фильма!»
 			'''
 	}
 
 	DragonForce: {
-		DisplayName: Dragon Force
+		DisplayName: Драконья сила
 		Tooltip:
 			'''
-			Consumes inspiration rapidly as you channel an inferno to your cursor
-			Press <right> to play the [c/FF4500:Roar of the Jungle Dragon] riff!
-			While the riff is active, the inferno this weapon unleases is amplified
+			Стремительно расходует вдохновение, чтобы направлять его в виде инфернальной энергии в точку курсора
+			Нажмите ПКМ, чтобы сыграть рифф [c/FF4500:«Roar of the Jungle Dragon»]!
+			Пока рифф активен, инферно, выпускаемое этим оружием, усиливается
 			'''
 	}
 
 	Lamentation: {
-		DisplayName: Lamentation
-		Tooltip: Shoots homing brimstone gigablasts that inflict [cbuff:CalamityMod/BrimstoneFlames] on hit
+		DisplayName: Горе
+		Tooltip: Выпускает самонаводящийся гигашар серного пламени, накладывающий дебафф [cbuff:CalamityMod/BrimstoneFlames]
 	}
 
 	Virusprayer: {
-		DisplayName: Virusprayer
-		Tooltip: Shoots a barrage of acid bubbles
+		DisplayName: Вируспылитель
+		Tooltip: Выпускает шквал ядовитых пузырей
 	}
 
 	IntergelacticRobohelm: {
-		DisplayName: Intergelactic Robohelm
+		DisplayName: Межгелектический мехашлем
 		Tooltip:
 			'''
-			Increases symphonic damage, critical strike chance, and playing speed by 20%
-			Increases inspiration regen by 15%
-			Increases max inspiration by 6
-			Increases empowerment duration by 3 seconds
-			Reduces damage taken by 12%
+			Увеличивает симфонический урон, шанс симфонического критического удара и скорость игры на инструменте на 20%
+			Увеличивает скорость восстановления вдохновения на 15%
+			Увеличивает максимальный запас вдохновения на 6 очков
+			Увеличивает длительность симфонических усилений на 3 секунды
+			Увеличивает сопротивление урону на 12%
 			'''
 	}
 
 	IntergelacticRamhelm: {
-		DisplayName: Intergelactic Ramhelm
+		DisplayName: Межгелектический рогатый шлем
 		Tooltip:
 			'''
-			Decreases non-radiant damage by 40%
-			Increases radiant damage by 30%
-			Increases radiant critical strike chance and attack speed by 15%
-			10% decreased mana usage
-			+60 maximum mana
-			Your healing spells will heal for an additional 5 life
+			Снижает весь урон, кроме лучезарного, на 40%
+			Увеличивает лучезарный урон на 30%
+			Увеличивает шанс лучезарного критического удара и скорость лучезарных атак 15%
+			Снижает расход маны на 10%
+			Увеличивает максимальный запас маны на 60 ед.
+			Увеличивает бонусное исцеление на 5 ед. здоровья
 			'''
 	}
 
 	KellyPet: {
-		DisplayName: Wand of Anarchi
+		DisplayName: Жезл Анархи
 		Tooltip:
 			'''
-			Summons Kelly to follow you
-			'Donor Item by HayWire799'
-			'Sprites by Zenovia'
+			Призывает Келли
+			«Предмет покровителя HayWire799»
+			«Спрайты были нарисованы Zenovia»
 			'''
 	}
 
 	LeviathanHeart: {
-		DisplayName: Leviathan Heart
+		DisplayName: Сердце Левиафан
 		Tooltip: ""
 	}
 
 	SirenScale: {
-		DisplayName: Siren Scale
+		DisplayName: Чешуя сирены
 		Tooltip:
 			'''
-			The Siren sings along with your enchanting tune.
-			Symphonic damage increased by 15%
-			Inspiration regen rate increased by 20%
-			Anahita will sing along with your string instruments, firing additional water projectiles
+			Увеличивает симфонический урон на 15%
+			Увеличивает скорость восстановления вдохновения на 20%
+			Анахита будет петь параллельно тому, как вы атакуете, выпуская дополнительные снаряды
+			«Сирена подпевает вашей чарующей мелодии»
 			'''
 	}
 
 	ScourgesFrets: {
-		DisplayName: Scourge's Frets
+		DisplayName: Лад бича
 		Tooltip:
 			'''
-			Sends out bouncing sound waves that appear to be made out of sand
-			Press <right> to play the [c/34C9EB:Guardian of the Former Seas] riff!
-			While the riff is active, attacks from this guitar are twice as large and deal 25% more damage
-			Time your attacks during the riff to reduce the cooldown
+			Выпускает отскакивающие звуковые волны, которые выглядят так, будто сделаны из песка
+			Нажмите ПКМ, чтобы сыграть рифф [c/34C9EB:«Guardian of the Former Seas»]!
+			Пока рифф активен, размер и урон атак увеличивается на 25%
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
 	AuricGreatscythe: {
-		DisplayName: Auric Greatscythe
+		DisplayName: Ауритовая двуручная коса
 		Tooltip:
 			'''
-			This scythe charges up the longer you spin it,
-			accelerating to unbelievable speeds
-			Press <right> to hurl a bolt of lightning
+			Чем дольше вы вращаете эту косу, тем быстрее она становится, в конце-концов доходя до немыслимых скоростей
+			Нажмите ПКМ, чтобы швырнуть заряд молнии в направлении курсора
 			'''
 	}
 
 	IrradiantInfinity: {
-		DisplayName: Irradiant Infinity
+		DisplayName: Озаряющая бесконечность
 		Tooltip:
 			'''
-			Press <left> to fire an [c/FF5555:Irradiant Red] orb with massive knockback
-			Press <right> to summon an [c/55AAFF:Irradiant Blue] orb that follows your cursor
-			[c/55AAFF:Irradiant Blue] pulls in nearby enemies and grows larger with each hit
-			Once it reaches critical mass, strike it with [c/FF5555:Irradiant Red] to unleash [c/CC44FF:Irradiant Purple]
+			Нажмите ЛКМ, чтобы выпустить [c/FF5555:Озаряющую красную] сферу с мощным отбрасыванием
+			Нажмите ПКМ, чтобы выпустить [c/55AAFF:Озаряющую синюю] сферу, следующую за вашим курсором
+			[c/55AAFF:Озаряющая синяя] сфера втягивает всех ближайших врагов и увеличивается в размерах с каждым атакованным врагов
+			Когда масса сферы достигнет критической отметки, поразите её [c/FF5555:Озаряющей красной], чтобы создать [c/CC44FF:Озаряющую фиолетовую] сферу
 			'''
 	}
 
 	PrimalTerror: {
-		DisplayName: Primal Terror
-		Tooltip: Keep me favorited ;P
-		HasAwoken: The Primordial Wyrm has awoken!
+		DisplayName: Первобытный ужас
+		Tooltip: Держи меня в «Избранном» ;P
+		HasAwoken: Первозданный змий пробуждается!
 	}
 
 	DevourerOfSines: {
-		DisplayName: Devourer of Sines
+		DisplayName: Пожиратель волн
 		Tooltip:
 			'''
-			Channel this weapon to create a massive sine wave
-			Press <right> to play the [c/501eb4:Universal Collapse] riff!
-			While the riff is active, all players in range have unlimited flight
+			Удерживайте ЛКМ, чтобы вызвать массивную кривую волную
+			Нажмите ПКМ, чтобы сыграть рифф [c/501eb4:«Universal Collapse»]!
+			Пока рифф активен, все игроки в радиусе его действия получают бесконечный полёт
 			'''
 	}
 
 	Ectambourine: {
-		DisplayName: Ectambourine
+		DisplayName: Эктобубен
 		Tooltip:
 			'''
-			Throw an endless amount of ghostly tambourines
-			Press <right> to jingle the thrown tambourines, damaging nearby enemies
+			Бросает нескончаемое количество призрачных бубнов
+			Нажмите ПКМ, чтобы встряхнуть брошенные бубны, нанеся дополнительный урон врагам поблизости
 			'''
 	}
 
 	InfectedOcarina: {
-		DisplayName: Infected Ocarina
+		DisplayName: Заражённая окарина
 		Tooltip:
 			'''
-			Whistles out a cursed burst of noise
-			Has a chance to shoot vile spit
-			Press <right> to play the [c/50477e:Filthy Mind] riff!
-			While the riff is active, infected pustules spawn around you
-			Infected pustules will spew cursed fire at the nearest enemy
+			Насвистывает проклятые скопления шума в направлении курсора
+			Периодически может выпустить мерзкие плевки
+			Нажмите ПКМ, чтобы сыграть рифф [c/50477e:«Filthy Mind»]!
+			Пока рифф активен, вокруг вас будут появляться заражённые нарывы
+			Заражённые нарывы будут извергать проклятое пламя в направлении ближайшего врага
 			'''
 	}
 
 	Shredder: {
-		DisplayName: Shredder
+		DisplayName: Шредер
 		Tooltip:
 			'''
-			Sends out bloody shockwaves
-			Press <right> to play the [c/AA1111:Blood Coagulant] riff!
-			While the riff is active, all players in range have life steal
-			Time your attacks during the riff to reduce the cooldown
-			Missed timings during the riff do not reduce the cooldown, but also do not reduce your damage
+			Выпускает кровавые щупальца в направлении курсора
+			Нажмите ПКМ, чтобы сыграть рифф [c/AA1111:«Blood Coagulant»]!
+			Пока рифф активен, все в радиусе его действия получают временную возможность похищать здоровье
+			Удары в такт во время действия риффа снижают время его перезарядки
+			Удары не в такт во время действия риффа не снижают время перезарядки, но одновременно с этим и не снижают урон
 			'''
 	}
 
 	SquirrelScarf: {
-		DisplayName: Squirrel Scarf
+		DisplayName: Беличий шарф
 		Tooltip:
 			'''
-			Increases your max number of sentries by 1
-			'As fluffy as a squirrel's tail'
+			Увеличивает максимальное количество стражей на 1
+			«Такой пушистый, прямо как хвост у белки»
 			'''
 	}
 
 	RiffTester: {
-		DisplayName: Riff Tester
-		Tooltip: Clears Riff Cooldowns. Use Responsibly.
+		DisplayName: Тестировщик риффов
+		Tooltip: Сбрасывает перезарядки у риффов. Использовать только на свой страх и риск.
 	}
 
 	StellarRiff: {
-		DisplayName: Stellar Riff
+		DisplayName: Звёздный рифф
 		Tooltip:
 			'''
-			Sends out homing stars, that split into homing shards
-			Playing success will increase the number of shards
-			Press <right> to play the [c/00FFC8:Interstellar Stomper] riff!
-			While the riff is active, stars rain down from above
-			Homings shard count is doubled while the riff is active
-			Time your attacks during the riff to reduce the cooldown
+			Выпускает самонаводящиеся звёзды, разлетающиеся на несколько самонаводящихся осколков при попадании по врагу
+			Удары в такт будут постепенно увеличивать количество осколков, разлетающихся из звёзд
+			Нажмите ПКМ, чтобы сыграть рифф [c/00FFC8:«Interstellar Stomper»]!
+			Пока рифф активен, с неба будут падать самонаводящиеся звёзды, а количество осколков из выпускаемых вами звёзд увеличивается в 2 раза
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
 	ToxicWaves: {
-		DisplayName: Toxic Waves
+		DisplayName: Едкие волны
 		Tooltip:
 			'''
-			Launches floating toxic clouds that inflict [cbuff:CalamityMod/SulphuricPoisoning] and [cbuff:CalamityMod/Irradiated] on hit
-			The clouds will pierce through enemies based on your additional string weapon bounces
-			Press <right> to play the [c/37C300:Toxic Wisdom] riff!
-			While the riff is active, a sulphurous vortex summons acid sharkrons from above
-			Time your attacks during the riff to reduce the cooldown
+			Выпускает парящие ядовитые облака, накладывающие дебаффы [cbuff:CalamityMod/SulphuricPoisoning] и [cbuff:CalamityMod/Irradiated]
+			Облака будут пронзать врагов на величину, равную вашему количеству дополнительных отскоков струнных инструментов
+			Нажмите ПКМ, чтобы сыграть рифф [c/37C300:«Toxic Wisdom»]!
+			Пока рифф активен, рядом с вами будет парить сернистый вихрь, а с неба на ближайших врагов будут падать ядовитые акулоны
+			Удары в такт во время действия риффа снижают время его перезарядки
 			'''
 	}
 
 	FateoftheGods: {
-		DisplayName: Fate of the Gods
+		DisplayName: Участь божья
 		Tooltip:
 			'''
-			Thanks to the entire team, everyone who supported, and those who all play the mod and keep it alive!
-			The confines of this painting is not enough to fit the entire team
-			[c/999999:Hold Left Shift to see a list of past and current developers]
+			Спасибо всей нашей команде, всем, кто поддерживал, а также всем, кто играет в наш мод и не позволяет ему остаться забытым!
+			Эта картина слишком мала, чтобы вместить всю команду
+			[c/999999:Удерживайте Shift, чтобы увидеть список бывших и текущих разработчиков]
 			'''
-		Donors: Donors
-		Artists: Artists
-		Programmers: Programmers
-		OtherDevelopers: Other Developers
+		Donors: Покровители
+		Artists: Художники
+		Programmers: Программисты
+		OtherDevelopers: Другие разработчики
 	}
 
 	ProfanityFilter: {
-		DisplayName: Profanity Filter
+		DisplayName: Фильтр скверны
 		Tooltip:
 			'''
-			Electronic weapons have 10% reduced damage, but 50% increased playing speed
-			15% increased symphonic damage for weapons that are not Electronic
-			10% increased symphonic critical chance
-			Increases maximum inspiration by 4
-			Symphonic damage has a 10% chance to increase the level of one of your active empowerments
-			This effect can only trigger once every 2.5 seconds
+			Снижает урон электрических инструментов на 10%, но увеличивает скорость их игры на 50%
+			Увеличивает урон всех симфонических инструментов, кроме электрических, на 15%
+			Увеличивает шанс симфонического критического удара на 10%
+			Увеличивает максимальный запас вдохновения на 4 очка
+			Нанесение симфонического урона с 10% шансом сможет увеличить уровень одного из наложенных на вас усилений на 1
+			Этот эффект можно активировать каждые 2,5 секунды
 			'''
 	}
 
 	RedglassMonocle: {
-		DisplayName: Redglass Monocle
+		DisplayName: Красностекольный монокль
 		Tooltip:
 			'''
-			Once worn by an infamous underworld star
-			25% increased symphonic damage
-			Flat Damage empowerment is twice as effective on you
-			While worn, Radio Mic gets the following bonuses:
-			Inspiration cost reduced by 2
-			Increases the Damage empowerment level by 1
-			Inflicts [rbuff:ThoriumMod/Charmed] for 5 seconds
+			Когда-то его носила одна из главных звёзд преисподней
+			Увеличивает симфонический урон на 25%
+			Увеличивает эффективность усиления «{$ThoriumMod.Empowerments.FlatDamage.DisplayName}» в 2 раза
+			Пока надет, даёт радиомикрофону следующие бонусы:
+			 Снижение расхода вдохновения на 2 очка
+			 Увеличение уровня усиления «{$ThoriumMod.Empowerments.Damage.DisplayName}» на 1
+			При попадании накладывает дебафф [rbuff:ThoriumMod/Charmed] на 5 секунд
 			'''
 	}
 
 	RelicOfConvergenceOverride: {
 		Tooltip:
 			'''
-			Creates a profaned crystal at the cursor that channels a healing aura before shattering
-			All players within the area of effect are healed for {0} + 4x healing bonus HP
-			Allies gain 50% extra healing
-			Holding out the crystal decreases defense and increases incoming damage
-			[c/FF8C00:Never once had I known kindness. Neither my peers or family had a shred of compassion for me.]
-			[c/FF8C00:I wished for someone I could confide. A presence that cleansed me of anxiety.]
-			[c/FF8C00:And when I saw Her radiant smile when we met, I knew I had finally found it.]
+			Создаёт в точке курсора осквернённый кристалл, который испускает исцеляющую ауру, а затем разбивается
+			Все игроки в области действия восстанавливают здоровье на величину, равную {0} ед. + количество вашего бонусного исцеления, умноженное на 4
+			Все члены команды получают на 50% больше лечения
+			Когда вы держите кристалл в руках, снижается урон всех миньонов и стражей, ваша защита, а также увеличивается получаемый вами урон
+			[c/FF8C00:«Я никогда прежде не знала доброты. Ни сверстники, ни семья не проявляли ко мне сострадания]
+			[c/FF8C00:Я мечтала о ком-то, кому могла бы довериться. О ком-то, чьё присутствие развеяло бы мои тревоги]
+			[c/FF8C00:И когда при нашей встрече я увидела Её лучезарную улыбку, я поняла — я наконец нашла то, что искала»]
 			'''
-		DisplayName: Relic of Convergence
+		DisplayName: Реликвия сближения
 	}
 
 	CorroslimeBass: {
 		Tooltip:
 			'''
-			Sends out bouncing corroslime balls
-			Press <right> to split balls into {0} smaller balls
-			This process can be done {1} times
+			Выпускает прыгучие искослизневые шары в направлении курсора
+			Нажмите ПКМ, чтобы разделить выпущенные шары на {0} более мелких шара
+			В общей сумме выпущенные шары можно разделить до {1} раз
 			'''
-		DisplayName: Corroslime Bass
+		DisplayName: Бас-гитара искослизня
 	}
 
 	CrimslimeOboe: {
-		DisplayName: Crimslime Oboe
+		DisplayName: Гобой багрослизня
 		Tooltip:
 			'''
-			Shoots sticky crimslime darts
-			After {0} seconds the darts will explode
+			Выпускает липкие багрослизневые дротики, вонзающиеся во врагов при попадании
+			Дротики взрываются после {0} секунд нахождения во враге
 			'''
 	}
 
 	StringsofOblivion: {
-		DisplayName: Stringsof Oblivion
+		DisplayName: Струны забвения
 		Tooltip: ""
 	}
 
 	WulfrumGuitar: {
 		Tooltip:
 			'''
-			Shoots bouncing sound waves
-			Press <right> to return the waves
-			Returning waves will ignore tiles
+			Выпускает отскакивающие от поверхностей звуковые волны
+			Нажмите ПКМ, чтобы притянуть волны к себе
+			Притягивающиеся волны могут пролетать сквозь блоки
 			'''
-		DisplayName: Wulfrum Guitar
+		DisplayName: Вульфрумовая гитара
 	}
 
 	MenuMusicBox: {
-		DisplayName: Music Box (Ragnarok Title)
-		Tooltip: Plays 'Menu Theme' by CrafterDaemon
+		DisplayName: Музыкальная шкатулка (Заглавная тема Ragnarok)
+		Tooltip: Проигрывает «Menu Theme» за авторством CrafterDaemon
 	}
 
-	InspirationSingularity.DisplayName: Inspiration Singularity
+	InspirationSingularity.DisplayName: Сингулярность вдохновения
 
 	Asterion: {
-		DisplayName: Asterion
+		DisplayName: Астерион
 		Tooltip:
 			'''
-			Creates a branching fractal of starlight around you
-			This starlight occasionally grants you Starbursts on successful enemy hits
-			Press <right> with enough Starbursts to create Asterion
-			Asterion consumes Starburts quickly, but releases constant stellar pulses
-			These pulses heal you and allies in range, and inflict [cbuff:CalamityMod/Voidfrost] on enemies
-			'As loyal as a hound'
+			Создаёт ветвистый фрактал звёздного света вокруг вас
+			Этот свет будет периодически давать вам звёздные вспышки при попадании по врагу
+			Нажмите ПКМ с достаточным количеством звёздных вспышек, чтобы вызвать Астериона
+			Астерион стремительно расходует звёздные вспышки, но взамен постоянно выпускает звёздные импульсы
+			Эти импульсы исцеляют вас и ближайших союзников, а также накладывают дебафф [cbuff:CalamityMod/Voidfrost] на врагов
+			«Верный, словно пёс»
 			'''
 	}
 
 	FungalCastanets: {
-		DisplayName: Fungal Castanets
+		DisplayName: Грибные кастаньеты
 		Tooltip:
 			'''
-			Alternating castanet clicks spray lingering fungal spores
-			Press <right> to play the [c/00FFFF:1NF3S+@+!0N Riff!]
-			During the riff, your castanets become Crabulon's claws while spores rain from above
-			'Sounds like crab claws!'
+			Атакует 2 сменяющимися кастаньетами, которые выпускают грибные споры в направлении щелчков
+			Нажмите ПКМ, чтобы сыграть рифф [c/00FFFF:«1NF3S+@+!0N»!]
+			Пока рифф активен, ваши кастаньеты превращаются в клешни Крабулона, а с неба начинают сыпаться грибные споры
+			«Звучат в точности как клешни краба!»
 			'''
 	}
 
 	CantStopWontStop: {
-		DisplayName: Cant Stop Wont Stop
-		Tooltip: This is the song that never ends...!
+		DisplayName: «Cant Stop Wont Stop»
+		Tooltip: И песня больше не утихнет..!
 	}
 
 	GlacialHarvester: {
-		DisplayName: Glacial Harvester
+		DisplayName: Ледниковый косец
 		Tooltip:
 			'''
-			Hold <left> to spin the scythe
-			Press <right> to slam the scythe, sending out a massive wave of ice
-			Inflicts [rbuff:Frostburn]
+			Удерживайте ЛКМ, чтобы вращать косой
+			Нажмите ПКМ, чтобы с размаха ударить косой, высвобождая массивную волну льда
+			При попадании накладывает дебафф [cbuff:Frostburn]
 			'''
-		Cooldown: Glacial Slam is on cooldown
 	}
 
+	HealerItems.Scythes.GlacialHarvester.Cooldown: Перезарядка ледникового удара
+
 	Aphelion: {
-		DisplayName: Aphelion
+		DisplayName: Афелий
 		Tooltip:
 			'''
-			Hold <left> to spin the scythe, pulling nearby enemies into its vortex
-			Spin long enough to summon two orbiting [c/DDEEFF:S][c/D2E3FA:t][c/C7D8F5:e][c/BCCDEF:l][c/B2C2EA:l][c/A7B7E5:a][c/9CACE0:r] [c/8697D5:M][c/7B8CD0:a][c/7181CB:s][c/6676C5:s][c/5B6BC0:e][c/5060BB:s]
-			When both are active, press <right> to collapse their orbit into a supernova
-			Inflicts [rbuff:CalamityMod/MiracleBlight] on hit
-			[c/DDEEFF:S][c/D2E3FA:t][c/C7D8F5:e][c/BCCDEF:l][c/B2C2EA:l][c/A7B7E5:a][c/9CACE0:r] [c/8697D5:M][c/7B8CD0:a][c/7181CB:s][c/6676C5:s][c/5B6BC0:e][c/5060BB:s] inflict [rbuff:CalamityMod/Dragonfire], [rbuff:CalamityMod/GodSlayerInferno], and [rbuff:CalamityMod/Daybroken] on contact
+			Удерживайте ЛКМ, чтобы раскрутить косу, попутно притягивая врагов в образованный вихрь
+			Раскручивание косы в течение достаточного количества времени призовёт 2 вращающие вокруг вас [c/DDEEFF:З][c/D2E3FA:в][c/C7D8F5:ё][c/BCCDEF:з][c/B2C2EA:д][c/A7B7E5:н][c/9CACE0:ы][c/8697D5:е] [c/7B8CD0:м][c/7181CB:а][c/6676C5:т][c/5B6BC0:е][c/5060BB:р][c/4556B5:и][c/3A4CB0:и]
+			Нажмите ПКМ, пока материи активны, чтобы столкнуть их друг с другом и вызвать сверхновую
+			При попадании накладывает дебафф [cbuff:CalamityMod/MiracleBlight]
+			[c/DDEEFF:З][c/D2E3FA:в][c/C7D8F5:ё][c/BCCDEF:з][c/B2C2EA:д][c/A7B7E5:н][c/9CACE0:ы][c/8697D5:е] [c/7B8CD0:м][c/7181CB:а][c/6676C5:т][c/5B6BC0:е][c/5060BB:р][c/4556B5:и][c/3A4CB0:и] накладывают дебаффы [cbuff:CalamityMod/Dragonfire], [cbuff:CalamityMod/GodSlayerInferno] и [cbuff:CalamityMod/Daybroken]
 			'''
 	}
 
 	Thaumonomicon: {
-		DisplayName: Thaumonomicon
+		DisplayName: Таумономикон
 		Tooltip: ""
 	}
+
 }
 
 Projectiles: {
@@ -1356,167 +1372,204 @@ Projectiles: {
 
 Configs: {
 	BossProgressionConfig: {
-		DisplayName: Boss Progression Config
-		Headers.BossProgressionChanges: Boss Progression Changes
+		DisplayName: Конфигурация боссовой прогрессии
+		Headers.BossProgressionChanges: Изменения боссовой прогрессии
 
 		GrandFlareGun: {
-			Label: Grand Thunder Bird Recipe Change
-			Tooltip: Changes Grand Flare Gun and Storm Flare to require Stormlion Mandibles rather than Vulture Feathers. Defaults to True
+			Label: "[i:ThoriumMod/GrandFlareGun][i:ThoriumMod/StormFlare] Изменение призывалки громовой птицы"
+			Tooltip: Меняет рецепты создания Великой сигнальной ракетницы и штормовой сигнальной ракеты, чтобы те требовали жвала штормового льва вместо когтей.
 		}
 
 		DesertMedallion: {
-			Label: Desert Scourge Recipe Change
-			Tooltip: Changes Desert Medallion to use Sandstone Ingots from the Grand Thunder Bird. Defaults to True
+			Label: "[i:CalamityMod/DesertMedallion] Изменение призывалки Пустынного бича"
+			Tooltip: Меняет рецепт создания пустынного медальона, чтобы тот требовал песчаниковые слитки с Великой громовой птицы.
 		}
 
 		DecapoditaSprout: {
-			Label: Crabulon Recipe Change
-			Tooltip: Changes Decapodita Sprout to use Pearl Shards, Storm Feathers, and Queen Jelly. Defaults to True
+			Label: "[i:CalamityMod/DecapoditaSprout] Изменение призывалки Крабулона"
+			Tooltip: Меняет рецепт создания ракообразного ростка, чтобы тот требовал осколки жемчуга, штормовые перья и королевское желе.
 		}
 
 		MarbleGranite: {
-			Label: Granite Energy Storms and Buried Champion Recipe Changes
-			Tooltip: Changes Ancient Blade and Unstable Core to require Aerialite Bars. Defaults to True
+			Label: "[i:ThoriumMod/AncientBlade][i:ThoriumMod/UnstableCore] Изменение призывалок воителя и шторма"
+			Tooltip: Меняет рецепты создания древнего клинка и нестабильного ядра, чтобы те требовали аэриалитовые слитки.
 		}
 
 		OverloadedSludge: {
-			Label: Slime God Recipe Change
-			Tooltip: Changes Overloaded Sludge to use Enchanted Marble and Empowered Granite. Defaults to True
+			Label: "[i:CalamityMod/OverloadedSludge] Изменение призывалки Бога слизней"
+			Tooltip: Меняет рецепт создания перегруженной слякоти, чтобы та требовала зачарованный мрамор и усиленный гранит.
 		}
 
 		StarCaller: {
-			Label: Star Scouter Recipe Change
-			Tooltip: Changes Star Caller to use Aerialite Bars and the evil boss material. Defaults to True
+			Label: "[i:ThoriumMod/StarCaller] Изменение призывалки Звёздного разведчика"
+			Tooltip: Меняет рецепт создания звёздного передатчика, чтобы тот требовал аэриалитовые слитки и материал с босса мирового зла.
 		}
 
 		CryoKey: {
-			Label: Cryogen Recipe Change
-			Tooltip: Changes Cryo Key to use Strider Fangs. Defaults to True
+			Label: "[i:CalamityMod/CryoKey] Изменение призывалки Криогена"
+			Tooltip: Меняет рецепт создания Криоключа, чтобы тот требовал клыки шагателя.
 		}
 
 		MechBosses: {
-			Label: Mech Bosses Recipe Change
-			Tooltip: Changes Mechanical Eye, Worm, and Skull to each require a Strange Alien Motherboard. Defaults to True
+			Label: "[i:MechanicalEye][i:MechanicalWorm][i:MechanicalSkull] Изменение призывалок механических боссов"
+			Tooltip: Меняет рецепты создания механического глаза, червя и черепа, чтобы те требовали подозрительную матплату.
 		}
 
 		Lich: {
-			Label: Lich Summon Change
-			Tooltip: Changes the Ancient Phylactory to require Essence of Havoc to summon the Lich rather than pumpkins. Defaults to True
+			Label: "[i:ThoriumMod/AncientPhylactery] Изменение способа призыва Лича"
+			Tooltip: Меняет требование для активации древней филактерии, призывающей Лича, чтобы та требовала эссенции хаоса вместо тыкв.
 		}
 
 		CharredIdol: {
-			Label: Brimstone Elemental Recipe Change
-			Tooltip: Changes Charred Idol to require a Void Heart. Defaults to True
+			Label: "[i:CalamityMod/CharredIdol] Изменение призывалки Серного элементаля"
+			Tooltip: Меняет рецепт создания обугленного идола, чтобы тот требовал пустотное сердце.
 		}
 
 		Seafood: {
-			Label: Aquatic Scourge Recipe Change
-			Tooltip: Changes Seafood to require Queen Jelly. Defaults to True
+			Label: "[i:CalamityMod/Seafood] Изменение призывалки Акватического бича"
+			Tooltip: Меняет рецепт создания морепродукта, чтобы тот требовал королевское желе.
 		}
 
 		EyeOfDesolation: {
-			Label: Calamitas Clone Recipe Change
-			Tooltip: Changes Eye of Desolation to require Voidseer's Pearl. Defaults to True
+			Label: "[i:CalamityMod/EyeOfDesolation] Изменение призывалки Клона Каламитас"
+			Tooltip: Меняет рецепт создания глаза опустошения, чтобы тот требовал жемчужину пустотного провидца.
 		}
 
 		DeathWhistle: {
-			Label: Ravager Recipe Change
-			Tooltip: Changes Death Whistle to require Cursed Cloth. Defaults to True
+			Label: "[i:CalamityMod/DeathWhistle] Изменение призывалки Разрушителя"
+			Tooltip: Меняет рецепт создания свистка смерти, чтобы тот требовал проклятую ткань.
 		}
 
 		DoomSayerCoin: {
-			Label: Primordials Recipe Change
-			Tooltip: Changes Doom Sayer's Coin to require Ashes of Calamity. Defaults to True
+			Label: "[i:ThoriumMod/DoomSayersCoin] Изменение призывалки Первородных"
+			Tooltip: Меняет рецепт создания монеты вестника рока, чтобы та требовала пепел бедствия.
 		}
 
 		RuneOfKos: {
-			Label: Providence Spawning Changes
-			Tooltip: Changes Mark of Providence recipe to require Divine Geodes and Primordials Essences, and makes it no longer drop from Providence. Defaults to True
+			Label: "[i:CalamityMod/MarkofProvidence] Изменение призывалки Провиденс"
+			Tooltip:
+				'''
+				Меняет рецепт создания знака Провиденс, чтобы тот требовал божественные жеоды и эссенции Первородных.
+				В дополнение не позволяет выпадать этому знаку с самой Провиденс.
+				'''
 		}
 	}
 
 	ClassBalancerConfig: {
-		DisplayName: Class Balancer Config
+		DisplayName: Конфигурация балансировки классов
 
 		Headers: {
-			ClassBalanceChanges: Class Balance Changes
-			ClassMechanicChanges: Class Mechanic Changes
+			ClassBalanceChanges: Изменения балансировки классов
+			ClassMechanicChanges: Изменения механик классов
 		}
 
 		HealerDamageModifier: {
-			Label: Healer Damage Modifier
-			Tooltip: Multiplier for Healer damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель лучезарного урона
+			Tooltip:
+				'''
+				Умножает урон лучезарного оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		BardDamageModifier: {
-			Label: Bard Damage Modifier
-			Tooltip: Multiplier for Bard damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель симфонического урона
+			Tooltip:
+				'''
+				Умножает урон симфонического оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		RogueDamageModifier: {
-			Label: Rogue Damage Modifier
-			Tooltip: Multiplier for Rogue/Throwing damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель разбойного урона
+			Tooltip:
+				'''
+				Умножает урон разбойного оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		RangedDamageModifier: {
-			Label: Ranged Damage Modifier
-			Tooltip: Multiplier for Ranged damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель стрелкового урона
+			Tooltip:
+				'''
+				Умножает урон стрелкового оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		MagicDamageModifier: {
-			Label: Magic Damage Modifier
-			Tooltip: Multiplier for Magic damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель магического урона
+			Tooltip:
+				'''
+				Умножает урон магического оружия на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		SummonDamageModifier: {
-			Label: Summon Damage Modifier
-			Tooltip: Multiplier for Summon damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель урона призывателя
+			Tooltip:
+				'''
+				Умножает урон оружия призывателя на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		MeleeDamageModifier: {
-			Label: Melee Damage Modifier
-			Tooltip: Multiplier for Melee damage. Multiplier applies after all other changes have been applied.
+			Label: Множитель урона ближнего боя
+			Tooltip:
+				'''
+				Умножает урон оружия ближнего боя на указанное значение.
+				Множитель накладывается после всех остальных изменений урона.
+				'''
 		}
 
 		HealingBonusModifier: {
-			Label: Healing Bonus Modifier
-			Tooltip: Multiplier for healing bonuses. Multiplier applies after all other changes have been applied.
+			Label: Множитель бонусного исцеления
+			Tooltip:
+				'''
+				Умножает бонусное исцеление предметов целителя на указанное значение.
+				Множитель накладывается после всех остальных изменений.
+				'''
 		}
 
 		RiffsRequireRiffInstrumentToBeHeld: {
-			Label: Riffs Require Riff Instrument To Be Held
-			Tooltip: Riffs end automatically when the weapon is no longer held.
+			Label: Требование держать рифф-инструмент для действия риффа
+			Tooltip: Автоматически прекращает рифф, если инструмент, активировавший его, был убран из рук.
 		}
 
 		MistimedDamagePen: {
-			Label: Mistimed Damage Penanlty
+			Label: Штраф на урон за удары не в такт
 			Tooltip:
 				'''
-				Thorium's damage penalty for mistimed big instrument attacks.
-				Thorium's default is 0.75, meaning mistimed attacks deal 75% less damage.
-				Ragnarok's default is 0.6, meaning mistimed attacks deal 60% less damage.
-				[c/7C0A02:Some mods may force this value to another value for their own balance, however.]
+				Изменяет значение штрафа на урон за удары не в такт больших инструментов.
+				Значение по умолчанию в Thorium - 0,75x; это значит, что в Thorium удары не в такт будут снижать урон инструментов на 75%.
+				Значение по умолчанию в Ragnarok - 0,6x; это значит, что с Ragnarok удары не в такт будут снижать урон инструментов на 60%.
+				[c/7C0A02:Некоторые моды также могут менять это значение на своё, чтобы не нарушать баланс конкретно своего мода.]
 				'''
 		}
 	}
 
 	ItemBalancerConfig: {
-		DisplayName: Item Balancer Config
-		Headers.ItemBalanceChanges: Item Balance Changes Header
+		DisplayName: Конфигурация балансировки предметов
+		Headers.ItemBalanceChanges: Изменения баланса предметов
 
 		OmegaCore: {
-			Label: Omega Core
-			Tooltip: Nerfs the movement speed bonus of Omega Core to keep it more balanced for the further progression in the game.
+			Label: Омега-ядро
+			Tooltip: Ослабляет бонус к скорости передвижения от Омега-ядра, чтобы то не было слишком сильным и не слишком сильно облегчало последующее прохождение.
 		}
 
 		genericweaponchanges: {
-			Label: Generic Weapon Tweaks
-			Tooltip: Applies general weapon rebalances.
+			Label: Базовые изменения оружия
+			Tooltip: Включает общие изменения баланса для оружия из Calamity и Thorium.
 		}
 	}
 
+	# не переводить, т.к. не отображается
 	UIConfig: {
-		DisplayName: UI Config
+		DisplayName: Конфигурация интерфейса
 
 		Headers: {
 			UITweaks: UI Tweaks Header
@@ -1535,12 +1588,16 @@ Configs: {
 	}
 
 	ModCompatConfig: {
-		DisplayName: Mod Compatibility Config
-		Headers.ModCompat: Mod Compat
+		DisplayName: Конфигурация совместимости
+		Headers.ModCompat: Совместимость модов
 
 		item_deduplication_mode: {
-			Label: Calamity Bard & Healer item deduplication
-			Tooltip: Select which item recipes of duplicate items are loaded. Off enables both mod versions.
+			Label: Дублирование предметов из Calamity Bard & Healer
+			Tooltip:
+				'''
+				Позволяет выбрать, из каких модов «дублирующиеся» предметы будут загружаться.
+				При отключении загружает дубликаты из обоих модов.
+				'''
 		}
 	}
 
@@ -1548,73 +1605,82 @@ Configs: {
 		Tooltip: ""
 
 		Off: {
-			Label: Off
+			Label: ВЫКЛ
 			Tooltip: ""
 		}
 
 		Ragnarok: {
-			Label: Ragnarok Mod
+			Label: Ragnarok
 			Tooltip: ""
 		}
 
 		CalamityBardHealer: {
-			Label: Calamity Bard Healer
+			Label: Calamity Bard & Healer
 			Tooltip: ""
 		}
 	}
 
 	BossConfig: {
-		DisplayName: Boss Config
-		Headers.BossChanges: Boss Changes
+		DisplayName: Конфигурация боссов
+		Headers.BossChanges: Изменения боссов
 
 		bird: {
-			Label: Grand Thunderbird AI
-			Tooltip: Select which AI rework should be used. Off for default behaviour.
+			Label: ИИ Великой громовой птицы
+			Tooltip:
+				'''
+				Позволяет выбрать, ИИ из какого мода будет использовать этот босс.
+				Отключите, чтобы играть без изменённого ИИ.
+				Автоматически выбирает Ragnarok, если у вас не включены другие моды, перерабатывающие боссов Thorium.
+				'''
 		}
 
 		jelly: {
-			Label: Queen Jellyfish AI
-			Tooltip: Select which AI rework should be used. Off for default behaviour.
+			Label: ИИ Королевы медуз
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		bossstatstweak: {
-			Label: Boss Stat Tweak
-			Tooltip: Select if Thorium bosses receive stat tweaks (attack damage, health, defense, damage reduction) for Calamity scaling.
+			Label: Изменение характеристик боссов
+			Tooltip: Включите, если боссы Thorium получают усиления характеристик (урон, здоровье, защита, сопротивление урону) от сложностей Calamity.
 		}
 
 		bossrush: {
-			Label: Thorium Boss Rush
-			Tooltip: Select which boss rush mode should be used. Off disables boss rush.
+			Label: Босс-раш
+			Tooltip:
+				'''
+				Позволяет выбрать, из какого мода будет использоваться порядок боссов Thorium в Босс-раше Calamity.
+				Отключите, чтобы убрать боссов Thorium из Босс-раша в принципе.
+				'''
 		}
 
 		viscount: {
-			Label: Viscount AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Виконта
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		granite: {
-			Label: Granite Energy Storm AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Гранитного энергетического шторма
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		champion: {
-			Label: Buried Champion AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Погребённого воителя
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		scouter: {
-			Label: Star Scouter AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Звёздного разведчика
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		strider: {
-			Label: Borean Strider AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Борейского шагателя
+			Tooltip: "{$bird.Tooltip}"
 		}
 
 		beholder: {
-			Label: Fallen Beholder AI
-			Tooltip: Select which AI rework should be used. Off for vanilla behaviour. Auto uses Ragnarok AI if no other rework is detected.
+			Label: ИИ Падшего Созерцателя
+			Tooltip: "{$bird.Tooltip}"
 		}
 	}
 
@@ -1622,7 +1688,7 @@ Configs: {
 		Tooltip: ""
 
 		Off: {
-			Label: Off
+			Label: ОТКЛ
 			Tooltip: ""
 		}
 
@@ -1632,12 +1698,12 @@ Configs: {
 		}
 
 		ThoriumBossRework: {
-			Label: Thorium Boss Rework
+			Label: Thorium Helheim
 			Tooltip: ""
 		}
 
 		Auto: {
-			Label: Auto
+			Label: Автоматически
 			Tooltip: ""
 		}
 	}
@@ -1649,96 +1715,105 @@ Configs: {
 			Audio: Звук
 			UITweaks: Изменения интерфейса
 			WelcomeText: Текст при заходе в мир
-			Visual: Visuals
+			Visual: Визуальные эффекты
+			# не переводить
 			VisFluxMeter: Vis Flux Meter Header
 		}
 
 		BardEmpowermentBarOffsetX: {
-			Label: Bard Empowerment Bar Offset X
+			Label: Отступ индикатора усилений барда по X
 			Tooltip: ""
 		}
 
 		BardEmpowermentBarOffsetY: {
-			Label: Bard Empowerment Bar Offset Y
+			Label: Отступ индикатора усилений барда по Y
 			Tooltip: ""
 		}
 
 		RiffMusicVolume: {
-			Label: Riff Music Volume
+			Label: Громкость музыки риффов
 			Tooltip:
 				'''
-				Set the volume for the Riff music.
-				Setting to 0 will disable Riff music, and won't fade out playing music when a riff starts.
+				Позволяет изменить громкость музыки, проигрывающейся во время действия риффов.
+				Выставьте значение на 0, чтобы полностью отключить музыку от риффов, а также предотвратить затихание обычной музыки во время риффа.
 				'''
 		}
 
 		StartText: {
-			Label: Start Text
-			Tooltip: Enable or Disable welcome text on world entry.
+			Label: Сообщение при заходе в мир
+			Tooltip: Включает вывод приветственного сообщения при заходе в мир.
 		}
 
 		RiffScreenEffectIntensity: {
-			Label: Riff Screen Effect Intensity
-			Tooltip: Controls the intensity of Riff Screen Effects. Set to 0 to disable.
+			Label: Интенсивность экранных эффектов риффа
+			Tooltip:
+				'''
+				Определяет интенсивность экранных эффектов, которые вызывают риффы.
+				Выставьте значение на 0, чтобы полностью отключить экранные эффекты риффов.
+				'''
 		}
 
 		MissSoundPreset: {
-			Label: Miss Sound Preset
-			Tooltip: Choose a preset sound style for your missed timing sounds.
+			Label: Пресет звука пропуска
+			Tooltip: Позволяет выбрать пресет, который определяет стиль звука, проигрывающегося во время ударов не в такт.
 		}
 
 		CustomMissSoundPath: {
-			Label: Custom Miss Sound Path
+			Label: Путь до собственного звука пропуска
 			Tooltip:
 				'''
-				Type in a mod sound path for the custom missed timing sound you would like to use.
-				For example, 'RagnarokMod/Sounds/bonk'.
-				Must have a corresponding .ogg file in the mod's Sounds folder, otherwise it might cause crashes or just not work.
-				Does not do anything unless the Miss Sound Preset is set to Custom.
+				Впишите сюда путь от мода до звука, который будет проигрываться при ударах не в такт.
+				Например: «RagnarokMod/Sounds/bonk».
+				По этому пути обязательно должен находиться соответствующий .ogg-файл, иначе эта настройка будет вызывать краши или просто не работать.
+				Ничего не делает, если в настройке выше не выбран собственный (Custom) пресет.
 				'''
 		}
 
 		MissSoundVolume: {
-			Label: Miss Sound Volume
-			Tooltip: Set the volume for the missed timing sound.
+			Label: Громкость звука пропуска
+			Tooltip: Определяет громкость звука, проигрывающего при ударах не в такт.
 		}
 
 		MissSoundDuringRiff: {
-			Label: Miss Sound During Riff
-			Tooltip: Determines whether the missed timing sound will play during an active riff.
+			Label: Проигрывание звука пропуска во время риффа
+			Tooltip: Включает проигрывание звука при ударах не в такт во время действия риффа.
 		}
 
 		PlaySoundDuringRiff: {
-			Label: Play Sound During Riff
+			Label: Звуки инструментов во время риффа
 			Tooltip:
 				'''
-				Determines whether the instrument sound plays during riffs.
-				Set to 1 to always play the sound during riffs, -1 to never play the sound during riffs.
-				0 will only play the sound during riffs for intended specific items, such as the Fungal Castanets.
+				Определяет, будут ли слышны инструменты при игре на них во время действия риффа.
+				Значение 1 означает, что вы будете слышать звуки игры всех инструментов.
+				Значение 0 означает, что вы будете слышать звуки игры только некоторых инструментов, например грибных кастаньет ([i:RagnarokMod/FungalCastanets]).
+				Значение -1 означает, что вы НЕ будете слышать звуки инструментов.
 				'''
 		}
 
+		# не переводить
 		MeterOffsetX: {
 			Label: Meter Offset X
 			Tooltip: ""
 		}
 
+		# не переводить
 		MeterOffsetY: {
 			Label: Meter Offset Y
 			Tooltip: ""
 		}
 
 		RiffsOverrideEventMusic: {
-			Label: Riffs Override Event Music
-			Tooltip: Toggles if Riff Music overrides Event music
+			Label: Музыка риффов поверх тем событий
+			Tooltip: Определяет, будет ли музыка риффов играть поверх тем событий.
 		}
 
 		RiffsOverrideBossMusic: {
-			Label: Riffs Override Boss Music
-			Tooltip: Toggles if Riff Music overrides Boss music
+			Label: Музыка риффов поверх тем боссов
+			Tooltip: Определяет, будет ли музыка риффов играть поверх тем боссов.
 		}
 	}
 
+	# не переводить, т.к. не отображается
 	DebugConfig: {
 		DisplayName: Конфигурация отладки
 		Headers.Debugging: Отладка
@@ -1774,6 +1849,7 @@ Configs: {
 		}
 	}
 
+	# не переводить, т.к. похуй и не отображается
 	AprilChaos: {
 		DisplayName: Апрельский хаос
 
@@ -1786,8 +1862,8 @@ Configs: {
 		}
 
 		MasterToggle: {
-			Label: Master Toggle
-			Tooltip: Disables/Enables all options below.
+			Label: Общий выключатель
+			Tooltip: Включает все настройки ниже.
 		}
 
 		RadMage: {
@@ -1797,7 +1873,7 @@ Configs: {
 				Healer just felt like an extension of mage.
 				So we fixed that.
 				By replacing Mage with Healer.
-				All magic is healing if you believe hard enough. 
+				All magic is healing if you believe hard enough.
 				Or hit hard enough.
 				'''
 		}
@@ -1809,7 +1885,7 @@ Configs: {
 				Summoner had some unfortunate progression gaps.
 				So we fixed that.
 				By giving all of Melee to Summoner.
-				Your minions now respect you. 
+				Your minions now respect you.
 				Your sword does not.
 				'''
 		}
@@ -1820,23 +1896,23 @@ Configs: {
 				'''
 				Rogue is taking back its roots.
 				By absorbing Ranger.
-				They were always the same person. 
+				They were always the same person.
 				One just had better shoes.
 				'''
 		}
 
 		ObBard: {
-			Label: Obnoxious Bard
-			Tooltip: Makes your riffs... less riffin
+			Label: Надоедливый бард
+			Tooltip: Делает ваши риффы... менее риффовыми.
 		}
 
 		OwnRiffWeight: {
-			Label: Own Riff Weight
+			Label: Собственный вес риффа
 			Tooltip: ""
 		}
 
 		RiffWeights: {
-			Label: Riff Weights
+			Label: Вес риффа
 			Tooltip: ""
 		}
 	}
@@ -1881,15 +1957,15 @@ Configs: {
 	}
 }
 
-WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:Help us complete the official ][c/B428FF:Ragnarok Mod][c/FF2929: wiki at ][c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
-FandomWarning: "[i:GolfCupFlagRed][c/B428FF:Ragnarok Mod ][c/FF2929:has never had a Fandom wiki. Any information from Fandom may be inaccurate!][i:GolfCupFlagRed]"
-DiscordInvite: "[i:WireKite][c/9696FF:Join the official ][c/B428FF:Ragnarok Mod][c/9696FF: Discord! ][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
-PatreonAd: "[i:LuckyCoin][c/96FF96:If you enjoy the mod, consider supporting us on Patreon: ][c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
-DisableMe: "[i:Wrench][c/FFFF0A:If you would like to stop getting these messages, you can disable them in the config in your pause menu!][i:Wrench]"
+WikiMessage: "[i:RagnarokMod/EquivalentExchange][c/FF2929:Вы можете помочь нам заполнить официальную вики мода] [c/B428FF:Ragnarok] [c/FF2929:по ссылке:] [c/3898FF:ragnarokmod.wiki.gg][c/FF2929:!][i:RagnarokMod/CorrosiveFlux]"
+FandomWarning: "[i:GolfCupFlagRed][c/FF2929:У] [c/B428FF:Ragnarok] [c/FF2929:никогда не было вики на Fandom. Любая информация с ранее упомянутого сайта может содержать неточности!][i:GolfCupFlagRed]"
+DiscordInvite: "[i:WireKite][c/9696FF:Советует посетить официальный Discord-сервер][c/B428FF:Ragnarok Mod][c/9696FF:! ][c/3898FF:discord.gg/UBAQwtKCbf][i:WireKite]"
+PatreonAd: "[i:LuckyCoin][c/96FF96:Если вам действительно понравился мод, вы можете поддержать нашу команду на Patreon:] [c/3898FF:patreon.com/c/DevTeamRagnarok][i:LuckyCoin]"
+DisableMe: "[i:Wrench][c/FFFF0A:Если вы не хотите больше видеть эти сообщения, вы можете отключить их в конфигурации Ragnarok!][i:Wrench]"
 
 Riffs: {
 	Cooldown: Перезарядка риффа
-	EmpowermentsHeader: Игра риффа даёт вам следующие усиления:
+	EmpowermentsHeader: Игра риффа усиливает игроков следующими бонусами:
 }
 
 DamageClasses: {
@@ -1900,4 +1976,3 @@ DamageClasses: {
 }
 
 Tiles.MenuMusicBoxTile.MapEntry: Музыкальная шкатулка
-*/

@@ -8,11 +8,11 @@ internal class RedemptionBardHealerPrefixes : ModSystem
     public override void PostSetupContent()
     {
         ModLoader.TryGetMod("CalamityRuTranslate", out Mod tru);
-        ModLoader.TryGetMod("RedemptionBardHealer", out Mod redempBardHealer);
+        ModLoader.TryGetMod("RedemptionBardHealer", out Mod redemptionBH);
 
-        if (tru != null && redempBardHealer != null)
+        if (tru != null && redemptionBH != null)
         {
-            tru.Call("AddFeminineItems", redempBardHealer, new string[]
+            tru.Call("AddFeminineItems", redemptionBH, new string[]
             {
                 "BlackPlague",
                 "LeafLyre",

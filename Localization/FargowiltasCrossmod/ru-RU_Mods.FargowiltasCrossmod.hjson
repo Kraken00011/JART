@@ -1,4 +1,4 @@
-EternityRevDifficulty: {
+/*EternityRevDifficulty: {
 	Name: Вечная месть
 	ShortDescription: "[c/00FFFF:Испытывающий ваши способности режим от команды Fargo, включающий в себя изменения из] [c/880808:режима Месть] [c/00FFFF:и дополненные изменения в ИИ ванильных боссов.]"
 	ExpandedDescription:
@@ -42,9 +42,9 @@ MasoDeathDifficulty: {
 
 UI: {
 	ToggledWithCal: Включается/Выключается с помощью переключателя сложностей Calamity
-	HadesIconMessage: Аид - змееподобный ужас с непробиваемой бронёй и бесчисленными лазерными турелями.
-	AresIconMessage: Арес - дьявольское чудовище-тяжеловес с четырьмя отсоединяющимися экзо-сверхорудиями.
-	ArtemisAndApolloIconMessage: Артемида и Аполлон - пара экстремально вёртких роботов с нестабильными запасами энергии.
+	HadesIconMessage: Аид — змееподобный ужас с непробиваемой бронёй и бесчисленными лазерными турелями.
+	AresIconMessage: Арес — дьявольское чудовище-тяжеловес с четырьмя отсоединяющимися экзо-сверхорудиями.
+	ArtemisAndApolloIconMessage: Артемида и Аполлон — пара экстремально манёвренных роботов с нестабильными запасами энергии.
 	EternityPriority:
 		'''
 		Приоритизация боссового ИИ
@@ -605,7 +605,7 @@ Items: {
 		A plague cloud follows you, growing when nearby plagued enemies.
 		At maximum size, the cloud expands rapidly and stops following you,
 		lingering in place for a while.
-		''' */
+		'''
 	}
 
 	ReaverEnchant: {
@@ -691,7 +691,7 @@ Items: {
 		'''
 		Summons an Anglerfish familiar that follows your mouse
 		The anglerfish's light slows down enemies and their projectiles
-		''' */
+		'''
 	}
 
 	AstralEnchant: {
@@ -707,7 +707,7 @@ Items: {
 		Becomes stronger the more defense is consumed
 		Your defense will regenerate over time
 		Can only be used when at maximum defense
-		''' */
+		'''
 		DefenseDown: -{0} defense
 		DefenseUp: +{0} defense
 	}
@@ -719,7 +719,7 @@ Items: {
 		Press Special Dash key to quickly slam downwards
 		Hitting an enemy with the slam deals massive damage and gives you immunity frames
 		Only goes on cooldown on enemy hits
-		''' */
+		'''
 	}
 
 	# This is used to detect and remove lines, not displayed. Must match Cal's localization.
@@ -738,22 +738,22 @@ Items: {
 
 	Archmage: {
 		DisplayName: Архимаг
-		Tooltip: "'У тебя определённо есть задатки способного мага. Скажи-ка, что думаешь о магии льда?'"
+		Tooltip: «У тебя определённо есть задатки способного мага. Скажи-ка, что думаешь о магии льда?»
 	}
 
 	SeaKing: {
 		DisplayName: Морской король
-		Tooltip: "'Пусть мой дом разрушен, а народ сгинул... но в их память я буду поддерживать тебя.'"
+		Tooltip: «Пусть мой дом разрушен, а народ сгинул... Но в их память я буду поддерживать тебя»
 	}
 
 	Bandit: {
 		DisplayName: Бандит
-		Tooltip: "'Всё является оружием. Если швырнёшь это достаточно сильно.'"
+		Tooltip: «Всё является оружием. Если швырнёшь это достаточно сильно»
 	}
 
 	BrimstoneWitch: {
 		DisplayName: Серная ведьма
-		Tooltip: "'Если на тебя наложили проклятие и ты хочешь его развеять... то я та, кто тебе нужен.'"
+		Tooltip: «Если на тебя наложили проклятие и ты хочешь его развеять... то я та, кто тебе нужен»
 	}
 }
 
@@ -1114,7 +1114,7 @@ WizardEffect: {
 	'''
 	Debuffs spread from farther
 	Enemies spread debuffs for a longer amount of time
-	''' */
+	'''
 	Umbraphile: Летучие мыши наносят больше урона и похищают больше здоровья
 	Sulphur: Прыжки создают 3 пузыря, которые наносят больше урона
 	Victide: Иглы игнорируют гравитацию и накладывают дебафф «Кислотный яд»
@@ -1125,4 +1125,4 @@ WizardEffect: {
 	Brimflame: Consumes only half of your defense, but still retains effect of all of your defense
 	Mollusk: More damage, More immunity frames
 	Empyrean: Увеличивает урон, исцеление и заряд ярости
-}
+}*/
