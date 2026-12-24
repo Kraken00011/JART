@@ -12,7 +12,7 @@ internal class tRUCompatibility : ModSystem
         ModLoader.TryGetMod("CalamityRuTranslate", out Mod tru);
         ModLoader.TryGetMod("Consolaria", out Mod cons);
 
-        if (tru != null)
+        if (tru != null && cons != null)
         {
             tru.Call("AddFeminineItems", cons, new string[]
             {
