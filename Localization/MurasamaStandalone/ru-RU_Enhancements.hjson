@@ -1,5 +1,5 @@
 # English localization for MurasamaEnhancements
-/*Mods: {
+Mods: {
 	MurasamaStandalone: {
 		Projectiles: {
 			MuraSlashBeam.DisplayName: Murasama Slash Beam
@@ -718,4 +718,3 @@
 		}
 	}
 }
-*/

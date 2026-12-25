@@ -1,4 +1,4 @@
-/*TownNPCMood: {
+TownNPCMood: {
 	QianXing: {
 		Content: I get along well with you.
 		NoHome: Do you have any spare rooms? I don't want to live in the same room with others.
@@ -11,9 +11,9 @@
 		DislikeBiome: The sandstorm here makes me dirty, can I move to another place?
 		HateBiome: No cat in her right mind would jump into ocean to catch fish for dinner.
 		LikeNPC: "{NPCName} doesn't sell any scraps basically, he's pretty good."
-		LikeNPC_Princess: Почему мне нравится {NPCName}? Официальный ответ: «Всем НИПам нравится принцесса». Мой же ответ: «The staff of resonance is too easy to use».
-		LoveNPC: "{NPCName} chats well with me, is that because both we have animal ears?"
-		DislikeNPC: Everyday {NPCName} compete with me for business and stare at me , It's really uncomfortable.
+		LikeNPC_Princess: Почему мне нравится {NPCName}? Официальный ответ: «Всем нравится принцесса». Но я же скажу: «Её резонансный скипетр слишком легок в использовании».
+		LoveNPC: "{NPCName} постоянно заводит разговоры со мной. Может быть, это потому что у нас у обеих есть животные ушки chats well with me, is that because both we have animal ears?"
+		DislikeNPC: "{NPCName} каждый день борется за клиентов со мной! А ещё он постоянно пялится на меня, что не очень приятно."
 		HateNPC: "{NPCName} the naturally evil brat doesn't deserve to live next to me!"
 	}
 }
@@ -178,7 +178,7 @@ Items: {
 			'''
 			Увеличивает скорострельность на 10%
 			Снижает шанс стрелкового критического удара на 4%
-			«Не беспокойся о своей меткости. Главное - просто стреляй, а там уже и попадёшь в кого-нибудь!»
+			«Не беспокойся о своей меткости. Главное — просто стреляй, а там уже и попадёшь в кого-нибудь!»
 			'''
 	}
 
@@ -203,11 +203,11 @@ Items: {
 	}
 
 	MarvelousMycelium: {
-		DisplayName: Изумительный мицелий
+		DisplayName: Мастистый мицелий
 		Tooltip:
 			'''
 			Увеличивает стрелковый урон на 6% и шанс критического удара на 9%
-			При получении урона кратковременно снимает эти бонусы и даёт бафф [cbuff:CalamityMod/Mushy]
+			При получении урона ненадолго снимает эти бонусы и даёт бафф [cbuffplr:CalamityMod/Mushy]
 			«Смерть переходит в жизнь, а жизнь вскоре снова переходит в смерть»
 			'''
 	}
@@ -231,8 +231,8 @@ Items: {
 			При получении урона эффекты выше кратковременно становятся своими противоположностями
 			Призывает споры, наносящие урон врагам с течением времени
 			Стрельба из огнестрельного оружия может с определённым шансом выпустить дополнительную грибную пулю, разделяющуюся при столкновении
-			При получении урона кратковременно снимает эти бонусы и даёт бафф [cbuff:CalamityMod/Mushy]
-			Нажмите [KEY], чтобы наложить на себя бафф [cbuff:CalamityMod/Trippy]
+			При получении урона кратковременно снимает эти бонусы и даёт бафф [cbuffplr:CalamityMod/Mushy]
+			Нажмите клавишу [KEY], чтобы наложить на себя бафф [cbuffplr:CalamityMod/Trippy]
 			Призывает над вашей головой грибную снайперскую винтовку, стреляющую в самого отдалённого от вас игрока на экране
 			Враги будут реже выбирать вас в качестве цели
 			«Почему наши участники продолжают спорить между собой?»
@@ -243,8 +243,8 @@ Items: {
 		DisplayName: Странный гриб
 		Tooltip:
 			'''
-			Нажмите [KEY], чтобы наложить на себя бафф [cbuff:CalamityMod/Trippy]
-			«Доверять своим глазам — не далеко всегда хорошая идея»
+			Нажмите клавишу [KEY], чтобы наложить на себя бафф [cbuff:CalamityMod/Trippy]
+			«Доверять своим глазам — далеко не всегда хорошая идея»
 			'''
 	}
 
@@ -459,8 +459,8 @@ Items: {
 		DisplayName: Стрела из вульфрумового металлолома
 		Tooltip:
 			'''
-			«Но этот металл слишком же тяжёлый, чтобы делать из него стрелы
-			А да ну-у-у-у на фиг»
+			«Этот металл слишком тяжёлый, чтобы делать из него стрелы
+			Да неужели?»
 			'''
 	}
 
@@ -480,7 +480,7 @@ Items: {
 		TooltipDay:
 			'''
 			«Тост за всех, кто пытался меня убить!
-			У вас ничего не вышло!»
+			У вас не вышло!»
 			'''
 	}
 
@@ -554,7 +554,7 @@ Items: {
 		Tooltip:
 			'''
 			Стреляет хрупкими колючими шарами
-			Каждый 6 выстрел стреляет каскадом песка
+			Каждый шестой выстрел выпускает шквал песка
 			'''
 	}
 
@@ -572,8 +572,8 @@ Items: {
 		DisplayName: Сверкающая астральная стрела
 		Tooltip:
 			'''
-			«Посмотри на небо! Да там же звёзды сошлись!
-			Уверен?»
+			«Взгляни на небо! Звёзды сошлись!»
+			«Ты в этом уверен?»
 			'''
 	}
 
@@ -600,7 +600,7 @@ Items: {
 		Tooltip:
 			'''
 			Накладывает дебафф [cbuff:CalamityMod/ElementalMix]
-			Увеличивает свой урон на 10% за каждого пронзённого насквозь врага (до 4 раз)
+			Увеличивает свой урон на 10% за каждого пронзённого врага (до 4 раз)
 			'''
 	}
 
@@ -619,41 +619,42 @@ Items: {
 			'''
 			Снижает скорость стрелковых атак на 10%
 			Умеренно увеличивает скорость стрелковых снарядов
-			Стрелковые снаряды накладывают дебафф [cbuff:Frostburn]
-			Призывает морозные бомбы вокруг поражённого врага
-			Имеет 5 секунд перезарядки
+			Стрелковые снаряды будут накладывать дебафф [cbuff:Frostburn]
+			Призывает морозные бомбы вокруг атакованного врага
+			Бомбы перезаряжаются 5 секунд
 			'''
 	}
 
 	ScorchingCoil: {
-		DisplayName: Искрящаяся катушка
+		DisplayName: Искристая катушка
 		Tooltip:
 			'''
 			Увеличивает шанс стрелкового критического удара на 7%
 			Умеренно увеличивает скорость стрелковых снарядов
-			Стрелковые снаряды накладывают дебафф [cbuff:CalamityMod/BrimstoneFlames]
-			Стреляет дугообразным шквалом из шести серных взрывов каждые 6 попаданий стрелковыми атаками
+			Стрелковые снаряды будут накладывать дебафф [cbuff:CalamityMod/BrimstoneFlames]
+			Выпускает дугообразный шквал из шести серных взрывов каждые 6 попаданий стрелковыми атаками
 			Попадания от снарядов, способных наносить урон несколько раз подряд, будут учитываться лишь 1 раз
 			'''
 	}
 
 	AutoCalculationCoil: {
-		DisplayName: Авто-наводящаяся катушка Дрэйдона
+		DisplayName: Самонаводящая катушка Дрэйдона
 		Tooltip:
 			'''
 			Умеренно увеличивает скорость стрелковых снарядов
-			Даёт стрелковым снарядам самонаводку
-			Нажмите [KEY], чтобы переключить алгоритм наводки
+			Даёт стрелковым снарядам самонаведение
+			Нажмите клавишу [KEY], чтобы переключить алгоритм наведения
 			'''
 	}
 
 	TransformerCoil: {
-		DisplayName: Трансформирующая катушка
+		DisplayName: Трансформаторная катушка
 		Tooltip:
 			'''
 			Значительно увеличивает скорость стрелковых снарядов
 			Даёт невосприимчивость к дебаффу [cbuff:Electrified], а ваши атаки будут накладывать его
-			A surge of electricity will flicker on the last two enemies you hit
+			При попадании выпускает электрическую вспышку, перескакивающую с поражённого врага на двух атакованных до него
+			Вспышка в процессе может задевать и других врагов в области поражения
 			'''
 	}
 
@@ -674,8 +675,8 @@ Buffs: {
 		Description:
 			'''
 			Скорость регенерации здоровья увеличена
-			«Сегодня тебе повезло, червяк...
-			А? Нет, ничего, вы ослышались»
+			«Сегодня тебе повезло, червь...
+			А? Нет, ничего, тебе послышалось»
 			'''
 	}
 
@@ -688,21 +689,21 @@ Buffs: {
 NPCs: {
 	QianXing: {
 		TownNPCMood: {
-			Content: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.Content}"
-			NoHome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.NoHome}"
-			FarFromHome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.FarFromHome}"
-			LoveSpace: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LoveSpace}"
-			DislikeCrowded: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.DislikeCrowded}"
-			HateCrowded: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.HateCrowded}"
-			LoveBiome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LoveBiome}"
-			LikeBiome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LikeBiome}"
-			DislikeBiome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.DislikeBiome}"
-			HateBiome: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.HateBiome}"
-			LoveNPC: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LoveNPC}"
-			LikeNPC: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LikeNPC}"
-			DislikeNPC: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.DislikeNPC}"
-			HateNPC: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.HateNPC}"
-			LikeNPC_Princess: "{$Mods.CalamityAmmo.TownNPCMood.QianXing.LikeNPC_Princess}"
+			Content: "{$TownNPCMood.QianXing.Content}"
+			NoHome: "{$TownNPCMood.QianXing.NoHome}"
+			FarFromHome: "{$TownNPCMood.QianXing.FarFromHome}"
+			LoveSpace: "{$TownNPCMood.QianXing.LoveSpace}"
+			DislikeCrowded: "{$TownNPCMood.QianXing.DislikeCrowded}"
+			HateCrowded: "{$TownNPCMood.QianXing.HateCrowded}"
+			LoveBiome: "{$TownNPCMood.QianXing.LoveBiome}"
+			LikeBiome: "{$TownNPCMood.QianXing.LikeBiome}"
+			DislikeBiome: "{$TownNPCMood.QianXing.DislikeBiome}"
+			HateBiome: "{$TownNPCMood.QianXing.HateBiome}"
+			LoveNPC: "{$TownNPCMood.QianXing.LoveNPC}"
+			LikeNPC: "{$TownNPCMood.QianXing.LikeNPC}"
+			DislikeNPC: "{$TownNPCMood.QianXing.DislikeNPC}"
+			HateNPC: "{$TownNPCMood.QianXing.HateNPC}"
+			LikeNPC_Princess: "{$TownNPCMood.QianXing.LikeNPC_Princess}"
 			Princess_LovesNPC: Мне нравится {NPCName}.
 		}
 
@@ -710,43 +711,42 @@ NPCs: {
 	}
 }
 
-Bestiary.QianXing: Кошкодевочка, продающая боеприпасы. Она такая милашка, да ещё цены какие приятные выставляет. С достаточным количеством монет, вы даже наверное сможете купить её саму (при условии, что за это вас не пристрелят).
+Bestiary.QianXing: Кошкодевочка, продающая боеприпасы. Она такая милашка, да ещё цены какие приятные выставляет. Возможно, что с достаточным количеством монет, вы даже сможете купить её саму (при условии, что вас не зарубят за такую просьбу)!
 QX: Стерри
 Glove: Накладывает те же самые эффекты и на стрелковое оружие
 
 Keybinds: {
 	Odd.DisplayName: Трип
-	autoCoil.DisplayName: Алгоритм автоматического наведения
+	autoCoil.DisplayName: Алгоритм самонаведения
 }
 
-sld: Авто-наведение: Враг с наименьшим показателем защиты
-shd: Авто-наведение: Враг с наибольшим показателем защиты
-selectOff: Авто-наведение: Отключено
-selectLowLife: Авто-наведение: Враг с наименьшим показателем здоровья
-selectLowLP: Авто-наведение: Враг с наименьшим процентом здоровья
-selectNearPlayer: Авто-наведение: Ближайший к игроку враг
-selectNearMouse: Авто-наведение: Ближайший к курсору враг
-selectLowDefense: Авто-наведение: Ближайший к курсору враг
-selectHighDef: Авто-наведение: Враг с наибольшим показателем защиты
-Homeless1: Хмм... Если ты видишь меня? Значит ты должно быть играешь за стрелка!
-Homeless2: I can't believe you don't even have a room, can't you even build a basic NPC prison? Aughhhhhhhh.
-Any1: Why do I carrying this axe? Because it used to be a godly battle axe with 44 damage!
+sld: Самонаведение: Враг с наименьшим показателем защиты
+shd: Самонаведение: Враг с наибольшим показателем защиты
+selectOff: Самонаведение: Отключено
+selectLowLife: Самонаведение: Враг с наименьшим показателем здоровья
+selectLowLP: Самонаведение: Враг с наименьшим процентом здоровья
+selectNearPlayer: Самонаведение: Ближайший к игроку враг
+selectNearMouse: Самонаведение: Ближайший к курсору враг
+selectLowDefense: Самонаведение: Враг с наименьшим показателем защиты
+selectHighDef: Самонаведение: Враг с наибольшим показателем защиты
+Homeless1: Ты видишь меня? Значит, ты, должно быть, играешь за стрелка!
+Homeless2: Не верю, что у тебя не найдётся даже мелкой комнатушки! Тебе серьёзно было лень построить самую обычную камеру, или что?
+Any1: Зачем я постоянно ношу с собой этот топорик? Да потому, что когда-то он был божественной секирой с целыми 44 единицами урона!
 Any2: If you start flipping through npc's conversation, I suggest going to find someone to join you online.
-Any3: Have you run out of ammunition materials since I came here?
-Any4: I haven't eaten for two minutes. I'm so hungry... Do you have anything to eat?
-Day1: Running a server is really tired , as the owner you have to solve all the problems.
-Day2: My habit is to name the character as "Qianxing" xx Generation every time I start a new game, now estimated to be 25th generation.
-Day3: I have 20,000HP, without any accidents I'm able to live until you graduate.
-Day4: Don't touch my tail, it's impolite.
-Night1: What do you want me to do at night, night owls can't stand your troubles also.
-Night2: If it were me, I would choose to use the magic sundial instead of staying at night and doing nothing.
-Night3: Falling Stars... Great stuff, 300 should be enough.
+Any3: У тебя когда-нибудь заканчивались боеприпасы с тех пор, как я здесь заселилась?
+Any4: Я не ела уже целых две минуты. Я очень проголодалась... У тебя есть что поесть?
+Day1: Управление сервером это такая муть, ведь как владелец сервера ты постоянно должен решать ВСЕ его проблемы.
+Day2: У меня есть привычка: я всегда, когда начинаю новое прохождение, называю персонажа «Qianxing» с номер поколения на конце. Сейчас это уже должно быть где-то двадцать пятое поколение.
+Day3: У меня есть целых 20 000 единиц здоровья. Если ничего не случится, то с таким запасом я смогу дожить до момента окончания твоей учёбы.
+Day4: Можешь, пожалуйста, не трогать мой хвостик? Это не очень вежливо.
+Night1: И чего тебе ночью от меня надо? Даже совы не восторге от твоих проблем.
+Night2: Если я была на твоём месте, то я бы даже не задумываясь использовала зачарованные солнечные часы, а не пялилась всю ночь на луну ничего не делая.
+Night3: Упавшие звёзды... Отличная вещь. Штук так трёхсот должно хватить сполна.
 Night4: Do not touch there!
-BM1: Давай-давай, прикончи этих монстряг! Не трать своё драгоценное время здесь!
-BM2: А сколько у тебя кровавых сфер есть?
-Party: Какое бесполезное событие... единственное, что мне в нём нравится - это торт.
+BM1: Давай-давай, иди и покромсай этих монстряг! Не трать своё драгоценное время здесь!
+BM2: А сколько у тебя кровавых сфер?
+Party: Какое бесполезное мероприятие... Единственное, что мне в нём нравится — так это торт.
 HateAnger1: Бесит.
-HateAnger2: Как же меня бесит этот малец... была б моя воля, засадила его на нары.
-Goblin1: Fortunately here is calamity, otherwise.
-Goblin2: Осторожнее! Если будешь не аккуратен, этот гоблинишка обчистит твои карманы дочиста.
-*/
+HateAnger2: Как же меня бесит этот малец... Была б моя воля, засадила его на нары.
+Goblin1: К твоему счастью, у тебя включён Calamity, ведь иначе
+Goblin2: этот гоблинишка бы обчистил твои карманы дочиста.

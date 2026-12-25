@@ -1,4 +1,4 @@
-/*Mods: {
+Mods: {
 	MurasamaStandalone: {
 		Common.Notbound: "[Неназначенная клавиша]"
 
@@ -315,7 +315,7 @@
 
 		UI: {
 			TrialQuestHUD: {
-				HeaderTitle: ПРОГРЕССИЯ ЧЕРЕЗ ЗАДАНИЯ
+				HeaderTitle: ПРОГРЕССИЯ ЧЕРЕЗ ЦЕЛИ
 				ButtonTooltip:
 					'''
 					[c/e12834:Murasama Trial Quest HUD]
@@ -347,8 +347,8 @@
 				AdaptWorldTooltip: Адаптироваться к прогрессии этого мира
 				UIGuideTooltip:
 					'''
-					Гайд по интерфейсу Мурасамы
-					[c/00FFAA:Нажмите, чтобы открыть интерактивный гайд]
+					Инструкция по интерфейсу Мурасамы
+					[c/00FFAA:Нажмите, чтобы открыть интерактивную инструкцию]
 					'''
 				ProgressionModeBtnOn: Режим прогрессии: ВКЛ (Непобеждённые боссы и навыки недоступны для просмотра)
 				ProgressionModeBtnOff: Режим прогрессии: ВЫКЛ (Все боссы и навыки доступны для просмотра)
@@ -364,7 +364,7 @@
 				NextUnlockKuuenzan: «Куэнзан» (На 1 уровне)
 				NextUnlockRisingDragon: «Восходящий дракон» (На {0} уровне)
 				NextUnlockGroundSmash: «Удар о землю» (На {0} уровне)
-				NextUnlockDimensionalExecution: «Межизмереческая казнь» (На {0} уровне)
+				NextUnlockDimensionalExecution: «Измереческая казнь» (На {0} уровне)
 				NextUnlockAll: Всё навыки разблокированы!
 			}
 
@@ -372,7 +372,7 @@
 				Desc1: Высокочастотный алый клинок, игнорирующий вражескую броню
 				Desc2: Базовые атаки заряжают меч
 				Desc3: Клинок способен заряжаться сам во время битв с грозными противниками
-				Quote: "[c/ff4500:«Было б круче, если бы это был меч-бензопила»]"
+				Quote: "[c/ff4500:«Лучше бы это была меч-бензопила»]"
 				RisingDragonTitle: "[ «Восходящий дракон» ]"
 				RisingDragonDesc:
 					'''
@@ -464,13 +464,13 @@
 			Text0: Доступно
 			Text1: Недоступно (Требуется {0} уровень)
 			TextKingSlime: Недоступно (Требуется 1 уровень)
-			Text_Lang_0: Цели:
+			Text_Lang_0: Ликвидировано:
 			KuuenzanUpgrade1: + Kuuenzan slash faster
 			KuuenzanUpgrade2: + Kuuenzan can dash and slash faster, canceling into Ground Smash empowers impact by 25%
 			NotifyUnlockKuuenzan: Разблокирован «Куэнзан»
 			NotifyUnlockSkill1: Разблокирован навык «Восходящий дракон», у «Куэнзана» появилось новое улучшение
 			NotifyUnlockSkill2: Разблокирован навык «Удар о землю», у «Куэнзана» появилось новое улучшение
-			NotifyUnlockSkill3: Unlocked Dimensional Execution
+			NotifyUnlockSkill3: Разблокирован навык «Измеренческая казнь»
 			CombatTextUnlocked: Доступна новая способность: «{0}»!
 			Tooltip_ZeroDash: Press [KEY3] to consume 100% sword charge and perform Zero Dash Slash, cutting targets and does not receive damage (3s cooldown). {0}
 			Tooltip_ZeroDash_Sub: "  [c/00e0ff:+ Kills refund 50% charge; dash costs 25% charge if on cooldown or no targets]"
@@ -557,4 +557,3 @@
 		}
 	}
 }
-*/

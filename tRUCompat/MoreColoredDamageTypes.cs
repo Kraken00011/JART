@@ -226,7 +226,7 @@ public class MoreColoredDamageTypes : GlobalItem
                 }
 
                 // Murasama Rework
-                if (ModLoader.HasMod("MurasamaStandalone") && (item.type == ModContent.Find<ModItem>("MurasamaStandalone/Murasama").Type) && tooltip.Name == "Damage")
+                if (ModLoader.HasMod("MurasamaStandalone") && ModLoader.HasMod("CalamityMod") && (item.type == ModContent.Find<ModItem>("CalamityMod/Murasama").Type) && tooltip.Name == "Damage")
                 {
                     tooltip.OverrideColor = new Color(255, 85, 85);
                 }
