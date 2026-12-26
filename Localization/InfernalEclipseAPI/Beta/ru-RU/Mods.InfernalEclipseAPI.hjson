@@ -550,7 +550,7 @@ ItemTooltip: {
 	DoesNotStack: Не суммируется с предыдущим улучшением
 	NoBoss: Не работает во время битвы с боссом
 	Disabled: "[ОТКЛЮЧЕНО] "
-	DisabledTooltip: На данный момент этот предмет отключён и не должен использоваться в текущей версии Infernal Eclipse of Ragnarok.
+	DisabledTooltip: "[s:InfernalEclipseAPI/IEoRIcon] На данный момент этот предмет отключён и не должен использоваться в текущей версии Infernal Eclipse of Ragnarok"
 	DauntlessBuff: +2% к лучезарному урону
 	DedTo: — Посвящено: {0} —
 
@@ -576,6 +576,11 @@ ItemTooltip: {
 		Minesky: Mineskye
 		Bomber: Bomberr
 	}
+
+	VictorLow: Победители в категории Low%:
+	VictorWhips: Победители в категории Whips Only:
+	VictorBossRush: Победители Босс-раша:
+	VictorNoHit: Победители в категории No Hit:
 
 	MergedCraftingTreeTooltip: {
 		Gilded: Даёт эффекты от предмета «{$Mods.SOTS.Items.GildedBladeWings.DisplayName}»
@@ -1034,7 +1039,11 @@ Items: {
 	}
 
 	ChromaticMassInABottle: {
-		Tooltip: «Даже когда КрогНар что-то замышлял, Аарон просто не мог игнорировать присутствие этой массы»
+		Tooltip:
+			'''
+			Позволяет совершать 3 дополнительных прыжка
+			«Даже когда КрогНар что-то замышлял, Аарон просто не мог игнорировать присутствие этой массы»
+			'''
 		DisplayName: Хроматическая масса в банке
 	}
 
@@ -2024,7 +2033,7 @@ Items: {
 	}
 
 	NebulaGigabeam: {
-		DisplayName: Туманный гига-луч
+		DisplayName: Туманный гигалуч
 		Tooltip: ""
 	}
 
@@ -2670,6 +2679,9 @@ Projectiles: {
 	TelegraphedGel.DisplayName: Гель
 	TelegraphedSlowedBlob.DisplayName: Сгусток
 	WeirdGel.DisplayName: Странный гель
+	MyceliumMimicMace.DisplayName: Цеп мицелиевого мимика
+	MyceliumMimicShockwave.DisplayName: Ударная волна мицелиевого мимика
+	MyceliumMimicLauncher.DisplayName: Пушка мицелиевого мимика
 }
 
 DiaryTooltip:
@@ -2826,17 +2838,17 @@ Configs: {
 			Label: Изменения ванильных боссов
 			Tooltip:
 				'''
-				Немного меняет характеристики паре ванильных боссов, чтобы они были более сложными.
+				Немного меняет характеристики нескольким ванильным боссам, чтобы они были более сложными.
 				Эта настройка не отключает изменения ИИ для боссов ваниллы из режима Рагнарёк.
 				[c/FFFF00:Балансировка модпака Infernal Eclipse of Ragnarok рассчитана исключительно на то, что эта настройка включена.]
 				'''
 		}
 
 		MergeCraftingTrees: {
-			Label: Объединение крафтовых древ
+			Label: Объединение древ создания
 			Tooltip:
 				'''
-				Объединяет крафтовые древа схожих между собой предметов из разных модов и добавляет собственные кросс-модовые рецепты некоторым предметам.
+				Объединяет древа создания схожих между собой предметов из разных модов и добавляет собственные кросс-модовые рецепты некоторым предметам.
 				[c/FFFF00:Балансировка модпака Infernal Eclipse of Ragnarok рассчитана исключительно на то, что эта настройка включена.]
 				'''
 		}
@@ -3012,7 +3024,17 @@ Configs: {
 
 		GESRagnarok: {
 			Label: Рагнарёк-тема Гранитного энергетического шторма
-			Tooltip: Включает проигрывание трека «Stonewarden» за авторством во время битвы с Гранитным энергетическим штормом в режиме Рагнарёк.
+			Tooltip: Включает проигрывание трека «Stonewarden» за авторством Techhy во время битвы с Гранитным энергетическим штормом в режиме Рагнарёк.
+		}
+
+		BuriedChampionRagnarok: {
+			Label: Рагнарёк-тема Погребённого воителя
+			Tooltip: Включает проигрывание трека «Heartbeat of the Forgotten» за авторством PFungi во время битвы с Погребённым воителем в режиме Рагнарёк.
+		}
+
+		StarScouterRagnarok: {
+			Label: Рагнарёк-тема Звёздного разведчика
+			Tooltip: Включает проигрывание трека «Sunspotter» за авторством Techhy во время битвы со Звёздным разведчиком в режиме Рагнарёк.
 		}
 	}
 
@@ -3543,8 +3565,8 @@ Buffs: {
 	}
 
 	FiendsmithsRequiemBuff: {
-		DisplayName: Fiendsmith's Requiem
-		Description: The Fiendsmith's fiends are helping you fight!
+		DisplayName: Реквием Извергского кузнеца
+		Description: За вас сражаются изверги Извергского кузнеца!
 	}
 }
 
@@ -3627,6 +3649,8 @@ BossName: {
 	QueenJellyfish: Mutant Majesty - Королева медуз (Рагнарёк)
 	GraniteEnergyStorm: Stonewarden - Гранитный энергетический шторм (Рагнарёк)
 	Viscount: Carotid Crypt - Виконт (Рагнарёк)
+	StarScouter: Sunspotter - Звёздный разведчик (Рагнарёк)
+	BuriedChampion: Heartbeat of the Forgotten - Погребённый чемпион (Рагнарёк)
 }
 
 PetDialog.DoGDSPTip: Сетка из лазеров появится в тот же момент, как он начинает совершать рывки! В первую очередь сфокусируйся на таране Пожирателя и только затем ищи безопасное место. А ещё не забывай об его фаерболах!

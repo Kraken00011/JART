@@ -969,7 +969,7 @@ Items: {
 		DisplayName: Якорь бездны
 		Tooltip:
 			'''
-			 <left> to perform a 5-swing combo that ends with throwing the anchor
+			<left> to perform a 5-swing combo that ends with throwing the anchor
 			Each swing of the anchor flings an abyss creature that homes into the nearest target
 			Hold <right> to charge up a thrown attack for a maximum of 1.2 seconds
 			On release of <right> the the anchor will be thrown
@@ -1061,7 +1061,7 @@ Items: {
 
 	LightMatterSheath: {
 		DisplayName: Ножны светлой материи
-		Tooltip: Sword strikes cause a massive white explosion with this attack if held and not used for 3 seconds
+		Tooltip: Если держать меч и не использовать его в течение 3 секунд, то при следующей атаке он вызовет мощный белый взрыв
 	}
 
 	EmptySheath: {
@@ -1081,21 +1081,23 @@ Items: {
 			Увеличивает метательный урон на 10%
 			Увеличивает скорость метательных снарядов на 10%
 			[TEMP]
-			Не позволяет изматыванию накапливаться во время использования метательного оружия
+			Предотвращает накопление изматывания во время использования метательного оружия
 			'''
-		DuplicationTooltip: "Повторно наносит {0}% нанесённого вами метательного урона"
+		DuplicationTooltip: Повторно наносит {0}% нанесённого вами метательного урона
 	}
 
 	HuntersBow: {
-		DisplayName: Hunter's Bow
+		DisplayName: Лук охотника
 		Tooltip:
 			'''
-			Fires one, two then three arrows in a combo
-			Holding down <right> will aim the bow and fire a dragon piercer arrow when fully charged
-			After firing a dragon piercer arrow, empower the bow for 10 seconds
-			While empowered, deal 25% additional damage and fire an additional spread of 5 arrows at the end of your combo
-			Converts wooden arrows into hunter arrows
-			Hunter arrows cycle between close-range, paralysis and poison coatings after every dragon piercer arrow
+			Выпускает одну, затем две, а затем и три стрелы в комбо
+			Удерживайте ПКМ, чтобы наводить лук и заряжать его в процессе
+			Отпустите ПКМ при полном заряде, чтобы выпустить драконобойную стрелу
+			Выстрел драконобойной стрелой усиливает последующие атаки лука на 10 секунд
+			Во время усиления лук наносит на 25% больше урона и в полседней атаке из комбо выпускает 5 стрел вместо трёх
+			Превращает деревянные стрелы в стрелы охотника
+			Каждый выстрел драконобойной стрелой по очереди меняет эффект базовых атак
+			Всего есть 3 сменяющих эффекта: ближнебойный, паралитический и отравляющий
 			'''
 	}
 }
