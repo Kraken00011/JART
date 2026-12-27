@@ -18,6 +18,12 @@ public partial class MiscPatches : GlobalItem
             // Thorium
             if (ModLoader.HasMod("ThoriumMod"))
             {
+                if (tooltip.Name == "HealerTag")
+                    tooltip.Text = "-Целитель-";
+                
+                if (tooltip.Name == "ThrowerTag" && tooltip.Mod != "ThrowerUnification")
+                    tooltip.Text = "-Метатель-";
+
                 if (tooltip.Name == "HealerAmount")
                 {
                     if (tooltip.Text.Contains("Heals ally life by "))

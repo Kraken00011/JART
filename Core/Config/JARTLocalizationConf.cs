@@ -538,6 +538,11 @@ public class JARTLocalizationConf : ModConfig
     [DefaultValue(true)]
     public bool CalamityHuntFix;
 
+    // Calamity Ranger Expansion
+    [ReloadRequired]
+    [DefaultValue(true)]
+    public bool CalamityAmmoFix;
+
     // Cataclysm Mod
     [ReloadRequired]
     [DefaultValue(true)]

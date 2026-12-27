@@ -494,6 +494,10 @@ public class ToggleableLocalizations : OnPatcher
 				&& modpath.Contains(@"JAtRT\Localization\SpiritBardHealer\"))
 					continue;
 
+				if ((!JARTLocalizationConf.Instance.CalamityAmmoFix || !ModLoader.HasMod("CalamityAmmo"))
+				&& modpath.Contains(@"JAtRT\Localization\CalamityAmmo\"))
+					continue;
+
 				using Stream stream = tModFile.GetStream(translationFile);
 				using StreamReader streamReader = new StreamReader(stream, Encoding.UTF8, true);
 

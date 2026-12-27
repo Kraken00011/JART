@@ -188,7 +188,7 @@ Items: {
 	}
 
 	ExecutionersSword: {
-		DisplayName: Большой меч экзорциста
+		DisplayName: Двуручный меч экзорциста
 		Tooltip:
 			'''
 			Нажмите ЛКМ, чтобы взмахнуть мечом, восстанавливающим 5 ед. здоровья при попадании
@@ -212,7 +212,13 @@ Items: {
 
 	NukeWhistle: {
 		DisplayName: Межконтинентальный баллистический свисток
-		Tooltip: «Легализуйте ядерные песни»
+		Tooltip:
+			'''
+			Каждый свист вызывает шквал самонаводящихся ракет
+			Каждый четвёртый свист вместо ракет выпускает ядерную бомбу
+			Ядерная бомба наносит урон, равный 500% урона атаки, и вызывает куда более сильный взрыв
+			«Легализуйте ядерный песни»
+			'''
 	}
 
 	ListoftheDamned: {
@@ -465,7 +471,7 @@ Items: {
 	}
 
 	NecrosingerAnkles: {
-		DisplayName: Лодыжки некропева
+		DisplayName: Лодыжки мертвопева
 		Tooltip:
 			'''
 			Увеличивает урон призывателя, дальность хлыстов и скорость передвижения на 20%
@@ -476,7 +482,7 @@ Items: {
 	}
 
 	NecrosingerRibs: {
-		DisplayName: Рёбра некропева
+		DisplayName: Рёбра мертвопева
 		Tooltip:
 			'''
 			Увеличивает урон призывателя и симфонический урон на 20%
@@ -487,7 +493,7 @@ Items: {
 	}
 
 	NecrosingerSkull: {
-		DisplayName: Череп некропева
+		DisplayName: Череп мертвопева
 		Tooltip:
 			'''
 			Увеличивает урон призывателя, а также симфонический и пустотный урон на 20%
@@ -1100,6 +1106,38 @@ Items: {
 			Всего есть 3 сменяющих эффекта: ближнебойный, паралитический и отравляющий
 			'''
 	}
+
+	LeviathanAxe: {
+		DisplayName: Топор Левиафан
+		Tooltip:
+			'''
+			Hold Left Click for a devastating two-step cleave and horizontal sweep
+			Hold Right Click to charge the blade with frost, release to hurl it at enemies
+			Both attacks inflict [iabuff:InfernalEclipseWeaponsDLC/Endofrost] on hit
+			When fully charged, the thrown axe will additionally grant the player [iabuff:InfernalEclipseWeaponsDLC/Endofury] on hit
+			[c/82EBFF:«Когда-то, как гласят мифы, им владел мстительный бог из далёких земель...»]
+			'''
+	}
+
+	TheEnd: {
+		DisplayName: Заключение
+		Tooltip: Добавьте в «Избранное», чтобы получать оповещения всякий раз, когда босс выбирает вас в качестве цели
+		StatusFormat: Состояние предмета: {0} | Звук: {1} (нажмите ПКМ, чтобы переключить)
+		Active: Активен
+		Inactive: Неактивен (добавьте в «Избранное», чтобы включить)
+		Muted: Заглушён
+		Unmuted: Незаглушён
+	}
+
+	GuidetoForbiddenTechniques: {
+		DisplayName: Руководство по запретным техникам
+		Tooltip:
+			'''
+			Activates upon attempting to use a thrower technique with less than the required technique cost
+			Consume 20 void per technique points needed to use your thrower technique anyway
+			«For those willing to pull from one's own shadow...»
+			'''
+	}
 }
 
 ItemTooltip: {
@@ -1153,6 +1191,11 @@ ItemTooltip: {
 		Только 1 «Большой малый» может существовать одновременно
 		'''
 	EngineTheBigOneMode: БОЛЬШОЙ МАЛЫЙ
+	CompleteSetVoid:
+		'''
+		Activates upon attempting to use a thrower technique with less than the required technique cost
+		Consume 20 void per technique points needed to use your thrower technique anyway
+		'''
 	Playtester: — Предмет тестировщика —
 	Contributor: — Предмет контрибьютора —
 	Donor: — Предмет покровителя —
@@ -1185,7 +1228,11 @@ ItemTooltip: {
 		Soopns: Soopns
 		RPG: NotRPGHealthbar
 		Renavo: Renavo
+		Yeetus: Sir_Yeetus_III
+		Cinder: Cinder
 	}
+
+	BasicDamage: % базового урона
 
 	Cooldowns: {
 		Pause: Пауза пульта от телевизора на перезарядке!
@@ -1195,7 +1242,7 @@ ItemTooltip: {
 }
 
 Projectiles: {
-	TwoPathsPro.DisplayName: Два пути
+	TwoPathsPro.DisplayName: "{$Items.TwoPaths.DisplayName}"
 	BlackExplosion.DisplayName: Тёмный взрыв
 
 	Magic: {
@@ -1204,86 +1251,86 @@ Projectiles: {
 		DamagingLightningArc.DisplayName: Молниевая дуга
 	}
 
-	TwoPathsPro2.DisplayName: Два пути
-	TheParallellPro.DisplayName: The Parallell
-	BellBalladEleum.DisplayName: Eleum Bell
-	BellBalladHavoc.DisplayName: Havoc Bell
-	BellBalladSunlight.DisplayName: Sunlight Bell
-	BellBalladSunlightLaser.DisplayName: Ballad Laser
-	BellBalladEleumBolt.DisplayName: Ballad Frost Bolt
-	BellBalladHavocSlash.DisplayName: Ballad Brimstone Slash
-	SulfurSpirit.DisplayName: Sulfur Spirit
-	DeepSeaDrawlPro.DisplayName: Deep Sea Drawl
-	HomingPlankton.DisplayName: Homing Plankton
-	DeathsWhisperPro.DisplayName: Death's Whisper
-	BrimstoneHarpPro.DisplayName: Brimstone Harp Skull
-	BirbSaxophonePro.DisplayName: Red Lightning Feather
-	NecroticChorusPro.DisplayName: Necrotic Chorus
-	NecroticChorusWisp.DisplayName: Chorus Wisp
-	DeusFlutePro.DisplayName: Deus Flute
-	DeusFluteStar.DisplayName: Deus Flute Star
-	CorrodedCanePro.DisplayName: Corroded Cane
-	CorrodedCaneShark.DisplayName: Sulphurous Sharkron
-	OcramKnifeProSickle.DisplayName: Ocram Knife Sickle
-	OcramKnifeProBolt.DisplayName: Ocram Knife Bolt
-	OcramKnifePro.DisplayName: Ocram Knife
-	TheBlightProSickle.DisplayName: Blight Sickle
-	TheBlightProServantLaser.DisplayName: Blight Servant Laser
-	TheBlightProServant.DisplayName: Blight Servant
-	TheBlightProScythe.DisplayName: The Blight
-	GrandThunderWhipProjectile.DisplayName: Grand Thunder Whip
-	SulfurExplosionPro.DisplayName: Sulfur Explosion
-	HydrogenSulfideProj.DisplayName: Hydrogen Sulfide
-	LegacyProBolt.DisplayName: Legacy Bolt
-	LegacyProSickle.DisplayName: Legacy Sickle
-	MiniScourge.DisplayName: Mini Scourge
-	DrawlEel.DisplayName: Eel
-	DrawlIsopod.DisplayName: Isopod
-	DrawlStarfish.DisplayName: Starfish
-	DrawlStarfishShard.DisplayName: Starfish Shard
-	OurSharknado.DisplayName: Sharknado
-	DarkEnergyProj.DisplayName: Dark Energy
-	ExecutionersSwordPro.DisplayName: Executioners Sword
-	LightEnergyProj.DisplayName: Light Energy
-	LightSlashPro.DisplayName: Light Slash
-	CryonicSpearTip.DisplayName: Cryonic Spear Tip
-	SuperShotgunStab.DisplayName: Super Shotgun Stab
-	ExecutionersSwordSlashPro.DisplayName: Executioners Sword
-	ExecutionersSwordLightEnergy.DisplayName: Light Energy
-	ExecutionersSwordDarkEnergy.DisplayName: Dark Energy
-	BloodShotFriendly.DisplayName: Blood Shot
-	NukePro.DisplayName: Nuke
-	NukeMissile.DisplayName: Nuke Missile
-	ListoftheDamnedSoul_Orange.DisplayName: Damned Soul
-	ListoftheDamnedSoul_Cyan.DisplayName: Damned Soul
-	AirPod.DisplayName: AirPod
-	AirPodNote.DisplayName: AirPod Note
-	BouncingHungry.DisplayName: Bouncing Hungry
-	HealingSoul.DisplayName: Healing Soul
-	DamagingSoul.DisplayName: Damaging Soul
-	ForeverHungryBlood.DisplayName: Blood
-	AcidBelcherPro.DisplayName: Acid Belcher
-	SandSlasherSandnado.DisplayName: Sandnado
-	SandSlasher_Projectile.DisplayName: Sand Slasher
-	DeepseaTrident_Projectile.DisplayName: Deepsea Trident
-	Nanodroid.DisplayName: Nanodroid
-	NeonRipperPro.DisplayName: Neon Ripper
-	InfrariffProjectile.DisplayName: Infrariff
-	InfrariffLaser.DisplayName: Infrariff Laser
-	ColoredExplosion.DisplayName: Explosion
+	TwoPathsPro2.DisplayName: "{$Items.TwoPaths.DisplayName}"
+	TheParallellPro.DisplayName: "{$Items.TheParallel.DisplayName}"
+	BellBalladEleum.DisplayName: Колокольчик Элеума
+	BellBalladHavoc.DisplayName: Колокольчик хаоса
+	BellBalladSunlight.DisplayName: Колокольчик солнечного света
+	BellBalladSunlightLaser.DisplayName: Балладный лазер
+	BellBalladEleumBolt.DisplayName: Балладный морозный заряд
+	BellBalladHavocSlash.DisplayName: Балладный серный шлейф
+	SulfurSpirit.DisplayName: Сернистый дух
+	DeepSeaDrawlPro.DisplayName: "{$Items.DeepSeaDrawl.DisplayName}"
+	HomingPlankton.DisplayName: Самонаводящийся планктон
+	DeathsWhisperPro.DisplayName: "{$Items.DeathsWhisper.DisplayName}"
+	BrimstoneHarpPro.DisplayName: Череп серной арфы
+	BirbSaxophonePro.DisplayName: Перо с красными молниями
+	NecroticChorusPro.DisplayName: "{$Items.NecroticChorus.DisplayName}"
+	NecroticChorusWisp.DisplayName: Огонёк хора
+	DeusFlutePro.DisplayName: "{$Items.DeusFlute.DisplayName}"
+	DeusFluteStar.DisplayName: Звезда флейты звёздного ветра
+	CorrodedCanePro.DisplayName: "{$Items.CorrodedCane.DisplayName}"
+	CorrodedCaneShark.DisplayName: Сернистый акулон
+	OcramKnifeProSickle.DisplayName: Серп кинжала забытого
+	OcramKnifeProBolt.DisplayName: Заряд кинжала забытого
+	OcramKnifePro.DisplayName: "{$Items.OcramKnife.DisplayName}"
+	TheBlightProSickle.DisplayName: Гнилой серп
+	TheBlightProServantLaser.DisplayName: Лазер гнилого преслужника
+	TheBlightProServant.DisplayName: Гнилой преслужник
+	TheBlightProScythe.DisplayName: "{$Items.TheBlight.DisplayName}"
+	GrandThunderWhipProjectile.DisplayName: "{$Items.GrandThunderWhip.DisplayName}"
+	SulfurExplosionPro.DisplayName: Сернистый взрыв
+	HydrogenSulfideProj.DisplayName: Сероводород
+	LegacyProBolt.DisplayName: Заряд рёва Окрама
+	LegacyProSickle.DisplayName: Серп рёва Окрама
+	MiniScourge.DisplayName: Мини-бич
+	DrawlEel.DisplayName: Угорь
+	DrawlIsopod.DisplayName: Изопод
+	DrawlStarfish.DisplayName: Морская звезда
+	DrawlStarfishShard.DisplayName: Кусок морской звезды
+	OurSharknado.DisplayName: Акулонадо
+	DarkEnergyProj.DisplayName: Тёмная энергия
+	ExecutionersSwordPro.DisplayName: "{$Items.ExecutionersSword.DisplayName}"
+	LightEnergyProj.DisplayName: Светлая энергия
+	LightSlashPro.DisplayName: Светлый удар
+	CryonicSpearTip.DisplayName: "{$Items.CryonicSpearTip.DisplayName}"
+	SuperShotgunStab.DisplayName: Тычок куроклинком
+	ExecutionersSwordSlashPro.DisplayName: "{$Items.ExecutionersSword.DisplayName}"
+	ExecutionersSwordLightEnergy.DisplayName: Светлая энергия
+	ExecutionersSwordDarkEnergy.DisplayName: Тёмная энергия
+	BloodShotFriendly.DisplayName: Кровавый заряд
+	NukePro.DisplayName: Ядерка
+	NukeMissile.DisplayName: Ядерная ракета
+	ListoftheDamnedSoul_Orange.DisplayName: Проклятая душа
+	ListoftheDamnedSoul_Cyan.DisplayName: Проклятая душа
+	AirPod.DisplayName: Наушник
+	AirPodNote.DisplayName: Нота от наушника
+	BouncingHungry.DisplayName: Прыгучий прожора
+	HealingSoul.DisplayName: Исцеляющий дух
+	DamagingSoul.DisplayName: Атакующий дух
+	ForeverHungryBlood.DisplayName: Кровь
+	AcidBelcherPro.DisplayName: "{$Items.AcidBelcher.DisplayName}"
+	SandSlasherSandnado.DisplayName: Песконадо
+	SandSlasher_Projectile.DisplayName: Песчаный удар
+	DeepseaTrident_Projectile.DisplayName: "{$Items.DeepseaTrident.DisplayName}"
+	Nanodroid.DisplayName: Нано-дроид
+	NeonRipperPro.DisplayName: "{$Items.NeonRipper.DisplayName}"
+	InfrariffProjectile.DisplayName: "{$Items.Infrariff.DisplayName}"
+	InfrariffLaser.DisplayName: Лазер Инфрариффа
+	ColoredExplosion.DisplayName: Взрыв
 	Misc.BardPulseRiffleShot.DisplayName: Pulse Riffle Shot
-	Staff_Projectile.DisplayName: Staff_ Projectile
-	ArckaneStaffPro.DisplayName: Arckane Bolt
-	MystickStaffPro.DisplayName: Mystick Energy
-	HealerBrimstoneBarrage.DisplayName: Brimstone Barrage
-	SupremeCataclysmFist.DisplayName: Supreme Cataclysm Fist
-	SupremeCatastropheSlash.DisplayName: Supreme Catastrophe Slash
-	SharknadoBolt.DisplayName: Sharknado
-	BarrenGardenHealingPro.DisplayName: Barren Garden
-	BarrenGardenLotus.DisplayName: Garden Lotus
-	BarrenGardenPro.DisplayName: Barren Garden
-	BarrenGardenProHoming.DisplayName: Barren Garden
-	MothwingDaggerPro.DisplayName: Mothwing Dagger
+	Staff_Projectile.DisplayName: Снаряд посоха
+	ArckaneStaffPro.DisplayName: Заряд арканы
+	MystickStaffPro.DisplayName: Энергия таинств
+	HealerBrimstoneBarrage.DisplayName: Серный шквал
+	SupremeCataclysmFist.DisplayName: Кулак высшего Катаклизма
+	SupremeCatastropheSlash.DisplayName: Шлейф высшего Катастрофа
+	SharknadoBolt.DisplayName: Акулонадо
+	BarrenGardenHealingPro.DisplayName: "{$Items.BarrenGarden.DisplayName}"
+	BarrenGardenLotus.DisplayName: Садовый лотос
+	BarrenGardenPro.DisplayName: "{$Items.BarrenGarden.DisplayName}"
+	BarrenGardenProHoming.DisplayName: "{$Items.BarrenGarden.DisplayName}"
+	MothwingDaggerPro.DisplayName: "{$Items.MothwingDagger.DisplayName}"
 	IlluminantBolt.DisplayName: Illuminant Bolt
 	FroststeelPulse.DisplayName: Froststeel Pulse
 	LightChainProjectile.DisplayName: Light Chain
@@ -1314,43 +1361,43 @@ Projectiles: {
 	MiniaturizedRequiemEngineLaserPro2.DisplayName: Engine Laser
 	MiniaturizedRequiemEngineTheBigOnePro2.DisplayName: The Big One
 	MiniaturizedRequiemEngineTheBigOnePro3.DisplayName: The Big One
-	NecrosingerNote.DisplayName: Necrosinger Note
+	NecrosingerNote.DisplayName: Нота мертвопева
 	MagicPurpleBouncyBall.DisplayName: Magic Purple Bouncy Ball
-	EclipseEclipse.DisplayName: Eclipse
-	CatastrophicLongbladeHoldout.DisplayName: Catastrophic Longblade
-	CatastrophicLongbladeHoldoutVoid.DisplayName: Catastrophic Longblade
-	VoidBolt.DisplayName: Void Bolt
-	EclipsePulseDark.DisplayName: Dark Pulse
-	EclipsePulseLight.DisplayName: Holy Pulse
+	EclipseEclipse.DisplayName: Затмение
+	CatastrophicLongbladeHoldout.DisplayName: "{$Items.CatastrophicLongblade.DisplayName}"
+	CatastrophicLongbladeHoldoutVoid.DisplayName: "{$Items.CatastrophicLongblade.DisplayName}"
+	VoidBolt.DisplayName: Пустотный заряд
+	EclipsePulseDark.DisplayName: Тёмный импульс
+	EclipsePulseLight.DisplayName: Святой импульс
 	BardPulseRiffleBoom.DisplayName: Pulse Riffle Boom
-	BrimstonePetalPro.DisplayName: Brimstone Petal
-	SwordofaThousandTruthsSlashPro.DisplayName: Sword of a Thousand Truths
-	SwordofaThousandTruthsHoldPro.DisplayName: Sword of a Thousand Truths
-	SwordofaThousandTruthsPro.DisplayName: Sword of a Thousand Truths
-	AbsoluteTVRemotePausePro.DisplayName: Pause
-	PlanetShaperFireball.DisplayName: Planet Shaper Fireball
-	PlanetShaperPro.DisplayName: Planet Shaper
-	PlanetShaperStar.DisplayName: Planet Shaper Star
-	MetalPipe.DisplayName: Auric Pipe
-	AbsoluteTVRemoteFastForwardPro.DisplayName: Fast Forward Aura
-	AbsoluteTVRemoteRewindPro.DisplayName: Rewind Aura
-	CosmicPunch.DisplayName: Cosmic Gauntlet
+	BrimstonePetalPro.DisplayName: Серный лепесток
+	SwordofaThousandTruthsSlashPro.DisplayName: "{$Items.SwordofaThousandTruths.DisplayName}"
+	SwordofaThousandTruthsHoldPro.DisplayName: "{$Items.SwordofaThousandTruths.DisplayName}"
+	SwordofaThousandTruthsPro.DisplayName: "{$Items.SwordofaThousandTruths.DisplayName}"
+	AbsoluteTVRemotePausePro.DisplayName: Пауза
+	PlanetShaperFireball.DisplayName: Огненный шар высекателя планет
+	PlanetShaperPro.DisplayName: "{$Items.PlanetShaper.DisplayName}"
+	PlanetShaperStar.DisplayName: Звезда высекателя планет
+	MetalPipe.DisplayName: Ауритовая труба
+	AbsoluteTVRemoteFastForwardPro.DisplayName: Перематывающая аура
+	AbsoluteTVRemoteRewindPro.DisplayName: Отматывающая аура
+	CosmicPunch.DisplayName: Космическая рукавица
 	Melee.GauntletofAnnihilationPunches.DisplayName: Cosmic Punches
-	DivineAxeHoldout.DisplayName: Divine Axe
-	DivineExplosion.DisplayName: Divine Explosion
-	DivineSunAura.DisplayName: Divine Aura
-	DivineAxeSunAura.DisplayName: Divine Axe Sun Aura
-	ColdFlailCorePro.DisplayName: Cold Flail Core
-	HotFlailCorePro.DisplayName: Hot Flail Core
-	PerfectFlailCorePro.DisplayName: Perfect Flail Core
-	BlackHoleFlailCorePro.DisplayName: Black Hole Flail Core
-	HolyFlailCorePro.DisplayName: Holy Flail Core
-	HolyFlailFire.DisplayName: Holy Fire
-	TerraOrb.DisplayName: Terra Orb
-	ArckaneStaffHoldout.DisplayName: Arckane Staff
-	ArckaneGemPro.DisplayName: Arckane Gem
-	ArckaneScythe1Pro.DisplayName: Arckane Scythe
-	ArckaneScythe2Pro.DisplayName: Arckane Scythe
+	DivineAxeHoldout.DisplayName: "{$Items.DivineAxe.DisplayName}"
+	DivineExplosion.DisplayName: Божественный взрыв
+	DivineSunAura.DisplayName: Божественная аура
+	DivineAxeSunAura.DisplayName: Аура светила божественной секиры
+	ColdFlailCorePro.DisplayName: Холодное ядро цепа
+	HotFlailCorePro.DisplayName: Горячее ядро цепа
+	PerfectFlailCorePro.DisplayName: Совершенное ядро цепа
+	BlackHoleFlailCorePro.DisplayName: Ядро цепа чёрной дыры
+	HolyFlailCorePro.DisplayName: Святое ядро цепа
+	HolyFlailFire.DisplayName: Святой огонь
+	TerraOrb.DisplayName: Терра-сфера
+	ArckaneStaffHoldout.DisplayName: Посох арканы
+	ArckaneGemPro.DisplayName: Арканный самоцвет
+	ArckaneScythe1Pro.DisplayName: Арканная коса
+	ArckaneScythe2Pro.DisplayName: "{$ArckaneScythe1Pro.DisplayName}"
 }
 
 Buffs: {
@@ -1460,4 +1507,5 @@ Configs: {
 	}
 }
 
+Conditions.downedGlowmoth: После победы над Светыльком
 "Keybinds.Absolute TV Remote Pause.DisplayName": Пауза высшего пульта от телевизора

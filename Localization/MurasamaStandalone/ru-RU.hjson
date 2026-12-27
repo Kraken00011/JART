@@ -322,7 +322,7 @@ Mods: {
 					Click to toggle Trial Progression HUD
 					'''
 				ButtonTooltipDrag: (Удерживайте ЛКМ, чтобы перемещать)
-				TrialProgress: "ПРОГРЕСС ПО ЦЕЛЯМ: "
+				TrialProgress: "ЛИКВИДИРОВАНО: "
 				AllTrialsCompleted: ✓ ВСЕ ЦЕЛИ ЛИКВИДИРОВАНЫ
 				NextTrial: "СЛЕДУЮЩАЯ ЦЕЛЬ: "
 				ActiveStatus: " [ACTIVE]"
@@ -465,8 +465,8 @@ Mods: {
 			Text1: Недоступно (Требуется {0} уровень)
 			TextKingSlime: Недоступно (Требуется 1 уровень)
 			Text_Lang_0: Ликвидировано:
-			KuuenzanUpgrade1: + Kuuenzan slash faster
-			KuuenzanUpgrade2: + Kuuenzan can dash and slash faster, canceling into Ground Smash empowers impact by 25%
+			KuuenzanUpgrade1: + Куэнзан режет с большей частотой
+			KuuenzanUpgrade2: + Куэнзан can dash and slash faster, canceling into Ground Smash empowers impact by 25%
 			NotifyUnlockKuuenzan: Разблокирован «Куэнзан»
 			NotifyUnlockSkill1: Разблокирован навык «Восходящий дракон», у «Куэнзана» появилось новое улучшение
 			NotifyUnlockSkill2: Разблокирован навык «Удар о землю», у «Куэнзана» появилось новое улучшение

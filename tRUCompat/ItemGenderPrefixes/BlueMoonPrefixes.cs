@@ -9,7 +9,7 @@ internal class BlueMoonPrefixes : ModSystem
     {
         ModLoader.TryGetMod("CalamityRuTranslate", out Mod tru);
         ModLoader.TryGetMod("BlueMoon", out Mod bMoon);
-        
+
         tru.Call("AddNeuterItems", bMoon, new string[]
         {
             "TopazRing",

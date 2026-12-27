@@ -583,6 +583,11 @@ Configs: {
 			Label: "Thorium Gem Trees"
 			Tooltip: Включает фикс перевода мода Thorium Gem Trees.
 		}
+
+		CalamityAmmoFix: {
+			Label: "Calamity Ranger Expansion"
+			Tooltip: Включает перевод мода Calamity Ranger Expansion.
+		}
 	}
 
 	JARTClientCfg: {

@@ -1,6 +1,6 @@
 Buffs: {
 	NinjaBuff: {
-		// DisplayName: Ловкость рук
+		// DisplayName: Sleight of Hand
 		Description: Скорость метательных снарядов увеличена на 20% и шанс метательного критического удара увеличен на 10%
 	}
 }
@@ -14,17 +14,22 @@ Items: {
 		'''
 
 	SoulofPlight: {
-		// DisplayName: Эссенция гнева
+		// DisplayName: Soul of Spite
 		Tooltip: «Эссенция проклятых существ»
 	}
 
 	LifeQuartzClaymore: {
-		// DisplayName: Клеймор из кварца жизни
+		// DisplayName: Life Quartz Claymore
 		Tooltip: При попадании по врагу с полным здоровьем крадёт на 2 ед. больше здоровья
 	}
 
+	ShroomachineGun: {
+		// DisplayName: Shroomachine Gun
+		Tooltip: "{$CommonItemTooltip.PercentChanceToSaveAmmo}"
+	}
+
 	DreamCatcher: {
-		// DisplayName: Ловец снов
+		// DisplayName: Dream Catcher
 		Tooltip:
 			'''
 			«Поймать и лелеять надежды мира...»
@@ -35,7 +40,7 @@ Items: {
 	}
 
 	HereticBreaker: {
-		// DisplayName: Сокрушитель еретиков
+		// DisplayName: Heretic Breaker
 		Tooltip:
 			'''
 			Урон, нанесённый этим оружием, восстанавливает здоровье всех раненых союзников поблизости
@@ -44,8 +49,17 @@ Items: {
 			'''
 	}
 
+	BatScythe: {
+		// DisplayName: Bat Scythe
+		Tooltip:
+			'''
+			Steals life equal to your bonus healing on hit
+			Life can be stolen on a 1 second cooldown
+			'''
+	}
+
 	CrystalHoney: {
-		// DisplayName: Кристаллический мёд
+		// DisplayName: Crystal Honey
 		Tooltip:
 			'''
 			«Таинственные свойства мёда не так-то просто извлечь»
@@ -56,7 +70,7 @@ Items: {
 	}
 
 	DarkGlaze: {
-		// DisplayName: Тёмная глазурь
+		// DisplayName: Dark Glaze
 		Tooltip:
 			'''
 			«Дьявольски сладко»
@@ -68,7 +82,7 @@ Items: {
 	}
 
 	DemonTongue: {
-		// DisplayName: Язык демона
+		// DisplayName: Demon Tongue
 		Tooltip:
 			'''
 			Усиливает некоторые лучезарные атаки тёмной энергией
@@ -78,7 +92,7 @@ Items: {
 	}
 
 	CursedFlailCore: {
-		// DisplayName: Проклятый цеп-ядро
+		// DisplayName: Cursed Flail Core
 		Tooltip:
 			'''
 			При первом попадании по врагу цепное оружие гарантировано выпустит проклятый шипастый шар
@@ -88,7 +102,7 @@ Items: {
 	}
 
 	VileFlailCore: {
-		// DisplayName: Мерзкий цеп-ядро
+		// DisplayName: Vile Flail Core
 		Tooltip:
 			'''
 			При первом попадании по врагу цепное оружие гарантировано выпускает мерзкий шипастый шар
@@ -98,7 +112,7 @@ Items: {
 	}
 
 	IronFlailCore: {
-		// DisplayName: Железный цеп-ядро
+		// DisplayName: Iron Flail Core
 		Tooltip:
 			'''
 			При первом попадании по врагу цепное оружие гарантировано выпускает катящийся шипастый шар
@@ -107,7 +121,7 @@ Items: {
 	}
 
 	BloomingShield: {
-		// DisplayName: Цветущий щит
+		// DisplayName: Blooming Shield
 		Tooltip:
 			'''
 			Постепенно генерирует до 20 ед. жизненного щита
@@ -117,7 +131,7 @@ Items: {
 	}
 
 	AstroBeetleHusk: {
-		// DisplayName: Хитин космического жука
+		// DisplayName: Astro Beetle Husk
 		Tooltip:
 			'''
 			Увеличивает сопротивление урону на 5%
@@ -126,7 +140,7 @@ Items: {
 	}
 
 	ResonatorsArm: {
-		// DisplayName: Рука резонатора
+		// DisplayName: Resonators Arm
 		Tooltip:
 			'''
 			Нажмите ПКМ, чтобы потратить 5 очков вдохновения и на мгновение парировать следующую атаку врага
@@ -136,7 +150,7 @@ Items: {
 	}
 
 	Kinetoscythe: {
-		// DisplayName: Кинето-коса
+		// DisplayName: Kineto-scythe
 		Tooltip:
 			'''
 			Стремительно вращает вокруг вас высокотехнологичную косу
@@ -146,7 +160,7 @@ Items: {
 	}
 
 	BlackMIDI: {
-		// DisplayName: Чёрный MIDI-синтезатор
+		// DisplayName: Black MIDI
 		Tooltip:
 			'''
 			Стремительно выпускает каскад шумов в направлении курсора
@@ -155,7 +169,7 @@ Items: {
 	}
 
 	ArchDemonCurse: {
-		// DisplayName: Проклятие архидемона
+		// DisplayName: Archdemon's Curse
 		Tooltip:
 			'''
 			Усиливает некоторые лучезарные атаки тёмной энергией
@@ -167,7 +181,7 @@ Items: {
 	}
 
 	FlightMask: {
-		// DisplayName: Шляпа полёта
+		// DisplayName: Flight Mask
 		Tooltip:
 			'''
 			«Небо — это ваша игровая площадка»
@@ -176,7 +190,7 @@ Items: {
 	}
 
 	FlightMail: {
-		// DisplayName: Латы полёта
+		// DisplayName: Flight Mail
 		Tooltip:
 			'''
 			«Небо — это ваша игровая площадка»
@@ -185,7 +199,7 @@ Items: {
 	}
 
 	BronzeHelmet: {
-		// DisplayName: Бронзовый шлем
+		// DisplayName: Bronze Helmet
 		Tooltip:
 			'''
 			Увеличивает метательный шанс критического удара на 6%
@@ -194,12 +208,12 @@ Items: {
 	}
 
 	BronzeBreastplate: {
-		// DisplayName: Бронзовый нагрудник
+		// DisplayName: Bronze Breastplate
 		Tooltip: Увеличивает метательный урон на 10%
 	}
 
 	BronzeGreaves: {
-		// DisplayName: Бронзовые поножи
+		// DisplayName: Bronze Greaves
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 10%
@@ -208,18 +222,18 @@ Items: {
 	}
 
 	PlagueDoctorsMask: {
-		// DisplayName: Маска чумного доктора
+		// DisplayName: Plague Doctor's Mask
 		Tooltip:
 			'''
 			«Какую гадкую смесь вы могли бы приготовить?»
 			Увеличивает метательный урон на 5%
-			Даёт 33% шанс не использовать метательный предмет
+			Даёт 33% шанс не потратить метательный предмет
 			Увеличивает максимальное число очков техники на 1
 			'''
 	}
 
 	PlagueDoctorsGarb: {
-		// DisplayName: Облачение чумного доктора
+		// DisplayName: Plague Doctor's Garb
 		Tooltip:
 			'''
 			«Какую гадкую смесь вы могли бы приготовить?»
@@ -229,7 +243,7 @@ Items: {
 	}
 
 	PlagueDoctorsLeggings: {
-		// DisplayName: Поножи чумного доктора
+		// DisplayName: Plague Doctor's Leggings
 		Tooltip:
 			'''
 			«Какую гадкую смесь вы могли бы приготовить?»
@@ -239,22 +253,22 @@ Items: {
 	}
 
 	FungusHat: {
-		// DisplayName: Грибковая кепка
+		// DisplayName: Fungus Hat
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 10%
-			Даёт 33% шанс не использовать метательный предмет
+			Даёт 33% шанс не потратить метательный предмет
 			Увеличивает максимальное число очков техники на 1
 			'''
 	}
 
 	FungusGuard: {
-		// DisplayName: Грибковый нагрудник
+		// DisplayName: Fungus Guard
 		Tooltip: Увеличивает метательный урон на 10%
 	}
 
 	HallowedGuise: {
-		// DisplayName: Освящённая личина
+		// DisplayName: Hallowed Guise
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 10%
@@ -263,7 +277,7 @@ Items: {
 	}
 
 	LichCarapace: {
-		// DisplayName: Панцирь Лича
+		// DisplayName: Lich's Carapace
 		Tooltip:
 			'''
 			«Объятия смерти...»
@@ -273,7 +287,7 @@ Items: {
 	}
 
 	LichTalon: {
-		// DisplayName: Когти Лича
+		// DisplayName: Lich's Talon
 		Tooltip:
 			'''
 			«Объятия смерти...»
@@ -283,18 +297,18 @@ Items: {
 	}
 
 	ShadeMasterMask: {
-		// DisplayName: Маска мастера теней
+		// DisplayName: Shade Master's Mask
 		Tooltip:
 			'''
 			«Скройтесь во тьме и наносите точные удары»
 			Увеличивает метательный урон на 10%
-			Даёт 33% шанс не использовать метательный предмет
+			Даёт 33% шанс не потратить метательный предмет
 			Увеличивает максимальное число очков техники на 2
 			'''
 	}
 
 	ShadeMasterGarb: {
-		// DisplayName: Облачение мастера теней
+		// DisplayName: Shade Master's Garb
 		Tooltip:
 			'''
 			«Скройтесь во тьме и наносите точные удары»
@@ -304,7 +318,7 @@ Items: {
 	}
 
 	ShadeMasterTreads: {
-		// DisplayName: Ботфорты мастера теней
+		// DisplayName: Shade Master's Treads
 		Tooltip:
 			'''
 			«Скройтесь во тьме и наносите точные удары»
@@ -315,17 +329,17 @@ Items: {
 	}
 
 	WhiteDwarfMask: {
-		// DisplayName: Маска белого карлика
+		// DisplayName: White Dwarf Mask
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 15%
-			Даёт 33% шанс не использовать метательный предмет
+			Даёт 33% шанс не потратить метательный предмет
 			Увеличивает максимальное число очков техники на 2
 			'''
 	}
 
 	WhiteDwarfGuard: {
-		// DisplayName: Защитник белого карлика
+		// DisplayName: White Dwarf Guard
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 10%
@@ -334,7 +348,7 @@ Items: {
 	}
 
 	WhiteDwarfGreaves: {
-		// DisplayName: Поножи белого карлика
+		// DisplayName: White Dwarf Greaves
 		Tooltip:
 			'''
 			Увеличивает метательный урон на 10%
@@ -344,12 +358,12 @@ Items: {
 	}
 
 	IridescentHelmet: {
-		// DisplayName: Радужный шлем
+		// DisplayName: Iridescent Helmet
 		Tooltip: Увеличивает лучезарный урон на 5%
 	}
 
 	IridescentMail: {
-		// DisplayName: Радужная кольчуга
+		// DisplayName: Iridescent Mail
 		Tooltip:
 			'''
 			Увеличивает лучезарный урон на 10%
@@ -359,7 +373,7 @@ Items: {
 	}
 
 	IridescentGreaves: {
-		// DisplayName: Радужные поножи
+		// DisplayName: Iridescent Greaves
 		Tooltip:
 			'''
 			Увеличивает лучезарный урон на 5%
@@ -369,7 +383,7 @@ Items: {
 	}
 
 	BloomingTabard: {
-		// DisplayName: Цветущий табард
+		// DisplayName: Blooming Tabard
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 10%
@@ -380,7 +394,7 @@ Items: {
 	}
 
 	BioTechGarment: {
-		// DisplayName: Биотехнический костюм
+		// DisplayName: Biotech Garment
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 25%
@@ -392,7 +406,7 @@ Items: {
 	}
 
 	WarlockHood: {
-		// DisplayName: Капюшон чернокнижника
+		// DisplayName: Warlock Hood
 		Tooltip:
 			'''
 			Усиливает некоторые лучезарные атаки тёмной энергией
@@ -405,7 +419,7 @@ Items: {
 	}
 
 	WarlockGarb: {
-		// DisplayName: Облачение чернокнижника
+		// DisplayName: Warlock Garb
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 15%
@@ -416,7 +430,7 @@ Items: {
 	}
 
 	WarlockLeggings: {
-		// DisplayName: Поножи чернокнижника
+		// DisplayName: Warlock Leggings
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 12%
@@ -426,44 +440,8 @@ Items: {
 			'''
 	}
 
-	FallenPaladinFaceguard: {
-		// DisplayName: Большой шлем павшего паладина
-		Tooltip:
-			'''
-			Снижает весь урон, кроме лучезарного, на 10%
-			Увеличивает лучезарный урон на 10%
-			Увеличивает шанс лучезарного критического удара на 3%
-			Увеличивает скорость регенерации здоровья
-			'''
-	}
-
-	FallenPaladinCuirass: {
-		// DisplayName: Кираса павшего паладина
-		Tooltip:
-			'''
-			Снижает весь урон, кроме лучезарного, на 20%
-			Увеличивает лучезарный урон на 20%
-			Увеличивает шанс лучезарного критического удара на 8%
-			Увеличивает сопротивление урону на 15%
-			Увеличивает бонусное исцеление на 2 ед. здоровья
-			'''
-	}
-
-	FallenPaladinGreaves: {
-		// DisplayName: Поножи павшего паладина
-		Tooltip:
-			'''
-			Снижает весь урон, кроме лучезарного, на 15%
-			Увеличивает лучезарный урон на 15%
-			Увеличивает шанс лучезарного критического удара на 4%
-			Снижает расход маны на 15%
-			Увеличивает скорость передвижения на 20%
-			Увеличивает бонусное исцеление на 1 ед. здоровья
-			'''
-	}
-
 	WhisperingHood: {
-		// DisplayName: Шепчущий капюшон
+		// DisplayName: Whispering Hood
 		Tooltip:
 			'''
 			Усиливает некоторые лучезарные атаки тёмной энергией
@@ -476,7 +454,7 @@ Items: {
 	}
 
 	WhisperingTabard: {
-		// DisplayName: Шепчущий табард
+		// DisplayName: Whispering Tabard
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 25%
@@ -487,7 +465,7 @@ Items: {
 	}
 
 	WhisperingLeggings: {
-		// DisplayName: Шепчущие поножи
+		// DisplayName: Whispering Leggings
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 15%
@@ -498,7 +476,7 @@ Items: {
 	}
 
 	DreamWeaversHelmet: {
-		// DisplayName: Шлем ткача сновидений
+		// DisplayName: Dream Weaver's Helmet
 		Tooltip:
 			'''
 			«Подвергните врагов будущего временной агонии»
@@ -511,7 +489,7 @@ Items: {
 	}
 
 	DreamWeaversHood: {
-		// DisplayName: Капюшон ткача сновидений
+		// DisplayName: Dream Weaver's Hood
 		Tooltip:
 			'''
 			«Воплотите свои самые заветные мечты через союзников»
@@ -526,7 +504,7 @@ Items: {
 	}
 
 	DreamWeaversTabard: {
-		// DisplayName: Табард ткача сновидений
+		// DisplayName: Dream Weaver's Tabard
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 25%
@@ -539,7 +517,7 @@ Items: {
 	}
 
 	TideTurnersGaze: {
-		// DisplayName: Корона приливного гонца
+		// DisplayName: Tide Turner's Depth-Crown
 		Tooltip:
 			'''
 			«Обрушьте водное неистовство на своих врагов»
@@ -553,7 +531,7 @@ Items: {
 	}
 
 	TideTurnerBreastplate: {
-		// DisplayName: Нагрудник приливного гонца
+		// DisplayName: Tide Turner's Depth-Guard
 		Tooltip:
 			'''
 			Увеличивает урон ближнего боя и метательный урон на 15%
@@ -563,7 +541,7 @@ Items: {
 	}
 
 	TideTurnerGreaves: {
-		// DisplayName: Башмаки приливного гонца
+		// DisplayName: Tide Turner's Depth-Walkers
 		Tooltip:
 			'''
 			Увеличивает урон ближнего боя и метательный урон на 10%
@@ -573,7 +551,7 @@ Items: {
 	}
 
 	TerrariumHelmet: {
-		// DisplayName: Террариевый шлем
+		// DisplayName: Terrarium Helmet
 		Tooltip:
 			'''
 			«Все падут перед вашей мощью...»
@@ -583,8 +561,8 @@ Items: {
 			'''
 		SetBonus:
 			'''
-			Нажатие клавиши «{$Keybinds.ArmorAbility.DisplayName}» позволяет вам переключать и выбирать классовую специализацию
 			Энергии Террарии будут защищать вас, пока вы находитесь в бою
+			Нажатие клавиши «{$Keybinds.ArmorAbility.DisplayName}» позволяет вам переключать и выбирать классовую специализацию
 			'''
 
 		Focus: {
@@ -631,7 +609,7 @@ Items: {
 	}
 
 	MagmaSeersMask: {
-		// DisplayName: Маска магмового провидца
+		// DisplayName: Magma Seer's Mask
 		Tooltip:
 			'''
 			«Повелевайте армией, укреплённой магмой»
@@ -642,7 +620,7 @@ Items: {
 	}
 
 	CoralHelmet: {
-		// DisplayName: Коралловый шлем
+		// DisplayName: Coral Helmet
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 11%
@@ -652,7 +630,7 @@ Items: {
 	}
 
 	CoralChestGuard: {
-		// DisplayName: Коралловый нагрудник
+		// DisplayName: Coral Chestguard
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 11%
@@ -662,7 +640,7 @@ Items: {
 	}
 
 	CoralGreaves: {
-		// DisplayName: Коралловые поножи
+		// DisplayName: Coral Greaves
 		Tooltip:
 			'''
 			Снижает весь урон, кроме лучезарного, на 11%
@@ -672,7 +650,7 @@ Items: {
 	}
 
 	MasterMarksmansScouter: {
-		// DisplayName: Сканирующий шлем мастера-снайпера
+		// DisplayName: Master Marksman's Scouter
 		Tooltip:
 			'''
 			«Порох отсеет слабых»
@@ -682,7 +660,7 @@ Items: {
 	}
 
 	AssassinsGuard: {
-		// DisplayName: Нагрудник ассасина
+		// DisplayName: Assassin's Guard
 		Tooltip:
 			'''
 			Увеличивает стрелковый урон на 16%
@@ -694,16 +672,16 @@ Items: {
 
 ThrowerTechniques: {
 	Decoy: {
-		// DisplayName: Приманка
+		// DisplayName: Decoy
 		Description:
 			'''
-			Призывает вражескую приманку и даёт 1-секундный бонус к скорости атаки
+			Призывает вражескую приманку и даёт бонус к скорости атаки на 1 секунду
 			Приманка попытается привлечь внимание ближайших врагов
 			'''
 	}
 
 	BloodLotus: {
-		// DisplayName: Кровавый лотос
+		// DisplayName: Blood Lotus
 		Description:
 			'''
 			Вы замираете на месте и выпускаете поток ножей в ближайшего врага
@@ -713,11 +691,11 @@ ThrowerTechniques: {
 	}
 
 	SmokeBomb: {
-		// DisplayName: Дымовая бомба
+		// DisplayName: Smoke Bomb
 		Description:
 			'''
 			Бросает дымовую бомбу
-			Дымовая бомба на короткое время делает вас неуязвимым и даёт 2-секундный бонус к скорости атаки
+			Дымовая бомба на короткое время делает вас неуязвимым и даёт бонус к скорости атаки на 2 секунды
 			'''
 	}
 }
