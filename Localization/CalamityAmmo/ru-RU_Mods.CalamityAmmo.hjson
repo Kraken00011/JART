@@ -1,169 +1,169 @@
 TownNPCMood: {
 	QianXing: {
-		Content: I get along well with you.
-		NoHome: Do you have any spare rooms? I don't want to live in the same room with others.
-		LoveSpace: Enough private space makes me very comfortable. Even if I do something quietly, I won't be found
-		FarFromHome: Well, could you lend me your magic mirror?
-		DislikeCrowded: Many people are busy, But I can't sleep because of the noise.
-		HateCrowded: Get together and have sex is not a good activity.
-		LikeBiome: This place is full of dangers and treasures,I like it.Are you ready to die anytime?
-		LoveBiome: Don't even think about it, Choosing forest is just for your shopping convenience.
-		DislikeBiome: The sandstorm here makes me dirty, can I move to another place?
-		HateBiome: No cat in her right mind would jump into ocean to catch fish for dinner.
-		LikeNPC: "{NPCName} doesn't sell any scraps basically, he's pretty good."
-		LikeNPC_Princess: Почему мне нравится {NPCName}? Официальный ответ: «Всем нравится принцесса». Но я же скажу: «Её резонансный скипетр слишком легок в использовании».
-		LoveNPC: "{NPCName} постоянно заводит разговоры со мной. Может быть, это потому что у нас у обеих есть животные ушки chats well with me, is that because both we have animal ears?"
+		Content: Я думаю, мы поладим.
+		NoHome: У тебя есть какой-нибудь домишка для меня? Мне не особо хочется жить в одной коморке с другими.
+		LoveSpace: Обожаю, когда есть много свободного места. Даже если я содею какую-то пакость, то меня всё равно не найдут.
+		FarFromHome: Слушай, ты не мог бы мне ненадолго одолжить своё волшебное зеркальце?
+		DislikeCrowded: Столько шума. И как тут уснуть в такой обстановке?
+		HateCrowded: Что за стадо тут собралось? Вы тут что, оргии устраиваете, я понять не могу.
+		LikeBiome: В этом месте столько опасностей, в целом, как и сокровищ — прям по мне. А ты готов подохнуть в любую секунду?
+		LoveBiome: Даже не начинай. Мне нравится лес ТОЛЬКО потому что тебе здесь удобнее покупать у меня ништячки.
+		DislikeBiome: Здешние песчаные бури постоянно пачкают мою одежду! Ты не мог бы переселить меня подальше отсюда?
+		HateBiome: Ни одна хоть немного разумная кошка не будет нырять под воду, чтобы поймать себе рыбу.
+		LikeNPC: "{NPCName} никогда не продаст хлам — за это он мне и нравится."
+		LikeNPC_Princess: Почему мне нравится {NPCName}? Простой ответ: «Все любят принцессу». А я скажу: «Её резонансный скипетр слишком просто использовать».
+		LoveNPC: "{NPCName} постоянно заводит разговоры со мной. Может быть, это потому что у нас у обеих есть животные ушки?"
 		DislikeNPC: "{NPCName} каждый день борется за клиентов со мной! А ещё он постоянно пялится на меня, что не очень приятно."
-		HateNPC: "{NPCName} the naturally evil brat doesn't deserve to live next to me!"
+		HateNPC: "{NPCName} это дьявольское отродье не достоино жить рядом со мной!"
 	}
 }
 
 Projectiles: {
 	Magic: {
-		HydrothermicExplosion.DisplayName: Hydrothermic Explosion
-		WulfrumBoltRanged.DisplayName: Wulfrum Bolt
+		HydrothermicExplosion.DisplayName: Гидротермический взрыв
+		WulfrumBoltRanged.DisplayName: Вульфрумовый болт
 	}
 
 	Typeless: {
-		DivineGeodeMeteor.DisplayName: Divine Geode Meteor
-		DivineGeodeMeteor2.DisplayName: Divine Geode Meteor
+		DivineGeodeMeteor.DisplayName: Метеорит из божественных жеод
+		DivineGeodeMeteor2.DisplayName: "{$DivineGeodeMeteor.DisplayName}"
 	}
 
-	ArcaneArrow_Proj.DisplayName: Arcane Arrow
-	Crabulon_Spore.DisplayName: Crabulon's Spore
-	HealOrb.DisplayName: Heal Orb
-	RadioAura.DisplayName: Red Lightning Aura
-	Shroomere.DisplayName: Shroomere
-	Spore1.DisplayName: Spore Cloud
-	Spore2.DisplayName: Spore Cloud
-	Spore3.DisplayName: Spore Cloud
-	HydrothermicArrow_Proj.DisplayName: Hydrothermic Arrow
-	HydrothermicExplosion.DisplayName: Hydrothermic Explosion
-	HydrothermicBullet_Proj.DisplayName: Hydrothermic Bullet
-	HydrothermicVolcano.DisplayName: Hydrothermic Volcano
-	VolcanicFireballRanged.DisplayName: Volcanic Fireball
-	MirageArrow_Proj.DisplayName: Mirage Arrow
-	MirageArrow_Proj2.DisplayName: Mirage Arrow
-	SoulBullet_Proj.DisplayName: Phantom Spirit
-	Chengying_Fumo_Proj.DisplayName: Chengying's Fumo
-	_BloodBullet.DisplayName: Blood Bullet
-	_DesertFeatherArrow.DisplayName: Desert Feather Arrow
-	_PearlArrow.DisplayName: Pearl Arrow
-	_PearlBullet.DisplayName: Pearl Bullet
-	_PrismBullet.DisplayName: Prsim Bullet
-	_RottenBullet.DisplayName: Rotten Bullet
-	_RottenBullet2.DisplayName: Rotten Bullet
-	_SeaBubble.DisplayName: Water Stream
-	_VictideArrow.DisplayName: Victide Arrow
-	_VictideBullet.DisplayName: Victide Bullet
-	_WulfArrow.DisplayName: Wulfrum Arrow
-	_AstralArrow.DisplayName: Astral Arrow
-	_AstralBullet.DisplayName: Astral Bullet
-	_AstralMine.DisplayName: Astral Mine
-	_AstralShot.DisplayName: Astral Laser
-	_AstralStar.DisplayName: Astral Star
-	_AstralStar2.DisplayName: Astral Star
-	_DazzlingAstralArrow.DisplayName: Dazzling Astral Arrow
-	_DazzlingAstralBullet.DisplayName: Dazzling Astral Bullet
-	_Flower.DisplayName: Perennial Flower
-	_FossilArrow.DisplayName: Fossil Arrow
-	_FossilBullet.DisplayName: Fossil Bullet
-	_FossilShard.DisplayName: Fossil Shard
-	_FossilShard2.DisplayName: Fossil Shard
-	_NapalmBullet.DisplayName: Napalm Bullet
-	_Seed.DisplayName: Perennial Seed
-	_WeakAstralArrow.DisplayName: Weak Astral Bullet
-	_WeakAstralBullet.DisplayName: Weak Astral Bullet
-	FakeSeaStar1.DisplayName: Aquatic Star
-	FakeSeaStar2.DisplayName: Brittle Star
-	_ElementalArrow.DisplayName: Elemental Arrow
-	_ElementalBullet.DisplayName: Shredded Celestial Carrot
-	_GoldenFeatherArrow.DisplayName: GoldenFeather Arrow
-	_RedLightning.DisplayName: Red Lightning
-	HealingRain.DisplayName: Healing Rain
-	HealingStarcloud.DisplayName: Healing Nebula
-	LightningVortex.DisplayName: Lightning Vortex
-	MetorSolar.DisplayName: Solar Fireball
-	WulfrumBoltRanged.DisplayName: Wulfrum Bolt
-	AeroGrenade.DisplayName: Aerocket
-	AeroMine.DisplayName: Aerocket
-	AeroRocket.DisplayName: Aerocket
-	AeroSnowman.DisplayName: Aerocket
-	Mushroom_ClusterRocketI.DisplayName: Mushroom
-	Mushroom_ClusterRocketII.DisplayName: Mushroom
-	Mushroom_DryRocket.DisplayName: Mushroom
-	Mushroom_HoneyRocket.DisplayName: Mushroom
-	Mushroom_LavaRocket.DisplayName: Mushroom
-	Mushroom_MiniNukeRocketI.DisplayName: Mushroom
-	Mushroom_MiniNukeRocketII.DisplayName: Mushroom
-	Mushroom_RocketI.DisplayName: Mushroom
-	Mushroom_RocketII.DisplayName: Mushroom
-	Mushroom_RocketIII.DisplayName: Mushroom
-	Mushroom_RocketIV.DisplayName: Mushroom
-	Mushroom_WetRocket.DisplayName: Mushroom
-	Sand_Rocket.DisplayName: Earth-Penetrating Missile
-	SandGrenade.DisplayName: Earth-Penetrating Missile
-	SandMine.DisplayName: Earth-Penetrating Missile
-	SandSnowman.DisplayName: Earth-Penetrating Missile
-	Spike.DisplayName: Spike
-	SpikyBall.DisplayName: Spiky Ball
-	ThePack_ClusterRocketI.DisplayName: Pack Missile
-	ThePack_ClusterRocketII.DisplayName: Pack Missile
-	ThePack_DryRocket.DisplayName: Pack Missile
-	ThePack_HoneyRocket.DisplayName: Pack Missile
-	ThePack_LavaRocket.DisplayName: Pack Missile
-	ThePack_MiniNukeRocketI.DisplayName: Pack Missile
-	ThePack_MiniNukeRocketII.DisplayName: Pack Missile
-	ThePack_RocketI.DisplayName: Pack Missile
-	ThePack_RocketII.DisplayName: Pack Missile
-	ThePack_RocketIII.DisplayName: Pack Missile
-	ThePack_RocketIV.DisplayName: Pack Missile
-	ThePack_SandRocket.DisplayName: Pack Missile
-	ThePack_WetRocket.DisplayName: Pack Missile
-	ThePackLittle_ClusterRocketI.DisplayName: Pack Minissile
-	ThePackLittle_ClusterRocketII.DisplayName: Pack Minissile
-	ThePackLittle_DryRocket.DisplayName: Pack Minissile
-	ThePackLittle_HoneyRocket.DisplayName: Pack Minissile
-	ThePackLittle_LavaRocket.DisplayName: Pack Minissile
-	ThePackLittle_MiniNukeRocketI.DisplayName: Pack Minissile
-	ThePackLittle_MiniNukeRocketII.DisplayName: Pack Minissile
-	ThePackLittle_RocketI.DisplayName: Pack Minissile
-	ThePackLittle_RocketII.DisplayName: Pack Minissile
-	ThePackLittle_RocketIII.DisplayName: Pack Minissile
-	ThePackLittle_RocketIV.DisplayName: Pack Minissile
-	ThePackLittle_WetRocket.DisplayName: Pack Minissile
-	_AstralFlame.DisplayName: Astral Crystal
-	Explode.DisplayName: Explode
-	GrapeProj.DisplayName: Grape
-	GrapeShot.DisplayName: Grape
-	Summon.VolcanicFireballRanged.DisplayName: Volcanic Fireball
-	StcikyChewingGum.DisplayName: Stciky Chewing Gum
-	_DazzlingAstralArrowNew.DisplayName: Dazzling Astral Arrow
-	DivineArrow_Proj.DisplayName: Divine Arrow
-	DivineGeodeMeteor.DisplayName: Divine Geode Meteor
-	DivineGeodeMeteor2.DisplayName: Divine Geode Meteor
-	DivineBullet_Proj.DisplayName: Divine Bullet
-	DeathMarkRound.DisplayName: Mark Round
-	IceBomb.DisplayName: Ice Bomb
-	IceRain.DisplayName: Ice Rain
-	BrimstoneHellblast.DisplayName: Brimstone Hellblast
-	ElectricStream.DisplayName: Electricity Surge
-	seaPrismShard.DisplayName: Sea Prism Shard
-	rottenBulletProj.DisplayName: Rotten Bullet
+	ArcaneArrow_Proj.DisplayName: Колдовская стрела
+	Crabulon_Spore.DisplayName: Споры Крабулона
+	HealOrb.DisplayName: Исцеляющая сфера
+	RadioAura.DisplayName: Аура алой молнии
+	Shroomere.DisplayName: Грибир
+	Spore1.DisplayName: Споровое облако
+	Spore2.DisplayName: "{$Spore1.DisplayName}"
+	Spore3.DisplayName: "{$Spore1.DisplayName}"
+	HydrothermicArrow_Proj.DisplayName: "{$Items.HydrothermicArrow.DisplayName}"
+	HydrothermicExplosion.DisplayName: "{$Magic.HydrothermicExplosion.DisplayName}"
+	HydrothermicBullet_Proj.DisplayName: "{$Items.HydrothermicBullet.DisplayName}"
+	HydrothermicVolcano.DisplayName: Гидротермический гейзер
+	VolcanicFireballRanged.DisplayName: Гейзерный огненный шар
+	MirageArrow_Proj.DisplayName: "{$Items.MirageArrow.DisplayName}"
+	MirageArrow_Proj2.DisplayName: "{$Items.MirageArrow.DisplayName}"
+	SoulBullet_Proj.DisplayName: Фантомный дух
+	Chengying_Fumo_Proj.DisplayName: "{$Items.Chengying_Fumo.DisplayName}"
+	_BloodBullet.DisplayName: "{$Items.BloodBullet.DisplayName}"
+	_DesertFeatherArrow.DisplayName: "{$Items.DesertFeatherArrow.DisplayName}"
+	_PearlArrow.DisplayName: "{$Items.PearlArrow.DisplayName}"
+	_PearlBullet.DisplayName: "{$Items.PearlBullet.DisplayName}"
+	_PrismBullet.DisplayName: "{$Items.PrismBullet.DisplayName}"
+	_RottenBullet.DisplayName: "{$Items.RottenBullet.DisplayName}"
+	_RottenBullet2.DisplayName: "{$Items.RottenBullet.DisplayName}"
+	_SeaBubble.DisplayName: Водный поток
+	_VictideArrow.DisplayName: "{$Items.VictideArrow.DisplayName}"
+	_VictideBullet.DisplayName: "{$Items.VictideBullet.DisplayName}"
+	_WulfArrow.DisplayName: "{$Items.WulfArrow.DisplayName}"
+	_AstralArrow.DisplayName: "{$Items.AstralArrow.DisplayName}"
+	_AstralBullet.DisplayName: "{$Items.AstralBullet.DisplayName}"
+	_AstralMine.DisplayName: Астральная мина
+	_AstralShot.DisplayName: Астральный лазер
+	_AstralStar.DisplayName: Астральная звезда
+	_AstralStar2.DisplayName: "{$_AstralStar.DisplayName}"
+	_DazzlingAstralArrow.DisplayName: "{$Items.DazzlingAstralArrow.DisplayName}"
+	_DazzlingAstralBullet.DisplayName: "{$Items.DazzlingAstralBullet.DisplayName}"
+	_Flower.DisplayName: Многолетний цветок
+	_FossilArrow.DisplayName: "{$Items.FossilArrow.DisplayName}"
+	_FossilBullet.DisplayName: "{$Items.FossilBullet.DisplayName}"
+	_FossilShard.DisplayName: Ископаемый осколок
+	_FossilShard2.DisplayName: "{$_FossilShard.DisplayName}"
+	_NapalmBullet.DisplayName: "{$Items.NapalmBullet.DisplayName}"
+	_Seed.DisplayName: "{$Items.PerennialSeed.DisplayName}"
+	_WeakAstralArrow.DisplayName: "{$Items.WeakAstralArrow.DisplayName}"
+	_WeakAstralBullet.DisplayName: "{$Items.WeakAstralBullet.DisplayName}"
+	FakeSeaStar1.DisplayName: Акватическая звезда
+	FakeSeaStar2.DisplayName: Хрупкая звезда
+	_ElementalArrow.DisplayName: "{$Items.ElementalArrow.DisplayName}"
+	_ElementalBullet.DisplayName: "{$Items.ElementalBullet.DisplayName}"
+	_GoldenFeatherArrow.DisplayName: "{$Items.GoldenFeatherArrow.DisplayName}"
+	_RedLightning.DisplayName: Алая молния
+	HealingRain.DisplayName: Исцеляющий ливень
+	HealingStarcloud.DisplayName: Исцеляющая туманность
+	LightningVortex.DisplayName: Молниевый вихрь
+	MetorSolar.DisplayName: Солнечный огненный шар
+	WulfrumBoltRanged.DisplayName: "{$Magic.WulfrumBoltRanged.DisplayName}"
+	AeroGrenade.DisplayName: "{$Items.Aerocket.DisplayName}"
+	AeroMine.DisplayName: "{$Items.Aerocket.DisplayName}"
+	AeroRocket.DisplayName: "{$Items.Aerocket.DisplayName}"
+	AeroSnowman.DisplayName: "{$Items.Aerocket.DisplayName}"
+	Mushroom_ClusterRocketI.DisplayName: Гриб
+	Mushroom_ClusterRocketII.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_DryRocket.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_HoneyRocket.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_LavaRocket.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_MiniNukeRocketI.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_MiniNukeRocketII.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_RocketI.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_RocketII.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_RocketIII.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_RocketIV.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Mushroom_WetRocket.DisplayName: "{$Mushroom_ClusterRocketI.DisplayName}"
+	Sand_Rocket.DisplayName: "{$Items.SandRocket.DisplayName}"
+	SandGrenade.DisplayName: "{$Items.SandRocket.DisplayName}"
+	SandMine.DisplayName: "{$Items.SandRocket.DisplayName}"
+	SandSnowman.DisplayName: "{$Items.SandRocket.DisplayName}"
+	Spike.DisplayName: Колючка
+	SpikyBall.DisplayName: Колючий шар
+	ThePack_ClusterRocketI.DisplayName: Ракета
+	ThePack_ClusterRocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_DryRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_HoneyRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_LavaRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_MiniNukeRocketI.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_MiniNukeRocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_RocketI.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_RocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_RocketIII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_RocketIV.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_SandRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePack_WetRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_ClusterRocketI.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_ClusterRocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_DryRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_HoneyRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_LavaRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_MiniNukeRocketI.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_MiniNukeRocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_RocketI.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_RocketII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_RocketIII.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_RocketIV.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	ThePackLittle_WetRocket.DisplayName: "{$ThePack_ClusterRocketI.DisplayName}"
+	_AstralFlame.DisplayName: Астральный кристалл
+	Explode.DisplayName: Взрыв
+	GrapeProj.DisplayName: Виноград
+	GrapeShot.DisplayName: "{$GrapeProj.DisplayName}"
+	Summon.VolcanicFireballRanged.DisplayName: "{$VolcanicFireballRanged.DisplayName}"
+	StcikyChewingGum.DisplayName: Липкая жвачка
+	_DazzlingAstralArrowNew.DisplayName: "{$Items.DazzlingAstralArrowNew.DisplayName}"
+	DivineArrow_Proj.DisplayName: "{$Items.DivineArrow.DisplayName}"
+	DivineGeodeMeteor.DisplayName: "{$Typeless.DivineGeodeMeteor.DisplayName}"
+	DivineGeodeMeteor2.DisplayName: "{$Typeless.DivineGeodeMeteor.DisplayName}"
+	DivineBullet_Proj.DisplayName: "{$Items.DivineBullet.DisplayName}"
+	DeathMarkRound.DisplayName: Пуля с меткой
+	IceBomb.DisplayName: Морозная бомба
+	IceRain.DisplayName: Морозный осколок
+	BrimstoneHellblast.DisplayName: Серный адский заряд
+	ElectricStream.DisplayName: Электровсплеск
+	seaPrismShard.DisplayName: Осколок морской призмы
+	rottenBulletProj.DisplayName: "{$Items.RottenBullet.DisplayName}"
 }
 
 Items: {
 	ArcaneQuiver: {
-		DisplayName: Магический колчан
+		DisplayName: Колдовской колчан
 		Tooltip:
 			'''
-			Урон стрел зависит от дебаффа [cbuff:ManaSickness]
-			Оружие, использующее стрелы, станет расходовать ману, зачаровывая стрелы, тем самым увеличивая их урон
+			Урон стрел будет понижаться соразмерно дебаффу [cbuff:ManaSickness]
+			Оружие, использующее стрелы, станет расходовать ману на зачарование стрел, что увеличивает их урон
 			Увеличивает урон стрел соразмерно количеству оставшейся маны
-			Превращает любые стрелы в волшебные, если видимость аксессуара включена
+			Превращает любые стрелы в заколдованные, если видимость аксессуара включена
 			Значительно увеличивает скорость стрел
 			Даёт 20% шанс не потратить стрелы
-			«Magi conjured arcane arrows to sell to hunters, until hunters learned just enough magic to do it themselves»
+			«Волшебники зачаровывали стрелы, чтобы затем продавать их охотникам. Так было ровно до того момента, пока охотники сами не научились этому»
 			'''
 	}
 
@@ -173,30 +173,35 @@ Items: {
 	}
 
 	FastHolster: {
-		DisplayName: Быстрая кобура
+		DisplayName: Скоростная кобура
 		Tooltip:
 			'''
 			Увеличивает скорострельность на 10%
 			Снижает шанс стрелкового критического удара на 4%
-			«Не беспокойся о своей меткости. Главное — просто стреляй, а там уже и попадёшь в кого-нибудь!»
+			«Не беспокойся о меткости. Главное — стреляй, а там, может, и попадёшь в кого-нибудь!»
 			'''
 	}
 
 	GrapeLauncher: {
-		DisplayName: Suspended Shotgun Shell Launcher
-		Tooltip: При попадании по врагу 8 раз подряд выстреливает массивной очередью из пуль
+		DisplayName: Виноград
+		Tooltip:
+			'''
+			Взрывается при столкновении
+			«...сливы, яблоки зелёные...»
+			'''
 	}
 
 	InfectedCrabGill: {
 		DisplayName: Инфицированные крабовые жабры
 		Tooltip:
 			'''
-			Призывает споры, наносящие урон врагам с течением времени
-			Стрельба из огнестрельного оружия может с определённым шансом выпустить дополнительную грибную пулю, разделяющуюся при столкновении
+			Призывает споры, наносящие постепенный урон врагам
+			Стрельба из огнестрельного оружия будет периодически выпускать дополнительные грибные пули, разрывающуюся при столкновении
 			Снижает скорость регенерации здоровья на 1 ед.
 			'''
 	}
 
+	# этой хуйни нет в моде
 	LifeMushroom: {
 		DisplayName: Live Mushroom
 		Tooltip: Mushroom randomly grow around you, picking up to restore 15 life
@@ -223,15 +228,15 @@ Items: {
 	}
 
 	MushroomUnitedNations: {
-		DisplayName: Грибная ООН
+		DisplayName: Грибонизация объединённых наций
 		Tooltip:
 			'''
-			Снижает защиту на 5 ед. и скорость регенерации здоровья на 2 ед. 
+			Снижает защиту на 5 ед. и скорость регенерации здоровья на 2 ед.
 			Увеличивает стрелковый урон на 15% и шанс критического удара на 5%
-			При получении урона эффекты выше кратковременно становятся своими противоположностями
-			Призывает споры, наносящие урон врагам с течением времени
-			Стрельба из огнестрельного оружия может с определённым шансом выпустить дополнительную грибную пулю, разделяющуюся при столкновении
-			При получении урона кратковременно снимает эти бонусы и даёт бафф [cbuffplr:CalamityMod/Mushy]
+			При получении урона бонусы выше кратковременно инвертируются
+			Призывает споры, наносящие постепенный урон врагам
+			Стрельба из огнестрельного оружия будет периодически выпускать дополнительные грибные пули, разрывающуюся при столкновении
+			При получении урона ненадолго снимает эти бонусы и даёт бафф [cbuffplr:CalamityMod/Mushy]
 			Нажмите клавишу [KEY], чтобы наложить на себя бафф [cbuffplr:CalamityMod/Trippy]
 			Призывает над вашей головой грибную снайперскую винтовку, стреляющую в самого отдалённого от вас игрока на экране
 			Враги будут реже выбирать вас в качестве цели
@@ -292,7 +297,7 @@ Items: {
 
 	DazzlingAstralBullet: {
 		DisplayName: Сверкающая астральная пуля
-		Tooltip: Planets and stars! Power for the taking!
+		Tooltip: «Планеты и звёзды! Теперь их мощь — твоя!»
 	}
 
 	FossilArrow: {
@@ -326,7 +331,7 @@ Items: {
 		DisplayName: Гидротермическая пуля
 		Tooltip:
 			'''
-			При попадании вызывает под врагом гидротермический гейзер Summons a hydrothermic Volcano under the enemy
+			При попадании вызывает под врагом гидротермический гейзер
 			Гидротермический гейзер испускает столбы пламени и гидротермические огни
 			«Я плавлюсь при температуре в более чем 1,400 градусов!»
 			'''
@@ -342,8 +347,8 @@ Items: {
 	}
 
 	PerennialSeed: {
-		DisplayName: Perennial Seed
-		Tooltip: Enduring prosperity
+		DisplayName: Многолетнее зерно
+		Tooltip: «Зацветает ради процветания цветов»
 	}
 
 	WeakAstralArrow: {
@@ -357,7 +362,7 @@ Items: {
 	}
 
 	ElementalBullet: {
-		DisplayName: Неземная морковь
+		DisplayName: Неземная пуля
 		Tooltip:
 			'''
 			Накладывает дебафф [cbuff:CalamityMod/ElementalMix]
@@ -366,25 +371,26 @@ Items: {
 	}
 
 	GoldenFeatherArrow: {
-		DisplayName: Golden Feather Arrow
+		DisplayName: Стрела золотого пера
 		Tooltip:
 			'''
-			May attract something small
-			Summons red lightning when dealing non critical hits
+			Вызывает алую молнию при не-критических ударах
+			«Может приманить кого-то крошечного»
 			'''
 	}
 
 	MirageArrow: {
-		DisplayName: Mirage Arrow
-		Tooltip: Another two, another two, another two, and another two
+		DisplayName: Миражная стрела
+		Tooltip: «Ещё одна, и ещё одна, и ещё одна, и ещё одна»
 	}
 
 	SoulBullet: {
-		DisplayName: Soul Bullet
+		DisplayName: Пуля души
 		Tooltip:
 			'''
-			Homes in on the nearest enemy, piercing three times with decreasing damage each hit
-			«Made by pressing miserable souls into shell casings, may attract the same pitiful souls.»
+			Самонаводится на ближайшего врага
+			В дополнение, пуля может пронзать до трёх врагов, но каждое попадание будет снижать её урон
+			«Сделана с помощью спрессовывания беспомощных душ в одну оболочку; может приманивать такие же жалкие души»
 			'''
 	}
 
@@ -392,15 +398,15 @@ Items: {
 		DisplayName: Кровавая пуля
 		Tooltip:
 			'''
-			Накладывает дебафф Burning Blood
-			Siphons health from enemies, healing you for 20% of damage dealt
+			Накладывает дебафф [cbuff:CalamityMod/BurningBlood]
+			Высасывает здоровье из врагов, исцеляя вас на величину, равную 20% от нанесённого урона
 			«Но какой ценой?»
 			'''
 	}
 
 	DesertFeatherArrow: {
 		DisplayName: Стрела из пустынных перьев
-		Tooltip: «When the feather was still on the vulture, it wasn't so fast»
+		Tooltip: «А на стервятнике эти перья казались менее эффективным»
 	}
 
 	DesertFeather: {
@@ -410,7 +416,7 @@ Items: {
 
 	ElectricArrow: {
 		DisplayName: Электрическая стрела
-		Tooltip: Chasing the storm
+		Tooltip: «В погоне за бурей»
 	}
 
 	PearlArrow: {
@@ -420,11 +426,11 @@ Items: {
 
 	PearlBullet: {
 		DisplayName: Жемчужная пуля
-		Tooltip: Coats enemies in a calming nacreous sheen, slowing their movements
+		Tooltip: Окутывает врагов успокаивающим перламутровым сиянием, которое замедляет их движения
 	}
 
 	RottenBullet: {
-		DisplayName: Гниющая стрела
+		DisplayName: Гнилая пуля
 		Tooltip:
 			'''
 			Накладывает дебафф [cbuff:CalamityMod/BrainRot]
@@ -434,24 +440,24 @@ Items: {
 
 	SPBullet: {
 		DisplayName: Пуля морской призмы
-		Tooltip: Выпускает морские призмы при столкновении
+		Tooltip: Выпускает осколки морской призмы при столкновении
 	}
 
 	VictideArrow: {
-		DisplayName: Приливная стрела
+		DisplayName: Стрела прилива
 		Tooltip:
 			'''
 			Движется быстрее, находясь под водой
-			Попадание по врагу вызывает победоносную волну
+			Попадание по врагу вызывает приливную волну
 			'''
 	}
 
 	VictideBullet: {
-		DisplayName: Приливая пуля
+		DisplayName: Пуля прилива
 		Tooltip:
 			'''
 			Движется быстрее, находясь под водой
-			Попадание по врагу вызывает победоносную волну
+			Попадание по врагу вызывает приливную волну
 			'''
 	}
 
@@ -474,6 +480,7 @@ Items: {
 			'''
 	}
 
+	# этой хуйни нету в моде
 	Chengying_Fumo: {
 		DisplayName: Фумо Чены
 		Tooltip: You should understand that darkness cannot be handled gently, we must use fire.
@@ -489,7 +496,7 @@ Items: {
 		Tooltip:
 			'''
 			Увеличивает дальность обзора для огнестрельного оружия (нажмите ПКМ, чтобы увеличить дальность обзора)
-			When holding a gun, display a line of sight and replace cursor with a sight bead
+			Отображает линию прицеливания от игрока до курсора, пока вы держите огнестрельное оружие в руках
 			'''
 	}
 
@@ -541,7 +548,7 @@ Items: {
 	}
 
 	SandRocket: {
-		DisplayName: Землебойная ракетница
+		DisplayName: Противоземляная ракета
 		Tooltip:
 			'''
 			Проходит сквозь блоки и самонаводится на врагов
@@ -620,7 +627,7 @@ Items: {
 			Снижает скорость стрелковых атак на 10%
 			Умеренно увеличивает скорость стрелковых снарядов
 			Стрелковые снаряды будут накладывать дебафф [cbuff:Frostburn]
-			Призывает морозные бомбы вокруг атакованного врага
+			Призывает морозные бомбы вокруг поражённого врага
 			Бомбы перезаряжаются 5 секунд
 			'''
 	}
@@ -732,7 +739,7 @@ selectHighDef: Самонаведение: Враг с наибольшим по
 Homeless1: Ты видишь меня? Значит, ты, должно быть, играешь за стрелка!
 Homeless2: Не верю, что у тебя не найдётся даже мелкой комнатушки! Тебе серьёзно было лень построить самую обычную камеру, или что?
 Any1: Зачем я постоянно ношу с собой этот топорик? Да потому, что когда-то он был божественной секирой с целыми 44 единицами урона!
-Any2: If you start flipping through npc's conversation, I suggest going to find someone to join you online.
+Any2: Может быть, вместо того чтобы просматривать диалоги НИПов лучше бы нашёл себе друзей?
 Any3: У тебя когда-нибудь заканчивались боеприпасы с тех пор, как я здесь заселилась?
 Any4: Я не ела уже целых две минуты. Я очень проголодалась... У тебя есть что поесть?
 Day1: Управление сервером это такая муть, ведь как владелец сервера ты постоянно должен решать ВСЕ его проблемы.
