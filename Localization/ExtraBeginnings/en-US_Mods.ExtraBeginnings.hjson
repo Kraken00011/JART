@@ -4,13 +4,13 @@ Origins: {
 	Portaller: {
 		DisplayName: Порталлист
 		Flavor: Ваш разум затуманен порталами!
-		Description: Начинает с портальной пушкой и кубом-компаньоном, но со значительно пониженным запасом здоровья.
+		Description: Начинает с портальной пушкой и кубом-компаньоном, но с 60 единицами здоровья.
 	}
 
 	Martian: {
 		DisplayName: Марсианин
-		Flavor: Необычный посетитель с иной планеты.
-		Description: Начинает с гравитационным шаром, комплектом костюма марсианина и увеличенным запасом маны, но со значительно пониженным запасом здоровья.
+		Flavor: Необычный гость с другой планеты.
+		Description: Начинает с гравитационным шаром и комплектом марсианина, но с 40 единицами здоровья и маны.
 	}
 
 	Etherian: {
@@ -28,7 +28,7 @@ Origins: {
 	Werewolf: {
 		DisplayName: Оборотень
 		Flavor: Получеловек, полуволк.
-		Description: Начинает с амулетом луны, ночью и с зоологом вместо гида.
+		Description: Начинает ночью, с амулетом луны и с зоологом вместо гида.
 	}
 }
 
@@ -39,5 +39,5 @@ Items: {
 	}
 }
 
-Projectiles.BeginnerJoustingLanceProjectile.DisplayName: Деревянное турнирное копьё
-Splash: Теперь ещё больше истоков!
+Projectiles.BeginnerJoustingLanceProjectile.DisplayName: "{$Items.BeginnerJoustingLance.DisplayName}"
+Splash: Теперь ещё больше происхождений!

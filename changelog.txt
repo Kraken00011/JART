@@ -1,5 +1,6 @@
 v{ModVersion}
 Переводы:
+- Добавлены переводы модов Cleffy и Semi-Official Calamity Resprites
 - Добавлен фикс перевода мода Calamity Ranger Expansion
 Другие изменения:
-- Ну что-то было пофикшено 100%
+- Было пофикшено довольно много незначительного хардкода в модах Corruption Core Boss; HP Awareness; Ragnarok и в Thorium Helheim

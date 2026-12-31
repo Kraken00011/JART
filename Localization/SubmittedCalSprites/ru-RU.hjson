@@ -1,0 +1,117 @@
+Mods: {
+	SubmittedCalResprites: {
+		Configs: {
+			RetexturesConfig: {
+				DisplayName: Конфигурация респрайтов
+				Headers.Retextures: Включение респрайтов
+
+				SilvaArmorResprite: {
+					Label: "[i:CalamityMod/SilvaArmor] Броня Сильвы"
+					Tooltip:
+						'''
+						Включает респрайт брони Сильвы.
+						Автор: Lion8cake.
+						Из-за того, что настройка меняет визуальные эффекты брони, её включение или выключение будет требовать полную перезагрузку.
+						'''
+				}
+
+				LightSpeedResprite: {
+					Label: "[i:CalamityMod/Lightspeed] {$CalamityMod.Items.Weapons.Melee.Lightspeed.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт скорости света.
+						Автор: Pil.
+						'''
+				}
+
+				CosmicShivResprite: {
+					Label: "[i:CalamityMod/CosmicShiv] {$CalamityMod.Items.Weapons.Melee.CosmicShiv.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт космической заточки.
+						Автор: Meakamee.
+						'''
+				}
+
+				ReboundingRainbowResprite: {
+					Label: "[i:CalamityMod/ReboundingRainbow] {$CalamityMod.Items.Weapons.Rogue.ReboundingRainbow.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт отскакивающей радуги.
+						Автор: Meakamee.
+						'''
+				}
+
+				VanishingPointResprite: {
+					Label: "[i:CalamityMod/VanishingPoint] {$CalamityMod.Items.Weapons.Melee.VanishingPoint.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт точки схода.
+						Автор: Meakamee.
+						'''
+				}
+
+				LegionOfCelestiaResprite: {
+					Label: "[i:CalamityMod/LegionofCelestia] {$CalamityMod.Items.Weapons.Summon.LegionofCelestia.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт легиона Селестии.
+						Автор: Meakamee.
+						'''
+				}
+
+				PlanetaryAnnihilationResprite: {
+					Label: "[i:CalamityMod/PlanetaryAnnihilation] {$CalamityMod.Items.Weapons.Ranged.PlanetaryAnnihilation.DisplayName}"
+					Tooltip:
+						'''
+						Включает респрайт планетарного уничтожения.
+						Автор: Meakamee и Bobulous.
+						'''
+				}
+			}
+
+			LegionOfCelestiaVariants: {
+				Tooltip: ""
+
+				RedCloth: {
+					Label: С красной тряпкой
+					Tooltip: Полностью обматывает рукоять легиона Селестии красной тряпкой.
+				}
+
+				RedRibbon: {
+					Label: С красным бантиком
+					Tooltip: Обматывает рукоять легиона Селестии лёгким красным бантиком.
+				}
+
+				BlueRibbon: {
+					Label: С синим бантиком
+					Tooltip: Обматывает рукоять легиона Селестии лёгким синим бантиком.
+				}
+
+				None: {
+					Label: Откл.
+					Tooltip: Полностью отключает респрайт.
+				}
+			}
+
+			PlanetaryAnnihilationVariants: {
+				Tooltip: ""
+
+				Bobulous: {
+					Label: Bobulous
+					Tooltip: Включает респрайт планетарного уничтожения от Bobulous.
+				}
+
+				Meakamee: {
+					Label: Meakamee
+					Tooltip: Включает респрайт планетарного уничтожения от Meakamee.
+				}
+
+				None: {
+					Label: Откл.
+					Tooltip: Полностью отключает респрайт.
+				}
+			}
+		}
+	}
+}

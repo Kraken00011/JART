@@ -55,6 +55,7 @@ Just Another RU Translator (JART/Джарт) — очередной мод-ру�
 [*] Calamity Treads
 [*] Cinematic Boss Intros
 [*] Clamity Music
+[*] Cleffy
 [*] Community Slot
 [*] Cosmic Elemental Returns
 [*] Crown Set Bonuses
@@ -91,6 +92,7 @@ Just Another RU Translator (JART/Джарт) — очередной мод-ру�
 [*] Potion Slots
 [*] Reforged
 [*] Robes Of Calamity
+[*] Semi-Official Calamity Resprites
 [*] Shimmer Gun
 [*] Shroomaria
 [*] Some Worm Bosses Actually Destroy Tiles

@@ -674,7 +674,7 @@ Items: {
 Buffs: {
 	Focus: {
 		DisplayName: Фокусировка
-		Description: «Я могу заниматься этим хоть весь день»
+		Description: «Я могу заниматься этим хоть целый день»
 	}
 
 	Heal: {

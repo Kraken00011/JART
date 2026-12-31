@@ -692,16 +692,171 @@ ModCompat: {
 			'''
 	}
 
-	Ragnarok.ArmorSetBonuses: {
-		IntergelacticRobohelm:
-			'''
-			При попадании по врагу астероидом есть 5% шанс наложить на вас случайное усиление от 1 до 3 уровня
-			Нажатие клавиши «Способность брони» высосет силу из всех астероидов, что восстановит вам 100 очков вдохновения и наложит всевозможные ресурсные усиления 4 уровня
-			'''
-		IntergelacticRamhelm:
-			'''
-			При попадании по врагу астероидом есть 5% шанс создать подбираемое сердце
-			Нажатие клавиши «Способность брони» высосет силу из всех астероидов, что восстановит вам 50 ед. здоровья и даст 100 ед. жизненного щита
-			'''
+	Ragnarok: {
+		ArmorSetBonuses: {
+			IntergelacticRobohelm:
+				'''
+				При попадании по врагу астероидом есть 5% шанс наложить на вас случайное усиление от 1 до 3 уровня
+				Нажатие клавиши «Способность брони» высосет силу из всех астероидов, что восстановит вам 100 очков вдохновения и наложит всевозможные ресурсные усиления 4 уровня
+				'''
+			IntergelacticRamhelm:
+				'''
+				При попадании по врагу астероидом есть 5% шанс создать подбираемое сердце
+				Нажатие клавиши «Способность брони» высосет силу из всех астероидов, что восстановит вам 50 ед. здоровья и даст 100 ед. жизненного щита
+				'''
+		}
+
+		MissSoundPreset: {
+			Default: Стандартный
+			Softer: Смягчённый
+			Percussion: Удар
+			Bounce: Отскок
+			Meow: Мяуканье
+			Clang: Труба
+			Custom: Собственный
+		}
+
+		InvalidMissSoundPathStart: "[RagnarokMod] Неправильно введён путь «"
+		InvalidMissSoundPathEnd: "» — будет проигрываться стандартный звук промаха."
+	}
+
+	ThoriumRework.DevourerOfDreams: Пожиратель грёз
+
+	HPAware: {
+		HurtOverlayType: {
+			HPOverlay: Обычный
+			NewHPOverlay: Обновлённый
+			HPOverlayFlat: Плоскость
+		}
+
+		LowHpSound: {
+			Bell: Звон
+			Heartbeat: Сердцебиение
+			ManaChirp: «Чириканье» маны
+			Click: Щелчки
+			BellNoPitch: Звон (однотонный)
+		}
+
+		BuffLayout: {
+			MostRecentOnly: Наиболее новые
+			Horizontal: По горизонтали
+			Vertical: По вертикали
+		}
+	}
+
+	CorruptionBoss: {
+		forcedAI: {
+			Default: Обычная
+			Classic: Классика
+			Expert: Эксперт
+			EX: EX
+		}
+	}
+
+	Cleffy: {
+		Aeolian: {
+			Name: Аэолийский
+			# Description: Тёмное, минорное, меланхоличное чувство // оказывается это не не отображается
+		}
+
+		AlteredDiminished: {
+			Name: Уменьшённо-целотоновый
+			Description: Extreme tension, chaotic, ominous boss feel
+		}
+
+		Dorian: {
+			Name: Дорийский
+			Description: Minor-ish but hopeful, adventurous feel
+		}
+
+		DorianFlat2: {
+			Name: Дорийский ♭2
+			Description: Minor with exotic twist, mystical feel
+		}
+
+		HarmonicMinor: {
+			Name: Гармонический минорный
+			Description: Dramatic, tense, dark
+		}
+
+		Locrian: {
+			Name: Локрийский
+			Description: Very tense, unstable, ominous
+		}
+
+		Lydian: {
+			Name: Лидийский
+			Description: Dreamy, magical, floaty
+		}
+
+		LydianAugmented: {
+			Name: Лидийский увеличенный
+			Description: Dreamy, magical, floaty
+		}
+
+		LydianDominant: {
+			Name: Лидийский доминантовый
+			Description: Bright, slightly tense, heroic fantasy feel
+		}
+
+		LydianSharp2: {
+			Name: Лидийский #2
+			Description: Mysterious, magical tension
+		}
+
+		Major: {
+			Name: Мажор
+			Description: Happy, bright, stable
+		}
+
+		MajorBlues: {
+			Name: Мажорный блюз
+			Description: Brighter blues variant with both major and minor thirds
+		}
+
+		MelodicMinor: {
+			Name: Мелодический минор
+			Description: Jazzy, dreamy, adventurous
+		}
+
+		MinorBlues: {
+			Name: Минорный блюз
+			Description: Classic blues scale with the essential blue note
+		}
+
+		MinorPentatonic: {
+			Name: Минорная пентатоника
+			Description: Safe minor flavor, slightly dark but still musical
+		}
+
+		Mixolydian: {
+			Name: Миксолидийский
+			Description: Bright, heroic, slightly bluesy
+		}
+
+		Pentatonic: {
+			Name: Пентатоника
+			Description: Safe, universal, almost always pleasant
+		}
+
+		PentatonicMode3: {
+			Name: Третий лад пентатоники
+			Description: Exotic, adventurous pentatonic feel
+		}
+
+		PentatonicMode4: {
+			Name: Четвёртый лад пентатоники
+			Description: Bright, playful pentatonic mode
+		}
+
+		Phrygian: {
+			Name: Фригийский
+			Description: Dark, exotic, tense
+		}
+
+		PhrygianDominant: {
+			Name: Фригийский доминантовый
+			Description: Very dark, evil, dramatic
+		}
 	}
 }

@@ -10,6 +10,9 @@ public class MonoModPatcherSystem : ModSystem
         var assembly = typeof(JAtRT).Assembly;
         foreach (Type type in assembly.GetTypes())
         {
+            if (type.IsAbstract)
+                continue;
+
             if (type.IsSubclassOf(typeof(ILPatcher)) && Activator.CreateInstance(type) is ILPatcher { AutoLoad: true } ilPatcher)
             {
                 var method = ilPatcher.ModifiedMethod;
